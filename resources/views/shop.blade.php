@@ -264,6 +264,47 @@
                 </div>
             </div>
         </div>
+
+        <!-- Foto Outlet - Galeri 3 Foto -->
+         <div class="mt-16">
+            <div class="text-center mb-8">
+                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">
+                        Galeri Outlet
+                    </h4>
+                    <p class="text-secondary-gray-orange">
+                        Lihat Foto untuk menemukan outlet kami di Pakuwon Mall dengan mudah
+                    </p>
+            </div>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                <img src="{{ asset('assets/img/outlet-exterior.jpg') }}" 
+                     alt="Tampak Luar Outlet Renjana Cashew" 
+                     class="w-full h-64 object-cover">
+                <div class="p-4">
+                    <h5 class="font-bold text-secondary-dark-brown mb-2">Tampak Luar Toko</h5>
+                    <p class="text-sm text-secondary-gray-orange">Lokasi strategis di Pakuwon Mall dengan akses mudah</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                <img src="{{ asset('assets/img/outlet-interior.jpg') }}" 
+                     alt="Interior Outlet Renjana Cashew" 
+                     class="w-full h-64 object-cover">
+                <div class="p-4">
+                    <h5 class="font-bold text-secondary-dark-brown mb-2">Interior Toko</h5>
+                    <p class="text-sm text-secondary-gray-orange">Suasana nyaman dengan display produk yang menarik</p>
+                </div>
+            </div>
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                <img src="{{ asset('assets/img/outlet-products.jpg') }}" 
+                     alt="Display Produk Renjana Cashew" 
+                     class="w-full h-64 object-cover">
+                <div class="p-4">
+                    <h5 class="font-bold text-secondary-dark-brown mb-2">Display Produk</h5>
+                    <p class="text-sm text-secondary-gray-orange">Berbagai varian kacang mede tersedia lengkap</p>
+                </div>
+            </div>
+        </div>
+    </div>
         
         <!-- Video Petunjuk Arah -->
         <div class="mt-16">

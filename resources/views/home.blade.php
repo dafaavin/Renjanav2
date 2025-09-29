@@ -317,9 +317,6 @@
                     <button class="testimonial-tab active px-6 py-2 rounded-full font-semibold transition-all" data-tab="customer">
                         Testimoni Pelanggan
                     </button>
-                    <button class="testimonial-tab px-6 py-2 rounded-full font-semibold transition-all" data-tab="collaboration">
-                        Testimoni Kolaborasi
-                    </button>
                 </div>
             </div>
         </div>
@@ -327,153 +324,75 @@
         <!-- Customer Testimonials -->
         <div id="customer-testimonials" class="testimonial-content active">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Testimoni Pelanggan 1 -->
-                <div class="bg-light rounded-xl p-8 shadow-lg">
-                    <div class="flex items-center mb-6">
-                        <div class="w-12 h-12 rounded-full bg-gradient-gold flex items-center justify-center text-white font-bold text-lg mr-4">
-                            AS
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-secondary-dark-brown">Aulia Sari</h4>
-                            <p class="text-secondary-gray-orange text-sm">Pelanggan Setia</p>
+                <!-- Testimoni Screenshot 1 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <div class="p-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <i class="ri-shopping-bag-line text-2xl mr-2"></i>
+                                <span class="font-semibold">Shopee Review</span>
+                            </div>
+                            <div class="flex text-yellow-300">
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                            </div>
                         </div>
                     </div>
-                    <p class="text-secondary-gray-orange italic mb-4">
-                        "Kacang mede Renjana benar-benar premium! Rasanya gurih dan segar, tidak berminyak berlebihan. Keluarga saya sangat suka, terutama varian honey yang manis alami."
-                    </p>
-                    <div class="flex text-primary-gold">
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                    </div>
+                    <img src="{{ asset('assets/img/testimoni1.jpg') }}" 
+                         alt="Testimoni Shopee Maya Lestari" 
+                         class="w-full h-64 object-cover">
+                    
                 </div>
 
-                <!-- Testimoni Pelanggan 2 -->
-                <div class="bg-light rounded-xl p-8 shadow-lg">
-                    <div class="flex items-center mb-6">
-                        <div class="w-12 h-12 rounded-full bg-gradient-gold flex items-center justify-center text-white font-bold text-lg mr-4">
-                            RH
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-secondary-dark-brown">Rizki Hakim</h4>
-                            <p class="text-secondary-gray-orange text-sm">Pelanggan Jakarta</p>
+                <!-- Testimoni Screenshot 2 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <div class="p-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <i class="ri-shopping-bag-line text-2xl mr-2"></i>
+                                <span class="font-semibold">Shopee Review</span>
+                            </div>
+                            <div class="flex text-yellow-300">
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                            </div>
                         </div>
                     </div>
-                    <p class="text-secondary-gray-orange italic mb-4">
-                        "Pengiriman cepat dan packaging rapi. Produknya fresh dan renyah, cocok banget buat camilan sehat. Sudah repeat order berkali-kali!"
-                    </p>
-                    <div class="flex text-primary-gold">
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                    </div>
+                    <img src="{{ asset('assets/img/testimoni2.jpg') }}" 
+                         alt="Testimoni Shopee Maya Lestari" 
+                         class="w-full h-64 object-cover">
                 </div>
 
-                <!-- Testimoni Pelanggan 3 -->
-                <div class="bg-light rounded-xl p-8 shadow-lg">
-                    <div class="flex items-center mb-6">
-                        <div class="w-12 h-12 rounded-full bg-gradient-gold flex items-center justify-center text-white font-bold text-lg mr-4">
-                            ML
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-secondary-dark-brown">Maya Lestari</h4>
-                            <p class="text-secondary-gray-orange text-sm">Ibu Rumah Tangga</p>
+                <!-- Testimoni Screenshot 3 -->
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <div class="p-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
+                        <div class="flex items-center justify-between">
+                            <div class="flex items-center">
+                                <i class="ri-shopping-bag-line text-2xl mr-2"></i>
+                                <span class="font-semibold">Shopee Review</span>
+                            </div>
+                            <div class="flex text-yellow-300">
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                                <i class="ri-star-fill text-sm"></i>
+                            </div>
                         </div>
                     </div>
-                    <p class="text-secondary-gray-orange italic mb-4">
-                        "Anak-anak suka banget sama Renjana Spicy! Pedasnya pas dan tidak terlalu asin. Jadi camilan favorit keluarga untuk nonton bareng."
-                    </p>
-                    <div class="flex text-primary-gold">
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                    </div>
+                    <img src="{{ asset('assets/img/testimoni3.jpg') }}" 
+                         alt="Testimoni Shopee Maya Lestari" 
+                         class="w-full h-64 object-cover">
                 </div>
             </div>
         </div>
-
-        <!-- Collaboration Testimonials -->
-        <div id="collaboration-testimonials" class="testimonial-content hidden">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Testimoni Kolaborasi 1 -->
-                <div class="bg-light rounded-xl p-8 shadow-lg">
-                    <div class="flex items-center mb-6">
-                        <div class="w-12 h-12 rounded-full bg-gradient-gold flex items-center justify-center text-white font-bold text-lg mr-4">
-                            BC
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-secondary-dark-brown">Buana Coffee</h4>
-                            <p class="text-secondary-gray-orange text-sm">Partner B2B</p>
-                        </div>
-                    </div>
-                    <p class="text-secondary-gray-orange italic mb-4">
-                        "Kerja sama dengan Renjana sangat profesional. Kualitas produk konsisten, pengiriman tepat waktu, dan harga yang kompetitif membuat cafe kami selalu stock produk Renjana."
-                    </p>
-                    <div class="flex text-primary-gold">
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                    </div>
-                </div>
-
-                <!-- Testimoni Kolaborasi 2 -->
-                <div class="bg-light rounded-xl p-8 shadow-lg">
-                    <div class="flex items-center mb-6">
-                        <div class="w-12 h-12 rounded-full bg-gradient-gold flex items-center justify-center text-white font-bold text-lg mr-4">
-                            DR
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-secondary-dark-brown">Dinda Ramadhani</h4>
-                            <p class="text-secondary-gray-orange text-sm">Reseller</p>
-                        </div>
-                    </div>
-                    <p class="text-secondary-gray-orange italic mb-4">
-                        "Sebagai reseller, saya sangat terbantu dengan sistem yang mudah dan keuntungan yang menggiurkan. Customer saya juga puas dengan kualitas produk Renjana."
-                    </p>
-                    <div class="flex text-primary-gold">
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                    </div>
-                </div>
-
-                <!-- Testimoni Kolaborasi 3 -->
-                <div class="bg-light rounded-xl p-8 shadow-lg">
-                    <div class="flex items-center mb-6">
-                        <div class="w-12 h-12 rounded-full bg-gradient-gold flex items-center justify-center text-white font-bold text-lg mr-4">
-                            SM
-                        </div>
-                        <div>
-                            <h4 class="font-bold text-secondary-dark-brown">Surabaya Mart</h4>
-                            <p class="text-secondary-gray-orange text-sm">Distributor</p>
-                        </div>
-                    </div>
-                    <p class="text-secondary-gray-orange italic mb-4">
-                        "Partnership dengan Renjana memberikan value yang baik untuk toko kami. Produk cepat laku dan margin yang diberikan sangat kompetitif."
-                    </p>
-                    <div class="flex text-primary-gold">
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                        <i class="ri-star-fill"></i>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
 </section>
-
 <!-- Kerjasama dengan Renjana -->
 <section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -995,6 +914,69 @@
             </div>
         </div>
         
+            </div>
+        </div>
+        
+        <!-- Logo Kolaborasi Section -->
+        <div class="mb-16">
+            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Partner & Kolaborasi Kami</h4>
+            
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Partner 1 -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow text-center">
+                    <div class="mb-6">
+                        <img src="{{ asset('assets/img/partner-logo-1.png') }}" 
+                             alt="Buana Coffee Logo" 
+                             class="w-32 h-32 mx-auto object-contain">
+                    </div>
+                    <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Buana Coffee</h5>
+                    <p class="text-sm text-secondary-gray-orange mb-4">Partner Cafe & Restaurant</p>
+                    <div class="flex items-center justify-center text-primary-gold">
+                        <i class="ri-star-fill mr-1"></i>
+                        <span class="text-sm font-semibold">Kolaborasi Sejak 2020</span>
+                    </div>
+                </div>
+
+                <!-- Partner 2 -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow text-center">
+                    <div class="mb-6">
+                        <img src="{{ asset('assets/img/partner-logo-2.png') }}" 
+                             alt="Warung Nusantara Logo" 
+                             class="w-32 h-32 mx-auto object-contain">
+                    </div>
+                    <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Warung Nusantara</h5>
+                    <p class="text-sm text-secondary-gray-orange mb-4">Partner Retail Chain</p>
+                    <div class="flex items-center justify-center text-primary-gold">
+                        <i class="ri-star-fill mr-1"></i>
+                        <span class="text-sm font-semibold">Kolaborasi Sejak 2019</span>
+                    </div>
+                </div>
+
+                <!-- Partner 3 -->
+                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow text-center">
+                    <div class="mb-6">
+                        <img src="{{ asset('assets/img/partner-logo-3.png') }}" 
+                             alt="Food Festival Indonesia Logo" 
+                             class="w-32 h-32 mx-auto object-contain">
+                    </div>
+                    <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Food Festival Indonesia</h5>
+                    <p class="text-sm text-secondary-gray-orange mb-4">Partner Event & Exhibition</p>
+                    <div class="flex items-center justify-center text-primary-gold">
+                        <i class="ri-star-fill mr-1"></i>
+                        <span class="text-sm font-semibold">Kolaborasi Sejak 2021</span>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Call to Action -->
+            <div class="text-center mt-12">
+                <p class="text-lg text-secondary-gray-orange mb-6">
+                    Tertarik berkolaborasi dengan Renjana Cashew?
+                </p>
+                <a href="#kolaborasi" 
+                   class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                    Mulai Kolaborasi Sekarang
+                </a>
             </div>
         </div>
     </div>
