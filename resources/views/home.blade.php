@@ -718,269 +718,6 @@
     </div>
 </section>
 
-<!-- Event Section -->
-<section id="event" class="py-20 bg-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Event & Promo</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Event & Promo Terbaru
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Jangan lewatkan event menarik dan promo spesial dari Renjana Cashew
-            </p>
-        </div>
-        
-        <!-- Event Mendatang -->
-        <div class="mb-16">
-            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Event Mendatang</h4>
-            
-            <div class="space-y-8">
-                <!-- Event 1 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <div class="md:flex">
-                        <div class="md:w-1/3">
-                            <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                                 alt="Festival Kuliner Nusantara" class="w-full h-48 md:h-full object-cover">
-                        </div>
-                        <div class="md:w-2/3 p-8">
-                            <div class="flex items-center mb-4">
-                                <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium mr-3">
-                                    Upcoming Event
-                                </span>
-                                <span class="text-sm text-secondary-gray-orange">
-                                    <i class="ri-map-pin-line mr-1"></i>
-                                    Surabaya
-                                </span>
-                            </div>
-                            
-                            <h5 class="text-2xl font-bold text-secondary-dark-brown mb-3">Festival Kuliner Nusantara 2025</h5>
-                            <p class="text-secondary-gray-orange mb-6">
-                                Bergabunglah dengan kami di festival kuliner terbesar Jawa Timur! Dapatkan kesempatan mencicipi 
-                                semua varian produk Renjana dengan harga spesial dan doorprize menarik.
-                            </p>
-                            
-                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                                <div class="flex items-center text-secondary-gray-orange">
-                                    <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                    <span>15-17 Oktober 2025</span>
-                                </div>
-                                <div class="flex items-center text-secondary-gray-orange">
-                                    <i class="ri-time-line text-primary-gold mr-2"></i>
-                                    <span>10:00 - 22:00 WIB</span>
-                                </div>
-                                <div class="flex items-center text-secondary-gray-orange">
-                                    <i class="ri-map-pin-line text-primary-gold mr-2"></i>
-                                    <span>Grand City Mall Surabaya</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Event 2 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <div class="md:flex">
-                        <div class="md:w-1/3">
-                            <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                                 alt="Workshop Cashew" class="w-full h-48 md:h-full object-cover">
-                        </div>
-                        <div class="md:w-2/3 p-8">
-                            <div class="flex items-center mb-4">
-                                <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium mr-3">
-                                    Workshop
-                                </span>
-                                <span class="text-sm text-secondary-gray-orange">
-                                    <i class="ri-map-pin-line mr-1"></i>
-                                    Online & Offline
-                                </span>
-                            </div>
-                            
-                            <h5 class="text-2xl font-bold text-secondary-dark-brown mb-3">Workshop "Mengenal Kacang Mede"</h5>
-                            <p class="text-secondary-gray-orange mb-6">
-                                Pelajari seluk-beluk kacang mede, mulai dari proses penanaman, pengolahan, hingga manfaat kesehatannya. 
-                                Gratis untuk 50 peserta pertama!
-                            </p>
-                            
-                            <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                                <div class="flex items-center text-secondary-gray-orange">
-                                    <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                    <span>5 November 2025</span>
-                                </div>
-                                <div class="flex items-center text-secondary-gray-orange">
-                                    <i class="ri-time-line text-primary-gold mr-2"></i>
-                                    <span>14:00 - 17:00 WIB</span>
-                                </div>
-                                <div class="flex items-center text-secondary-gray-orange">
-                                    <i class="ri-group-line text-primary-gold mr-2"></i>
-                                    <span>50 peserta</span>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Promo Bulan Ini -->
-        <div class="mb-16">
-            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Promo Aktif Bulan Ini</h4>
-            
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-                <!-- Promo 1 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                    <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Promo September" class="w-full h-48 object-cover">
-                        <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                            AKTIF
-                        </div>
-                        <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                            25% OFF
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">September Ceria</h5>
-                        <p class="text-secondary-gray-orange mb-4">
-                            Dapatkan diskon hingga 25% untuk pembelian paket hampers spesial. Cocok untuk hadiah atau konsumsi pribadi.
-                        </p>
-                        <div class="flex justify-between items-center mb-4">
-                            <span class="text-sm text-secondary-gray-orange">
-                                <i class="ri-calendar-line mr-1"></i>
-                                1-30 September 2025
-                            </span>
-                            <span class="bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
-                                Min. Rp 200K
-                            </span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Promo 2 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                    <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Promo Member" class="w-full h-48 object-cover">
-                        <div class="absolute top-4 left-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                            MEMBER
-                        </div>
-                        <div class="absolute top-4 right-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-bold">
-                            Buy 2 Get 1
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">Member Spesial</h5>
-                        <p class="text-secondary-gray-orange mb-4">
-                            Khusus member VIP, beli 2 produk individual dapat 1 gratis. Berlaku untuk semua varian rasa.
-                        </p>
-                        <div class="flex justify-between items-center mb-4">
-                            <span class="text-sm text-secondary-gray-orange">
-                                <i class="ri-calendar-line mr-1"></i>
-                                15 Sept - 15 Okt 2025
-                            </span>
-                            <span class="bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-medium">
-                                VIP Only
-                            </span>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Promo 3 -->
-                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                    <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Promo Corporate" class="w-full h-48 object-cover">
-                        <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                            CORPORATE
-                        </div>
-                        <div class="absolute top-4 right-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                            30% OFF
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">Corporate Gift</h5>
-                        <p class="text-secondary-gray-orange mb-4">
-                            Diskon 30% untuk pembelian corporate hampers dengan minimum order 50 pcs. Custom packaging tersedia.
-                        </p>
-                        <div class="flex justify-between items-center mb-4">
-                            <span class="text-sm text-secondary-gray-orange">
-                                <i class="ri-calendar-line mr-1"></i>
-                                1 Sept - 31 Des 2025
-                            </span>
-                            <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-medium">
-                                Min. 50 pcs
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-        </div>
-        
-            </div>
-        </div>
-        
-        <!-- Logo Kolaborasi Section -->
-        <div class="mb-16">
-            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Partner & Kolaborasi Kami</h4>
-            
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Partner 1 -->
-                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow text-center">
-                    <div class="mb-6">
-                        <img src="{{ asset('assets/img/partner-logo-1.png') }}" 
-                             alt="Buana Coffee Logo" 
-                             class="w-32 h-32 mx-auto object-contain">
-                    </div>
-                    <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Buana Coffee</h5>
-                    <p class="text-sm text-secondary-gray-orange mb-4">Partner Cafe & Restaurant</p>
-                    <div class="flex items-center justify-center text-primary-gold">
-                        <i class="ri-star-fill mr-1"></i>
-                        <span class="text-sm font-semibold">Kolaborasi Sejak 2020</span>
-                    </div>
-                </div>
-
-                <!-- Partner 2 -->
-                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow text-center">
-                    <div class="mb-6">
-                        <img src="{{ asset('assets/img/partner-logo-2.png') }}" 
-                             alt="Warung Nusantara Logo" 
-                             class="w-32 h-32 mx-auto object-contain">
-                    </div>
-                    <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Warung Nusantara</h5>
-                    <p class="text-sm text-secondary-gray-orange mb-4">Partner Retail Chain</p>
-                    <div class="flex items-center justify-center text-primary-gold">
-                        <i class="ri-star-fill mr-1"></i>
-                        <span class="text-sm font-semibold">Kolaborasi Sejak 2019</span>
-                    </div>
-                </div>
-
-                <!-- Partner 3 -->
-                <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow text-center">
-                    <div class="mb-6">
-                        <img src="{{ asset('assets/img/partner-logo-3.png') }}" 
-                             alt="Food Festival Indonesia Logo" 
-                             class="w-32 h-32 mx-auto object-contain">
-                    </div>
-                    <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Food Festival Indonesia</h5>
-                    <p class="text-sm text-secondary-gray-orange mb-4">Partner Event & Exhibition</p>
-                    <div class="flex items-center justify-center text-primary-gold">
-                        <i class="ri-star-fill mr-1"></i>
-                        <span class="text-sm font-semibold">Kolaborasi Sejak 2021</span>
-                    </div>
-                </div>
-            </div>
-            
-            <!-- Call to Action -->
-            <div class="text-center mt-12">
-                <p class="text-lg text-secondary-gray-orange mb-6">
-                    Tertarik berkolaborasi dengan Renjana Cashew?
-                </p>
-                <a href="#kolaborasi" 
-                   class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                    Mulai Kolaborasi Sekarang
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
 
 <!-- Collaboration Section -->
 <section id="kolaborasi" class="py-20 bg-white">
@@ -1138,6 +875,34 @@
     </div>
 </section>
 
+<!-- Modal untuk Event Detail PDF -->
+<div id="eventModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-xl shadow-2xl max-w-4xl w-full mx-4 max-h-[90vh] overflow-hidden">
+        <div class="flex items-center justify-between p-6 border-b border-gray-200">
+            <h3 id="modalTitle" class="text-2xl font-bold text-secondary-dark-brown">Detail Event</h3>
+            <button onclick="closeEventModal()" class="text-gray-400 hover:text-gray-600 transition-colors">
+                <i class="ri-close-line text-2xl"></i>
+            </button>
+        </div>
+        
+        <div class="p-6">
+            <div id="modalContent" class="h-[70vh]">
+                <!-- PDF akan dimuat di sini -->
+                <iframe id="pdfViewer" src="" class="w-full h-full border-0 rounded-lg" title="Event Detail PDF"></iframe>
+            </div>
+        </div>
+        
+        <div class="flex justify-end gap-4 p-6 border-t border-gray-200">
+            <button onclick="downloadPDF()" class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                <i class="ri-download-line mr-2"></i>
+                Download PDF
+            </button>
+            <button onclick="closeEventModal()" class="border-2 border-gray-300 text-gray-700 px-6 py-3 rounded-full font-semibold hover:bg-gray-100 transition-colors">
+                Tutup
+            </button>
+        </div>
+    </div>
+</div>
 
 <script>
 function toggleFaq(button) {
@@ -1158,5 +923,76 @@ function scrollToSection(sectionId) {
         behavior: 'smooth'
     });
 }
+
+// Modal Event Functions
+let currentEventPDF = '';
+
+function openEventModal(eventId) {
+    const modal = document.getElementById('eventModal');
+    const modalTitle = document.getElementById('modalTitle');
+    const pdfViewer = document.getElementById('pdfViewer');
+    
+    // Data event dengan PDF masing-masing
+    const eventData = {
+        'event1': {
+            title: 'Renjana Food Festival Jakarta - Detail Event',
+            pdfUrl: '{{ asset("assets/pdf/renjana-food-festival-jakarta.pdf") }}'
+        },
+        'event2': {
+            title: 'Cashew Cooking Workshop - Detail Event',
+            pdfUrl: '{{ asset("assets/pdf/cashew-cooking-workshop.pdf") }}'
+        },
+        'event3': {
+            title: 'Renjana Health Expo - Detail Event',
+            pdfUrl: '{{ asset("assets/pdf/renjana-health-expo.pdf") }}'
+        }
+    };
+    
+    if (eventData[eventId]) {
+        modalTitle.textContent = eventData[eventId].title;
+        pdfViewer.src = eventData[eventId].pdfUrl;
+        currentEventPDF = eventData[eventId].pdfUrl;
+        
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+    }
+}
+
+function closeEventModal() {
+    const modal = document.getElementById('eventModal');
+    const pdfViewer = document.getElementById('pdfViewer');
+    
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    pdfViewer.src = '';
+    document.body.style.overflow = 'auto';
+}
+
+function downloadPDF() {
+    if (currentEventPDF) {
+        // Membuat link download
+        const link = document.createElement('a');
+        link.href = currentEventPDF;
+        link.download = 'event-detail-renjana.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+}
+
+// Tutup modal ketika mengklik di luar area modal
+document.getElementById('eventModal').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeEventModal();
+    }
+});
+
+// Tutup modal dengan tombol ESC
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape') {
+        closeEventModal();
+    }
+});
 </script>
 @endsection

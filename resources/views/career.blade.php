@@ -100,9 +100,30 @@
             </p>
         </div>
         
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+        <!-- Filter Kategori Jabatan -->
+        <div class="mb-12">
+            <div class="flex flex-wrap justify-center gap-4">
+                <button onclick="filterJobs('all')" class="filter-btn active bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-all">
+                    Semua Posisi
+                </button>
+                <button onclick="filterJobs('fulltime')" class="filter-btn bg-white border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                    Full-time
+                </button>
+                <button onclick="filterJobs('parttime')" class="filter-btn bg-white border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                    Part-time
+                </button>
+                <button onclick="filterJobs('intern')" class="filter-btn bg-white border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                    Internship
+                </button>
+                <button onclick="filterJobs('freelance')" class="filter-btn bg-white border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                    Freelance
+                </button>
+            </div>
+        </div>
+        
+        <div id="jobsContainer" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <!-- Job 1 -->
-            <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow">
+            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="fulltime">
                 <div class="flex justify-between items-start mb-6">
                     <div>
                         <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">Digital Marketing Manager</h4>
@@ -141,9 +162,9 @@
                 </div>
                 
                 <div class="flex gap-3">
-                    <button class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                        Lamar Sekarang
-                    </button>
+                    <a href="{{ route('career.detail', 'digital-marketing-manager') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                        Lihat Detail
+                    </a>
                     <button class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
                         <i class="ri-bookmark-line"></i>
                     </button>
@@ -151,7 +172,7 @@
             </div>
 
             <!-- Job 2 -->
-            <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow">
+            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="fulltime">
                 <div class="flex justify-between items-start mb-6">
                     <div>
                         <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">Production Supervisor</h4>
@@ -200,7 +221,7 @@
             </div>
 
             <!-- Job 3 -->
-            <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow">
+            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="fulltime">
                 <div class="flex justify-between items-start mb-6">
                     <div>
                         <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">Sales Executive</h4>
@@ -249,12 +270,12 @@
             </div>
 
             <!-- Job 4 -->
-            <div class="bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow">
+            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="parttime">
                 <div class="flex justify-between items-start mb-6">
                     <div>
-                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">Graphic Designer</h4>
+                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">Social Media Admin</h4>
                         <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="bg-gradient-gold text-white px-3 py-1 rounded-full text-sm">Full-time</span>
+                            <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm">Part-time</span>
                             <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">Creative</span>
                             <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Remote</span>
                         </div>
@@ -291,6 +312,84 @@
                     <button class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                         Lamar Sekarang
                     </button>
+                    <button class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
+                        <i class="ri-bookmark-line"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Job 5 - Internship -->
+            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="intern">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">Marketing Intern</h4>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-green-500 text-white px-3 py-1 rounded-full text-sm">Internship</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">Marketing</span>
+                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm">Surabaya</span>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-lg font-bold text-primary-gold">Rp 1.5-2 Juta</div>
+                        <div class="text-sm text-secondary-gray-orange">/bulan</div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4 mb-6">
+                    <div>
+                        <h5 class="font-bold text-secondary-dark-brown mb-2">Tanggung Jawab:</h5>
+                        <ul class="text-secondary-gray-orange space-y-1 text-sm">
+                            <li>• Membantu campaign digital marketing</li>
+                            <li>• Membuat content untuk social media</li>
+                            <li>• Riset pasar dan kompetitor</li>
+                            <li>• Support event marketing</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="flex gap-3">
+                    <a href="{{ route('career.detail', 'marketing-intern') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                        Lihat Detail
+                    </a>
+                    <button class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
+                        <i class="ri-bookmark-line"></i>
+                    </button>
+                </div>
+            </div>
+
+            <!-- Job 6 - Freelance -->
+            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="freelance">
+                <div class="flex justify-between items-start mb-6">
+                    <div>
+                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">Content Writer</h4>
+                        <div class="flex flex-wrap gap-2 mb-4">
+                            <span class="bg-orange-500 text-white px-3 py-1 rounded-full text-sm">Freelance</span>
+                            <span class="bg-pink-100 text-pink-800 px-3 py-1 rounded-full text-sm">Content</span>
+                            <span class="bg-yellow-100 text-yellow-800 px-3 py-1 rounded-full text-sm">Remote</span>
+                        </div>
+                    </div>
+                    <div class="text-right">
+                        <div class="text-lg font-bold text-primary-gold">Rp 50-100K</div>
+                        <div class="text-sm text-secondary-gray-orange">/artikel</div>
+                    </div>
+                </div>
+                
+                <div class="space-y-4 mb-6">
+                    <div>
+                        <h5 class="font-bold text-secondary-dark-brown mb-2">Tanggung Jawab:</h5>
+                        <ul class="text-secondary-gray-orange space-y-1 text-sm">
+                            <li>• Menulis artikel blog dan website</li>
+                            <li>• Membuat copy untuk social media</li>
+                            <li>• Riset topik dan keyword SEO</li>
+                            <li>• Edit dan proofread content</li>
+                        </ul>
+                    </div>
+                </div>
+                
+                <div class="flex gap-3">
+                    <a href="{{ route('career.detail', 'content-writer-freelance') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                        Lihat Detail
+                    </a>
                     <button class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
                         <i class="ri-bookmark-line"></i>
                     </button>
@@ -578,4 +677,49 @@
         </div>
     </div>
 </section>
+
+<script>
+// Filter Jobs by Category
+function filterJobs(category) {
+    const jobCards = document.querySelectorAll('.job-card');
+    const filterBtns = document.querySelectorAll('.filter-btn');
+    
+    // Update active button
+    filterBtns.forEach(btn => {
+        btn.classList.remove('active', 'bg-gradient-gold', 'text-white');
+        btn.classList.add('bg-white', 'border-2', 'border-primary-gold', 'text-primary-gold');
+    });
+    
+    event.target.classList.add('active', 'bg-gradient-gold', 'text-white');
+    event.target.classList.remove('bg-white', 'border-2', 'border-primary-gold', 'text-primary-gold');
+    
+    // Filter job cards
+    jobCards.forEach(card => {
+        if (category === 'all' || card.getAttribute('data-category') === category) {
+            card.style.display = 'block';
+            card.style.animation = 'fadeIn 0.5s ease-in-out';
+        } else {
+            card.style.display = 'none';
+        }
+    });
+}
+
+// Add CSS for animation
+const style = document.createElement('style');
+style.textContent = `
+    @keyframes fadeIn {
+        from { opacity: 0; transform: translateY(20px); }
+        to { opacity: 1; transform: translateY(0); }
+    }
+    
+    .job-card {
+        transition: all 0.3s ease-in-out;
+    }
+    
+    .filter-btn {
+        transition: all 0.3s ease-in-out;
+    }
+`;
+document.head.appendChild(style);
+</script>
 @endsection

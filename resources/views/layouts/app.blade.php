@@ -102,7 +102,7 @@
                         <a href="{{ route('product') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('product') ? 'text-primary-gold font-semibold' : '' }}">
                             Produk
                         </a>
-                        <a href="{{ route('home') }}#event" class="text-secondary-dark-brown hover:text-primary-gold transition-colors">
+                        <a href="{{ route('event') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors">
                             Event
                         </a>
                         <a href="{{ route('shop') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('shop') ? 'text-primary-gold font-semibold' : '' }}">
@@ -143,7 +143,7 @@
                     <a href="{{ route('product') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('product') ? 'text-primary-gold font-semibold' : '' }}">
                         Produk
                     </a>
-                    <a href="{{ route('home') }}#event" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors">
+                    <a href="{{ route('event') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors">
                         Event
                     </a>
                     <a href="{{ route('shop') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('shop') ? 'text-primary-gold font-semibold' : '' }}">
