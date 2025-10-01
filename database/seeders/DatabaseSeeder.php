@@ -21,8 +21,9 @@ class DatabaseSeeder extends Seeder
         ]);
 
         $this->call([
-            ShopSeeder::class,
-            ContactSeeder::class,
+            // ShopSeeder::class,
+            // ContactSeeder::class,
+            BannerSeeder::class,
         ]);
     }
 }

@@ -9,7 +9,7 @@ use App\Http\Controllers\ShopController;
 use App\Http\Controllers\CollaborationController;
 use App\Http\Controllers\ContactController;
 use App\Http\Controllers\FaqController;
-use App\Http\Controllers\CareerController;
+use App\Http\Controllers\CarrierController;
 
 /*
 |--------------------------------------------------------------------------
@@ -28,8 +28,8 @@ Route::get('/product', [ProductController::class, 'index'])->name('product');
 Route::get('/event', [EventController::class, 'index'])->name('event');
 Route::get('/shop', [ShopController::class, 'index'])->name('shop');
 Route::get('/collaboration', [CollaborationController::class, 'index'])->name('collaboration');
-Route::get('/carrier', [CareerController::class, 'index'])->name('carrier');
-Route::get('/carrier/{slug}', [CareerController::class, 'detail'])->name('carrier.detail');
+Route::get('/carrier', [CarrierController::class, 'index'])->name('carrier');
+Route::get('/carrier/{id}', [CarrierController::class, 'show'])->name('carrier.detail');
 Route::get('/contact', [ContactController::class, 'index'])->name('contact');
 Route::get('/faq', [FaqController::class, 'index'])->name('faq');
 

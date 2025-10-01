@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Carriers\Schemas;
 
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Textarea;
 use Filament\Schemas\Schema;
 
 class CarrierForm
@@ -16,6 +17,12 @@ class CarrierForm
                 TextInput::make('division')
                     ->required(),
                 TextInput::make('city')
+                    ->required(),
+                Textarea::make('description')
+                    ->required(),
+                Textarea::make('qualification')
+                    ->required(),
+                Textarea::make('benefits')
                     ->required(),
                 \Filament\Forms\Components\Select::make('type')
                     ->required()

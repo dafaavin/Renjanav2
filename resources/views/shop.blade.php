@@ -218,15 +218,17 @@
             <div class="max-w-4xl mx-auto">
                 <div class="relative bg-secondary-dark-brown rounded-2xl p-8 text-center">
                     <div class="relative bg-light rounded-xl p-12">
-                        <i class="ri-play-circle-line text-6xl text-primary-gold mb-4"></i>
+                        <div class="mb-6">
+                            <video
+                                src="{{ asset($offlineShop['video']) }}"
+                                class="w-full h-auto rounded-lg shadow-lg"
+                                controls
+                                poster="{{ asset('assets/img/outlet-1.jpeg') }}"></video>
+                        </div>
                         <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Video Petunjuk Arah</h5>
                         <p class="text-secondary-gray-orange mb-6">
                             Panduan lengkap menuju outlet Renjana Cashew di Pakuwon Mall Surabaya
                         </p>
-                        <button class="bg-gradient-gold text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                            <i class="ri-play-line mr-2"></i>
-                            Tonton Video
-                        </button>
                     </div>
                 </div>
             </div>
