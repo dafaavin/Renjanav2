@@ -5,11 +5,13 @@
 @section('content')
 <!-- Banner Shop -->
 <section class="relative h-96 flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-gold opacity-90"></div>
-    <div class="absolute inset-0 bg-black opacity-20"></div>
-
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
-    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1472851294608-062f824d29cc?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
+    @if($banners && $banners->banner_file)
+    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @else
+    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @endif
     </div>
 
     <div class="relative z-10 text-center text-white px-4">

@@ -3,6 +3,7 @@
 namespace App\Http\Controllers;
 
 use App\Models\Shop;
+use App\Models\Banner;
 use Illuminate\Http\Request;
 
 class ShopController extends Controller
@@ -10,6 +11,9 @@ class ShopController extends Controller
     public function index()
     {
         $onlineShops = Shop::latest()->get();
+
+        $banners = Banner::where('banner_key', 'shop')
+            ->first();
 
         // Offline shop data
         $offlineShop = [
@@ -38,6 +42,6 @@ class ShopController extends Controller
             ]
         ];
 
-        return view('shop', compact('onlineShops', 'offlineShop'));
+        return view('shop', compact('onlineShops', 'offlineShop', 'banners'));
     }
 }
