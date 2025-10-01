@@ -3,15 +3,25 @@
 @section('title', 'Home - Renjana Cashew')
 
 @section('content')
-<!-- Hero Banner with Video -->
+
+<!-- Hero Banner with Video or Image -->
 <section class="relative h-screen flex items-center justify-center overflow-hidden">
-    <!-- Video Background -->
+    <!-- Banner Background -->
     <div class="absolute inset-0 w-full h-full">
+        @if($banners && $banners->banner_file)
+        @if($banners->is_video)
         <video class="w-full h-full object-cover" autoplay muted loop playsinline>
-            <source src="{{ asset('assets/img/Hero_Vid.mp4') }}" type="video/mp4">
-            <!-- Fallback background image for browsers that don't support video -->
-            <div class="w-full h-full bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1599599810694-57a2ca8276a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2370&q=80');"></div>
+            <source src="{{ asset('storage/' . $banners->banner_file) }}" type="video/mp4">
+            <!-- Fallback for browsers that don't support video -->
+            <img src="{{ asset('assets/img/home/fallback-banner.jpg') }}" alt="Renjana Cashew Banner" class="w-full h-full object-cover">
         </video>
+        @else
+        <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="Renjana Cashew Banner" class="w-full h-full object-cover">
+        @endif
+        @else
+        <!-- Default background if no banner is available -->
+        <img src="{{ asset('assets/img/home/default-banner.jpg') }}" alt="Default Banner" class="w-full h-full object-cover">
+        @endif
         <!-- Dark overlay for better text readability -->
         <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
     </div>
@@ -156,74 +166,39 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-            <!-- Produk 1 -->
+
+            @forelse($featuredProducts as $product)
+            <!-- Product Card -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
-                    <img src="{{ asset('assets/img/home/bestseller1.jpg') }}"
-                        alt="Original Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <img src="{{ asset('storage/' . $product->image) }}"
+                        alt="{{ $product->product_name }}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+                    @if($product->category)
                     <div class="absolute top-4 left-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
-                        Terlaris
+                        {{ ucfirst(str_replace('-', ' ', $product->category)) }}
+                    </div>
+                    @endif
+                    <div class="absolute top-4 right-4 bg-white text-secondary-dark-brown px-3 py-1 rounded-full text-sm font-medium">
+                        {{ ucfirst($product->type) }}
                     </div>
                 </div>
                 <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Original</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        Kacang mede original dengan cita rasa gurih alami, tanpa tambahan penyedap.
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
+                    <p class="text-secondary-gray-orange mb-4 line-clamp-2">
+                        {{ $product->description }}
                     </p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-2xl font-bold text-primary-gold">Rp 85.000</span>
+                    <div class="flex justify-end items-center">
                         <a href="{{ route('product') }}" class="bg-gradient-gold text-white px-4 py-2 rounded-full hover:opacity-90 transition-opacity">
-                            Pesan
+                            Lihat Detail
                         </a>
                     </div>
                 </div>
             </div>
-
-            <!-- Produk 2 -->
-            <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
-                <div class="relative overflow-hidden">
-                    <img src="{{ asset('assets/img/home/bestseller2.jpg') }}"
-                        alt="Honey Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
-                    <div class="absolute top-4 left-4 bg-secondary-gray-orange text-white px-3 py-1 rounded-full text-sm font-medium">
-                        Premium
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Honey</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        Perpaduan manis madu alami dengan gurihnya kacang mede premium pilihan.
-                    </p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-2xl font-bold text-primary-gold">Rp 95.000</span>
-                        <a href="{{ route('product') }}" class="bg-gradient-gold text-white px-4 py-2 rounded-full hover:opacity-90 transition-opacity">
-                            Pesan
-                        </a>
-                    </div>
-                </div>
+            @empty
+            <div class="col-span-3 text-center py-8">
+                <p class="text-secondary-gray-orange text-lg">Belum ada produk unggulan yang tersedia.</p>
             </div>
-
-            <!-- Produk 3 -->
-            <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
-                <div class="relative overflow-hidden">
-                    <img src="{{ asset('assets/img/home/bestseller3.jpg') }}"
-                        alt="Spicy Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
-                    <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-medium">
-                        Spesial
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Spicy</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        Sensasi pedas yang menggugah selera dengan bumbu rempah tradisional Indonesia.
-                    </p>
-                    <div class="flex justify-between items-center">
-                        <span class="text-2xl font-bold text-primary-gold">Rp 90.000</span>
-                        <a href="{{ route('product') }}" class="bg-gradient-gold text-white px-4 py-2 rounded-full hover:opacity-90 transition-opacity">
-                            Pesan
-                        </a>
-                    </div>
-                </div>
-            </div>
+            @endforelse
         </div>
 
         <div class="text-center mt-12">
@@ -324,13 +299,14 @@
         <!-- Customer Testimonials -->
         <div id="customer-testimonials" class="testimonial-content active">
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Testimoni Screenshot 1 -->
+                @forelse ($testimonials as $testimonial)
+                <!-- Testimonial Card -->
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
                     <div class="p-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
                         <div class="flex items-center justify-between">
                             <div class="flex items-center">
                                 <i class="ri-shopping-bag-line text-2xl mr-2"></i>
-                                <span class="font-semibold">Shopee Review</span>
+                                <span class="font-semibold">Customer Review</span>
                             </div>
                             <div class="flex text-yellow-300">
                                 <i class="ri-star-fill text-sm"></i>
@@ -341,55 +317,15 @@
                             </div>
                         </div>
                     </div>
-                    <img src="{{ asset('assets/img/testimoni1.jpg') }}"
-                        alt="Testimoni Shopee Maya Lestari"
-                        class="w-full h-64 object-cover">
-
-                </div>
-
-                <!-- Testimoni Screenshot 2 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <div class="p-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center">
-                                <i class="ri-shopping-bag-line text-2xl mr-2"></i>
-                                <span class="font-semibold">Shopee Review</span>
-                            </div>
-                            <div class="flex text-yellow-300">
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <img src="{{ asset('assets/img/testimoni2.jpg') }}"
-                        alt="Testimoni Shopee Maya Lestari"
+                    <img src="{{ asset('storage/' . $testimonial->image) }}"
+                        alt="Testimonial"
                         class="w-full h-64 object-cover">
                 </div>
-
-                <!-- Testimoni Screenshot 3 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <div class="p-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center">
-                                <i class="ri-shopping-bag-line text-2xl mr-2"></i>
-                                <span class="font-semibold">Shopee Review</span>
-                            </div>
-                            <div class="flex text-yellow-300">
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                            </div>
-                        </div>
-                    </div>
-                    <img src="{{ asset('assets/img/testimoni3.jpg') }}"
-                        alt="Testimoni Shopee Maya Lestari"
-                        class="w-full h-64 object-cover">
+                @empty
+                <div class="col-span-3 text-center py-8">
+                    <p class="text-secondary-gray-orange text-lg">Belum ada testimonial yang tersedia.</p>
                 </div>
+                @endforelse
             </div>
         </div>
 </section>
@@ -514,208 +450,32 @@
         </div>
 
         <!-- FAQ Categories -->
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
-            <!-- Product & Quality -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
-                onclick="scrollToSection('product-quality-faq')">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-product-hunt-line text-2xl text-white"></i>
+        <div class="space-y-4 max-w-4xl mx-auto">
+            @forelse($faqs as $faq)
+            <!-- FAQ Item -->
+            <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
+                <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
+                    onclick="toggleFaq(this)">
+                    <div class="flex justify-between items-center">
+                        <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
+                            {{ $faq->question }}
+                        </h4>
+                        <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
+                    </div>
+                </button>
+                <div class="px-6 pb-4 hidden">
+                    <p class="text-secondary-gray-orange">
+                        {{ $faq->answer }}
+                    </p>
                 </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Produk & Kualitas</h4>
-                <p class="text-secondary-gray-orange mb-4 text-sm">
-                    Pertanyaan seputar produk, kualitas, sertifikasi, dan spesifikasi kacang mede
-                </p>
-                <div class="text-primary-gold font-semibold">8 Pertanyaan</div>
             </div>
-
-            <!-- Order & Shipping -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
-                onclick="scrollToSection('order-shipping-faq')">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-truck-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Pemesanan & Pengiriman</h4>
-                <p class="text-secondary-gray-orange mb-4 text-sm">
-                    Cara pemesanan, metode pembayaran, ongkos kirim, dan tracking pengiriman
-                </p>
-                <div class="text-primary-gold font-semibold">12 Pertanyaan</div>
+            @empty
+            <!-- No FAQs available -->
+            <div class="text-center py-8">
+                <p class="text-secondary-gray-orange text-lg">Belum ada FAQ yang tersedia.</p>
             </div>
-
-            <!-- Partnership & Business -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
-                onclick="scrollToSection('partnership-business-faq')">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-handshake-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Kemitraan & Bisnis</h4>
-                <p class="text-secondary-gray-orange mb-4 text-sm">
-                    Program reseller, partnership, affiliate, dan kerjasama bisnis lainnya
-                </p>
-                <div class="text-primary-gold font-semibold">6 Pertanyaan</div>
-            </div>
+            @endforelse
         </div>
-
-        <!-- Product & Quality FAQ -->
-        <div id="product-quality-faq" class="mb-16">
-            <div class="text-center mb-12">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-product-hunt-line text-2xl text-white"></i>
-                </div>
-                <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Produk & Kualitas</h2>
-                <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
-            </div>
-
-            <div class="space-y-4 max-w-4xl mx-auto">
-                <!-- FAQ Item 1 -->
-                <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
-                    <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
-                        <div class="flex justify-between items-center">
-                            <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
-                                Apa yang membedakan kacang mede Renjana dengan produk lain di pasaran?
-                            </h4>
-                            <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
-                        </div>
-                    </button>
-                    <div class="px-6 pb-4 hidden">
-                        <p class="text-secondary-gray-orange">
-                            Kacang mede Renjana dipilih dari bahan baku premium dengan standar kualitas internasional. Kami menggunakan proses roasting yang tepat untuk menghasilkan tekstur renyah dan rasa gurih alami. Produk kami telah tersertifikasi HACCP, ISO 22000, dan mendapat sertifikat halal MUI. Selain itu, kami tidak menggunakan MSG, pengawet buatan, atau bahan kimia berbahaya.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 2 -->
-                <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
-                    <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
-                        <div class="flex justify-between items-center">
-                            <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
-                                Berapa lama masa simpan produk kacang mede Renjana?
-                            </h4>
-                            <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
-                        </div>
-                    </button>
-                    <div class="px-6 pb-4 hidden">
-                        <p class="text-secondary-gray-orange">
-                            Masa simpan kacang mede Renjana adalah 12 bulan dari tanggal produksi jika disimpan dalam kondisi yang tepat (tempat sejuk, kering, dan tertutup rapat). Setelah kemasan dibuka, disarankan untuk menghabiskan dalam waktu 1-2 bulan untuk menjaga kualitas rasa dan tekstur optimal. Simpan dalam wadah kedap udara setelah dibuka.
-                        </p>
-                    </div>
-                </div>
-
-                <!-- FAQ Item 3 -->
-                <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
-                    <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
-                        <div class="flex justify-between items-center">
-                            <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
-                                Apakah semua produk Renjana sudah bersertifikat halal?
-                            </h4>
-                            <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
-                        </div>
-                    </button>
-                    <div class="px-6 pb-4 hidden">
-                        <p class="text-secondary-gray-orange">
-                            Ya, semua produk kacang mede Renjana telah memiliki sertifikat halal dari MUI (Majelis Ulama Indonesia). Kami juga memiliki sertifikasi internasional lainnya seperti HACCP, ISO 22000 untuk keamanan pangan, dan GMP (Good Manufacturing Practice) untuk memastikan proses produksi yang higienis dan berkualitas.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Order & Shipping FAQ -->
-        <div id="order-shipping-faq" class="mb-16">
-            <div class="text-center mb-12">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-truck-line text-2xl text-white"></i>
-                </div>
-                <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Pemesanan & Pengiriman</h2>
-                <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
-            </div>
-
-            <div class="space-y-4 max-w-4xl mx-auto">
-                <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
-                    <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
-                        <div class="flex justify-between items-center">
-                            <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
-                                Bagaimana cara memesan produk Renjana Cashew?
-                            </h4>
-                            <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
-                        </div>
-                    </button>
-                    <div class="px-6 pb-4 hidden">
-                        <p class="text-secondary-gray-orange">
-                            Anda bisa memesan melalui: 1) Website resmi renjanacashew.com, 2) Marketplace (Shopee, Tokopedia, Blibli), 3) WhatsApp Business di +62 812-3456-789, 4) Datang langsung ke outlet Pakuwon Mall. Untuk pemesanan grosir/dalam jumlah besar, hubungi tim sales kami untuk mendapatkan harga khusus.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
-                    <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
-                        <div class="flex justify-between items-center">
-                            <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
-                                Berapa ongkos kirim ke seluruh Indonesia?
-                            </h4>
-                            <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
-                        </div>
-                    </button>
-                    <div class="px-6 pb-4 hidden">
-                        <p class="text-secondary-gray-orange">
-                            Ongkos kirim bervariasi berdasarkan lokasi dan berat paket. Untuk pembelian minimal Rp 150.000, kami berikan free ongkir ke seluruh Java. Estimasi biaya: Jabodetabek (Rp 15.000), Jawa (Rp 20.000), Sumatra/Kalimantan (Rp 30.000), Sulawesi/Papua (Rp 40.000). Gunakan kurir terpercaya: JNE, J&T, SiCepat, atau Anteraja.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Partnership FAQ -->
-        <div id="partnership-business-faq" class="mb-16">
-            <div class="text-center mb-12">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-handshake-line text-2xl text-white"></i>
-                </div>
-                <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Kemitraan & Bisnis</h2>
-                <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
-            </div>
-
-            <div class="space-y-4 max-w-4xl mx-auto">
-                <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
-                    <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
-                        <div class="flex justify-between items-center">
-                            <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
-                                Bagaimana cara bergabung menjadi reseller Renjana?
-                            </h4>
-                            <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
-                        </div>
-                    </button>
-                    <div class="px-6 pb-4 hidden">
-                        <p class="text-secondary-gray-orange">
-                            Daftar melalui email sales@renjanacashew.com atau WhatsApp +62 823-4567-890. Syarat: memiliki toko fisik/online, komitmen minimum order, dan mengikuti training produk. Benefit: margin 15-35%, support marketing, training gratis, dan sistem dropship. Ada 3 level: Silver (15%), Gold (25%), dan Platinum (35%) dengan syarat berbeda.
-                        </p>
-                    </div>
-                </div>
-
-                <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
-                    <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
-                        <div class="flex justify-between items-center">
-                            <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
-                                Apakah ada program affiliate marketing?
-                            </h4>
-                            <i class="ri-arrow-down-s-line text-2xl text-primary-gold transform transition-transform"></i>
-                        </div>
-                    </button>
-                    <div class="px-6 pb-4 hidden">
-                        <p class="text-secondary-gray-orange">
-                            Ya, kami memiliki program affiliate dengan komisi 10% dari setiap penjualan. Cocok untuk content creator, blogger, dan influencer. Benefit: link tracking khusus, dashboard analytics, payment bulanan, dan bonus tier untuk top performer. Minimum payout Rp 100.000 dengan cookie duration 30 hari.
-                        </p>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
 </section>
 
 
@@ -735,122 +495,43 @@
 
         <!-- Types of Collaboration -->
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-            <!-- Partnership -->
+            @forelse($collaborations as $collaboration)
+            <!-- Collaboration Item -->
             <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
                 <div class="text-center mb-6">
-                    <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                    <!-- <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
                         <i class="ri-handshake-line text-3xl text-white"></i>
-                    </div>
-                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">Partnership</h4>
+                    </div> -->
+                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">{{ $collaboration->title }}</h4>
                     <p class="text-secondary-gray-orange mb-6">
-                        Strategic business partnerships for mutual growth
+                        {{ $collaboration->description }}
                     </p>
                 </div>
 
                 <div class="mb-6">
                     <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
                     <ul class="space-y-2 text-secondary-gray-orange text-sm">
+                        @foreach(explode("\n", $collaboration->benefits) as $benefit)
+                        @if(!empty(trim($benefit)))
                         <li class="flex items-center">
                             <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Joint marketing campaigns</span>
+                            <span>{{ trim($benefit) }}</span>
                         </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Product co-development</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Market expansion opportunities</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Shared resources and expertise</span>
-                        </li>
+                        @endif
+                        @endforeach
                     </ul>
                 </div>
 
-                <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                <!-- <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                     Learn More
-                </button>
+                </button> -->
             </div>
-
-            <!-- Reseller Program -->
-            <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="text-center mb-6">
-                    <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-store-3-line text-3xl text-white"></i>
-                    </div>
-                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">Reseller Program</h4>
-                    <p class="text-secondary-gray-orange mb-6">
-                        Join our network of authorized resellers
-                    </p>
-                </div>
-
-                <div class="mb-6">
-                    <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
-                    <ul class="space-y-2 text-secondary-gray-orange text-sm">
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Competitive wholesale pricing</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Marketing support materials</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Product training sessions</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Exclusive territory rights</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                    Learn More
-                </button>
+            @empty
+            <!-- No collaborations available -->
+            <div class="col-span-3 text-center py-8">
+                <p class="text-secondary-gray-orange text-lg">Belum ada program kolaborasi yang tersedia.</p>
             </div>
-
-            <!-- Affiliate Marketing -->
-            <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="text-center mb-6">
-                    <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-links-line text-3xl text-white"></i>
-                    </div>
-                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">Affiliate Marketing</h4>
-                    <p class="text-secondary-gray-orange mb-6">
-                        Earn commissions by promoting our products
-                    </p>
-                </div>
-
-                <div class="mb-6">
-                    <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
-                    <ul class="space-y-2 text-secondary-gray-orange text-sm">
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Up to 15% commission</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Real-time tracking dashboard</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Marketing materials provided</span>
-                        </li>
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>Monthly bonus incentives</span>
-                        </li>
-                    </ul>
-                </div>
-
-                <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                    Learn More
-                </button>
-            </div>
+            @endforelse
         </div>
 
         <!-- CTA Section -->
