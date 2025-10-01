@@ -15,7 +15,6 @@ return new class extends Migration
             $table->id();
             $table->text('question');
             $table->text('answer');
-            $table->enum('type', ['product-quality', 'order-delivery', 'partnership-business']);
             $table->timestamps();
         });
     }
