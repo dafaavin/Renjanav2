@@ -408,7 +408,7 @@
         <div class="p-6">
             <div class="h-[70vh]">
                 <iframe id="brochurePdfViewer"
-                    src="{{ asset('assets/pdf/renjana-event-brochure.pdf') }}"
+                    src="{{ asset('assets/event.pdf') }}"
                     class="w-full h-full border-0 rounded-lg"
                     title="Event Brochure PDF">
                 </iframe>
