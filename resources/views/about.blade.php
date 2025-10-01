@@ -7,7 +7,11 @@
 <section class="relative h-96 flex items-center justify-center bg-gradient-to-r from-renjana-brown to-renjana-gray-orange">
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
-    <div class="absolute inset-0 bg-cover bg-center bg-opacity-50" style="background-image: url('{{ asset('assets/img/about_us/banner.jpg') }}')"></div>
+    @if($banners && $banners->banner_file)
+    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @else
+    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @endif
     </div>
     <div class="relative z-10 text-center text-white px-4">
         <h1 class="text-4xl md:text-6xl font-bold mb-4">Tentang Renjana</h1>
@@ -21,7 +25,7 @@
 </section>
 
 <!-- Our Story -->
- <!-- Profil Perusahaan & Produk -->
+<!-- Profil Perusahaan & Produk -->
 <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
@@ -45,11 +49,11 @@
                     </p>
                 </div>
             </div>
-            
+
             <div class="relative">
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/about_us/renjana_story.jpg') }}" 
-                         alt="Renjana Factory" class="w-full h-96 object-cover">
+                    <img src="{{ asset('assets/img/about_us/renjana_story.jpg') }}"
+                        alt="Renjana Factory" class="w-full h-96 object-cover">
                 </div>
                 <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-light rounded-2xl flex items-center justify-center shadow-lg">
                     <div class="text-center">
@@ -76,7 +80,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}" 
+                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}"
                         alt="Cashew Production" class="w-full h-96 object-cover">
                 </div>
 
@@ -117,8 +121,8 @@
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
                     <div class="md:col-span-1">
                         <div class="relative rounded-2xl overflow-hidden shadow-xl mx-auto max-w-xs">
-                            <img src="{{ asset('assets/img/Founder.jpg') }}" 
-                                 alt="Founder" class="w-full h-80 object-cover">
+                            <img src="{{ asset('assets/img/Founder.jpg') }}"
+                                alt="Founder" class="w-full h-80 object-cover">
                         </div>
                         <div class="text-center mt-6">
                             <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Bapak Founder</h4>
@@ -215,40 +219,23 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
             <!-- Eksternal Values -->
             <div>
                 <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Nilai Eksternal</h4>
                 <div class="space-y-6">
-                    <div class="flex items-start">
-                        <div class="w-12 h-12 bg-primary-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                            <i class="ri-customer-service-2-line text-xl text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Customer First</h5>
-                            <p class="text-secondary-gray-orange">Kepuasan dan kebahagiaan pelanggan adalah prioritas utama dalam setiap keputusan bisnis.</p>
-                        </div>
+                    <div>
+                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Customer First</h5>
+                        <p class="text-secondary-gray-orange">Kepuasan dan kebahagiaan pelanggan adalah prioritas utama dalam setiap keputusan bisnis.</p>
                     </div>
-                    
-                    <div class="flex items-start">
-                        <div class="w-12 h-12 bg-primary-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                            <i class="ri-award-line text-xl text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Quality Excellence</h5>
-                            <p class="text-secondary-gray-orange">Komitmen terhadap kualitas premium yang konsisten dan terus meningkat.</p>
-                        </div>
+                    <div>
+                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Quality Excellence</h5>
+                        <p class="text-secondary-gray-orange">Komitmen terhadap kualitas premium yang konsisten dan terus meningkat.</p>
                     </div>
-                    
-                    <div class="flex items-start">
-                        <div class="w-12 h-12 bg-primary-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                            <i class="ri-handshake-line text-xl text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Trust & Integrity</h5>
-                            <p class="text-secondary-gray-orange">Membangun kepercayaan melalui transparansi dan integritas dalam setiap interaksi.</p>
-                        </div>
+                    <div>
+                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Trust & Integrity</h5>
+                        <p class="text-secondary-gray-orange">Membangun kepercayaan melalui transparansi dan integritas dalam setiap interaksi.</p>
                     </div>
                 </div>
             </div>
@@ -266,7 +253,7 @@
                             <p class="text-secondary-gray-orange">Kekuatan tim yang solid dan kolaboratif untuk mencapai tujuan bersama.</p>
                         </div>
                     </div>
-                    
+
                     <div class="flex items-start">
                         <div class="w-12 h-12 bg-secondary-gray-orange rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                             <i class="ri-lightbulb-line text-xl text-white"></i>
@@ -276,7 +263,7 @@
                             <p class="text-secondary-gray-orange">Semangat inovasi berkelanjutan untuk menghadirkan produk dan layanan terbaik.</p>
                         </div>
                     </div>
-                    
+
                     <div class="flex items-start">
                         <div class="w-12 h-12 bg-secondary-gray-orange rounded-full flex items-center justify-center mr-4 flex-shrink-0">
                             <i class="ri-plant-line text-xl text-white"></i>
@@ -302,7 +289,7 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
             <!-- Quality -->
             <div class="bg-white rounded-xl p-8 shadow-lg text-center hover:shadow-xl transition-shadow">

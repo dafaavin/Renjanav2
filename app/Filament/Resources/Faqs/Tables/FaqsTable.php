@@ -18,8 +18,6 @@ class FaqsTable
                     ->searchable(),
                 TextColumn::make('answer')
                     ->searchable(),
-                TextColumn::make('type')
-                    ->searchable(),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()

@@ -22,6 +22,12 @@ class CarriersTable
                     ->searchable(),
                 TextColumn::make('type')
                     ->searchable(),
+                TextColumn::make('description')
+                    ->searchable(),
+                TextColumn::make('qualification')
+                    ->searchable(),
+                TextColumn::make('benefits')
+                    ->searchable(),
                 TextColumn::make('range_salary')
                     ->searchable(),
                 TextColumn::make('created_at')

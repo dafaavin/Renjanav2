@@ -5,19 +5,21 @@
 @section('content')
 <!-- Banner Event -->
 <section class="relative h-96 flex items-center justify-center overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-gold opacity-90"></div>
-    <div class="absolute inset-0 bg-black opacity-20"></div>
-    
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
-    <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2069&q=80');">
+    @if($banners && $banners->banner_file)
+    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="Event Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @else
+    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="Event Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @endif
     </div>
-    
+
     <div class="relative z-10 text-center text-white px-4">
         <h1 class="text-5xl md:text-6xl font-bold mb-6">Event & Promo</h1>
         <p class="text-xl md:text-2xl max-w-2xl mx-auto mb-8">
             Jangan lewatkan event menarik dan promo spesial dari Renjana Cashew
         </p>
-        
+
         <div class="flex flex-col sm:flex-row justify-center gap-4">
             <button onclick="openEventBrochureModal()" class="bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-file-pdf-line mr-2"></i>
@@ -42,121 +44,56 @@
         <!-- Event yang Sedang Berlangsung -->
         <div class="mb-16">
             <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Event yang Sedang Berlangsung</h4>
-            
+
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Event Berlangsung 1 -->
+                @forelse($activeEvents as $event)
+                <!-- Event Berlangsung -->
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
                     <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1511578314322-379afb476865?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
-                             alt="Renjana Food Festival Jakarta" class="w-full h-48 object-cover">
+                        <img src="{{ asset('storage/' . $event->placeholder) }}"
+                            alt="{{ $event->title }}" class="w-full h-48 object-cover">
                         <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-pulse">
                             LIVE NOW
                         </div>
                         <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
                             <i class="ri-time-line mr-1"></i>
-                            3 hari tersisa
+                            @php
+                            $daysLeft = max(0, now()->diffInDays($event->end_date));
+                            @endphp
+                            {{ $daysLeft }} hari tersisa
                         </div>
                     </div>
                     <div class="p-6">
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">Renjana Food Festival Jakarta</h5>
+                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h5>
                         <p class="text-secondary-gray-orange text-sm mb-4">
-                            Festival makanan premium di Jakarta Convention Center dengan promo besar-besaran dan aktivitas menarik
+                            {{ Str::limit($event->description, 100) }}
                         </p>
-                        
-                        <div class="space-y-2 text-sm text-secondary-gray-orange mb-4">
-                            <div class="flex items-center">
-                                <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                <span>28 Sept - 1 Okt 2025</span>
-                            </div>
-                            <div class="flex items-center">
-                                <i class="ri-map-pin-line text-primary-gold mr-2"></i>
-                                <span>Jakarta Convention Center</span>
-                            </div>
-                        </div>
-                        
-                        <button onclick="openEventModal('event1')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                            <i class="ri-file-pdf-line mr-2"></i>
-                            Lihat Detail
-                        </button>
-                    </div>
-                </div>
 
-                <!-- Event Berlangsung 2 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1515169067868-5387ec2265ee?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
-                             alt="Cashew Cooking Workshop" class="w-full h-48 object-cover">
-                        <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-pulse">
-                            LIVE NOW
-                        </div>
-                        <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
-                            <i class="ri-time-line mr-1"></i>
-                            1 hari tersisa
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">Cashew Cooking Workshop</h5>
-                        <p class="text-secondary-gray-orange text-sm mb-4">
-                            Workshop memasak dengan kacang mede sebagai bahan utama, dipandu oleh chef profesional
-                        </p>
-                        
                         <div class="space-y-2 text-sm text-secondary-gray-orange mb-4">
                             <div class="flex items-center">
                                 <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                <span>30 Sept - 1 Okt 2025</span>
+                                <span>{{ $event->start_date->format('d M') }} - {{ $event->end_date->format('d M Y') }}</span>
                             </div>
                             <div class="flex items-center">
                                 <i class="ri-map-pin-line text-primary-gold mr-2"></i>
-                                <span>Renjana Culinary Studio</span>
+                                <span>{{ Str::contains($event->description, 'lokasi:') ? Str::of($event->description)->after('lokasi:')->before('.')->trim() : 'Jakarta' }}</span>
                             </div>
                         </div>
-                        
-                        <button onclick="openEventModal('event2')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                            <i class="ri-file-pdf-line mr-2"></i>
-                            Lihat Detail
-                        </button>
-                    </div>
-                </div>
 
-                <!-- Event Berlangsung 3 -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <div class="relative">
-                        <img src="https://images.unsplash.com/photo-1556909114-caa3b7290ad7?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
-                             alt="Renjana Health Expo" class="w-full h-48 object-cover">
-                        <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-pulse">
-                            LIVE NOW
-                        </div>
-                        <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
-                            <i class="ri-time-line mr-1"></i>
-                            5 hari tersisa
-                        </div>
-                    </div>
-                    <div class="p-6">
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">Renjana Health Expo</h5>
-                        <p class="text-secondary-gray-orange text-sm mb-4">
-                            Pameran kesehatan dengan fokus pada manfaat kacang-kacangan untuk gaya hidup sehat
-                        </p>
-                        
-                        <div class="space-y-2 text-sm text-secondary-gray-orange mb-4">
-                            <div class="flex items-center">
-                                <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                <span>26 Sept - 5 Okt 2025</span>
-                            </div>
-                            <div class="flex items-center">
-                                <i class="ri-map-pin-line text-primary-gold mr-2"></i>
-                                <span>Gandaria City Mall</span>
-                            </div>
-                        </div>
-                        
-                        <button onclick="openEventModal('event3')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <!-- <button onclick="openEventModal('event{{ $event->id }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                             <i class="ri-file-pdf-line mr-2"></i>
                             Lihat Detail
-                        </button>
+                        </button> -->
                     </div>
                 </div>
+                @empty
+                <div class="col-span-3 text-center py-8">
+                    <p class="text-secondary-gray-orange text-lg">Tidak ada event yang sedang berlangsung saat ini.</p>
+                </div>
+                @endforelse
             </div>
         </div>
-        </div>
+    </div>
     </div>
 </section>
 
@@ -171,12 +108,13 @@
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
         <div class="space-y-8">
-            <!-- Event 1 -->
+            @forelse($upcomingEvents as $event)
+            <!-- Upcoming Event -->
             <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
                 <div class="md:flex">
                     <div class="md:w-1/3">
-                        <img src="https://images.unsplash.com/photo-1540575467063-178a50c2df87?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Festival Kuliner Nusantara" class="w-full h-48 md:h-full object-cover">
+                        <img src="{{ asset('storage/' . $event->placeholder) }}"
+                            alt="{{ $event->title }}" class="w-full h-48 md:h-full object-cover">
                     </div>
                     <div class="md:w-2/3 p-8">
                         <div class="flex items-center mb-4">
@@ -185,144 +123,46 @@
                             </span>
                             <span class="text-sm text-secondary-gray-orange">
                                 <i class="ri-map-pin-line mr-1"></i>
-                                Surabaya
+                                {{ Str::contains($event->description, 'lokasi:') ? Str::of($event->description)->after('lokasi:')->before('.')->trim() : 'Jakarta' }}
                             </span>
                         </div>
-                        
-                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-3">Festival Kuliner Nusantara 2025</h4>
+
+                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h4>
                         <p class="text-secondary-gray-orange mb-6">
-                            Bergabunglah dengan kami di festival kuliner terbesar Jawa Timur! Dapatkan kesempatan mencicipi 
-                            semua varian produk Renjana dengan harga spesial dan doorprize menarik.
+                            {{ Str::limit($event->description, 150) }}
                         </p>
-                        
+
                         <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
                             <div class="flex items-center text-secondary-gray-orange">
                                 <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                <span>15-17 Oktober 2025</span>
+                                <span>{{ $event->start_date->format('d M') }} - {{ $event->end_date->format('d M Y') }}</span>
                             </div>
                             <div class="flex items-center text-secondary-gray-orange">
                                 <i class="ri-time-line text-primary-gold mr-2"></i>
-                                <span>10:00 - 22:00 WIB</span>
+                                <span>{{ Str::contains($event->description, 'waktu:') ? Str::of($event->description)->after('waktu:')->before(';')->trim() : '10:00 - 22:00 WIB' }}</span>
                             </div>
                             <div class="flex items-center text-secondary-gray-orange">
                                 <i class="ri-map-pin-line text-primary-gold mr-2"></i>
-                                <span>Grand City Mall Surabaya</span>
+                                <span>{{ Str::contains($event->description, 'tempat:') ? Str::of($event->description)->after('tempat:')->before(';')->trim() : 'Jakarta' }}</span>
                             </div>
                         </div>
-                        
-                        <div class="flex flex-col sm:flex-row gap-3">
+
+                        <!-- <div class="flex flex-col sm:flex-row gap-3">
                             <button class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                                 Daftar Sekarang
                             </button>
-                            <button class="border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
+                            <button onclick="openEventModal('event{{ $event->id }}')" class="border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
                                 Detail Event
                             </button>
-                        </div>
+                        </div> -->
                     </div>
                 </div>
             </div>
-
-            <!-- Event 2 -->
-            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div class="md:flex">
-                    <div class="md:w-1/3">
-                        <img src="https://images.unsplash.com/photo-1505236858219-8359eb29e329?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Workshop Cashew" class="w-full h-48 md:h-full object-cover">
-                    </div>
-                    <div class="md:w-2/3 p-8">
-                        <div class="flex items-center mb-4">
-                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm font-medium mr-3">
-                                Workshop
-                            </span>
-                            <span class="text-sm text-secondary-gray-orange">
-                                <i class="ri-map-pin-line mr-1"></i>
-                                Online & Offline
-                            </span>
-                        </div>
-                        
-                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-3">Workshop "Mengenal Kacang Mede"</h4>
-                        <p class="text-secondary-gray-orange mb-6">
-                            Pelajari seluk-beluk kacang mede, mulai dari proses penanaman, pengolahan, hingga manfaat kesehatannya. 
-                            Gratis untuk 50 peserta pertama!
-                        </p>
-                        
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                <span>5 November 2025</span>
-                            </div>
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-time-line text-primary-gold mr-2"></i>
-                                <span>14:00 - 17:00 WIB</span>
-                            </div>
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-group-line text-primary-gold mr-2"></i>
-                                <span>50 peserta</span>
-                            </div>
-                        </div>
-                        
-                        <div class="flex flex-col sm:flex-row gap-3">
-                            <button class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                                Daftar Workshop
-                            </button>
-                            <button class="border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
-                                Info Lengkap
-                            </button>
-                        </div>
-                    </div>
-                </div>
+            @empty
+            <div class="text-center py-8">
+                <p class="text-secondary-gray-orange text-lg">Tidak ada event yang akan datang saat ini.</p>
             </div>
-
-            <!-- Event 3 -->
-            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div class="md:flex">
-                    <div class="md:w-1/3">
-                        <img src="https://images.unsplash.com/photo-1559329007-40df8c9345d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                             alt="Grand Opening" class="w-full h-48 md:h-full object-cover">
-                    </div>
-                    <div class="md:w-2/3 p-8">
-                        <div class="flex items-center mb-4">
-                            <span class="bg-purple-100 text-purple-800 px-3 py-1 rounded-full text-sm font-medium mr-3">
-                                Grand Opening
-                            </span>
-                            <span class="text-sm text-secondary-gray-orange">
-                                <i class="ri-map-pin-line mr-1"></i>
-                                Malang
-                            </span>
-                        </div>
-                        
-                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-3">Grand Opening Outlet Malang</h4>
-                        <p class="text-secondary-gray-orange mb-6">
-                            Perayaan pembukaan outlet pertama kami di Malang! Nikmati diskon 50% untuk 100 pembeli pertama 
-                            dan berbagai hadiah menarik lainnya.
-                        </p>
-                        
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                <span>20 November 2025</span>
-                            </div>
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-time-line text-primary-gold mr-2"></i>
-                                <span>08:00 - 21:00 WIB</span>
-                            </div>
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-store-line text-primary-gold mr-2"></i>
-                                <span>Malang Town Square</span>
-                            </div>
-                        </div>
-                        
-                        <div class="flex flex-col sm:flex-row gap-3">
-                            <button class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                                Set Reminder
-                            </button>
-                            <button class="border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
-                                Lihat Lokasi
-                            </button>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            @endforelse
         </div>
     </div>
 </section>
@@ -337,112 +177,55 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Promo 1 -->
+            @forelse($activePromos as $promo)
+            <!-- Promo -->
             <div class="bg-light rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
                 <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1607472586893-edb57bdc0e39?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Promo September" class="w-full h-48 object-cover">
+                    <img src="{{ asset('storage/' . $promo->placeholder) }}"
+                        alt="{{ $promo->title }}" class="w-full h-48 object-cover">
                     <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         AKTIF
                     </div>
+                    @if(Str::contains(strtolower($promo->title), 'off') || Str::contains(strtolower($promo->description), 'diskon'))
                     <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        25% OFF
+                        {{ Str::contains(strtolower($promo->title), '%') ? Str::of($promo->title)->match('/\d+\%/')->first() : '10% OFF' }}
                     </div>
+                    @endif
                 </div>
                 <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">September Ceria</h4>
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $promo->title }}</h4>
                     <p class="text-secondary-gray-orange mb-4">
-                        Dapatkan diskon hingga 25% untuk pembelian paket hampers spesial. Cocok untuk hadiah atau konsumsi pribadi.
+                        {{ Str::limit($promo->description, 100) }}
                     </p>
                     <div class="flex justify-between items-center mb-4">
                         <span class="text-sm text-secondary-gray-orange">
                             <i class="ri-calendar-line mr-1"></i>
-                            1-30 September 2025
+                            {{ $promo->start_date->format('d M') }} - {{ $promo->end_date->format('d M Y') }}
                         </span>
+                        @if(Str::contains(strtolower($promo->description), 'min') || Str::contains(strtolower($promo->description), 'minimum'))
                         <span class="bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
-                            Min. Rp 200K
+                            {{ Str::of($promo->description)->match('/Min\.?\s?Rp\.?\s?\d+[KMkm]/')->first() ?: 'Min. Pembelian' }}
                         </span>
+                        @endif
                     </div>
                     <div class="border-t pt-4">
                         <div class="flex justify-between items-center">
                             <span class="text-sm text-secondary-gray-orange">Sisa waktu:</span>
-                            <span class="text-lg font-bold text-red-600">2 hari</span>
+                            @php
+                            $daysLeft = max(0, now()->diffInDays($promo->end_date));
+                            @endphp
+                            <span class="text-lg font-bold text-red-600">{{ $daysLeft }} hari</span>
                         </div>
                     </div>
                 </div>
             </div>
-
-            <!-- Promo 2 -->
-            <div class="bg-light rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Promo Member" class="w-full h-48 object-cover">
-                    <div class="absolute top-4 left-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        MEMBER
-                    </div>
-                    <div class="absolute top-4 right-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-bold">
-                        Buy 2 Get 1
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">Member Spesial</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        Khusus member VIP, beli 2 produk individual dapat 1 gratis. Berlaku untuk semua varian rasa.
-                    </p>
-                    <div class="flex justify-between items-center mb-4">
-                        <span class="text-sm text-secondary-gray-orange">
-                            <i class="ri-calendar-line mr-1"></i>
-                            15 Sept - 15 Okt 2025
-                        </span>
-                        <span class="bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-medium">
-                            VIP Only
-                        </span>
-                    </div>
-                    <div class="border-t pt-4">
-                        <div class="flex justify-between items-center">
-                            <span class="text-sm text-secondary-gray-orange">Sisa waktu:</span>
-                            <span class="text-lg font-bold text-green-600">17 hari</span>
-                        </div>
-                    </div>
-                </div>
+            @empty
+            <div class="col-span-3 text-center py-8">
+                <p class="text-secondary-gray-orange text-lg">Tidak ada promo aktif saat ini.</p>
             </div>
-
-            <!-- Promo 3 -->
-            <div class="bg-light rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Promo Corporate" class="w-full h-48 object-cover">
-                    <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        CORPORATE
-                    </div>
-                    <div class="absolute top-4 right-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        30% OFF
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">Corporate Gift</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        Diskon 30% untuk pembelian corporate hampers dengan minimum order 50 pcs. Custom packaging tersedia.
-                    </p>
-                    <div class="flex justify-between items-center mb-4">
-                        <span class="text-sm text-secondary-gray-orange">
-                            <i class="ri-calendar-line mr-1"></i>
-                            1 Sept - 31 Des 2025
-                        </span>
-                        <span class="bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-medium">
-                            Min. 50 pcs
-                        </span>
-                    </div>
-                    <div class="border-t pt-4">
-                        <div class="flex justify-between items-center">
-                            <span class="text-sm text-secondary-gray-orange">Sisa waktu:</span>
-                            <span class="text-lg font-bold text-blue-600">94 hari</span>
-                        </div>
-                    </div>
-                </div>
-            </div>
+            @endforelse
         </div>
     </div>
 </section>
@@ -457,70 +240,34 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Past Event 1 -->
+            @forelse($pastEvents as $event)
+            <!-- Past Event -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg">
                 <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1567696911980-2eed69a46042?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Jakarta Food Expo" class="w-full h-48 object-cover opacity-75">
+                    <img src="{{ asset('storage/' . $event->placeholder) }}"
+                        alt="{{ $event->title }}" class="w-full h-48 object-cover opacity-75">
                     <div class="absolute top-4 left-4 bg-gray-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         SELESAI
                     </div>
                 </div>
                 <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">Jakarta Food Expo 2025</h4>
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h4>
                     <p class="text-secondary-gray-orange mb-4">
-                        Partisipasi sukses di Jakarta Food Expo dengan ribuan pengunjung mencicipi produk kami.
+                        {{ Str::limit($event->description, 100) }}
                     </p>
                     <div class="flex justify-between items-center text-sm text-secondary-gray-orange">
-                        <span><i class="ri-calendar-line mr-1"></i>15-18 Agustus 2025</span>
-                        <span><i class="ri-map-pin-line mr-1"></i>JIExpo Kemayoran</span>
+                        <span><i class="ri-calendar-line mr-1"></i>{{ $event->start_date->format('d') }}-{{ $event->end_date->format('d M Y') }}</span>
+                        <span><i class="ri-map-pin-line mr-1"></i>{{ Str::contains($event->description, 'lokasi:') ? Str::of($event->description)->after('lokasi:')->before('.')->trim() : 'Jakarta' }}</span>
                     </div>
                 </div>
             </div>
-
-            <!-- Past Event 2 -->
-            <div class="bg-white rounded-xl overflow-hidden shadow-lg">
-                <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Cooking Class" class="w-full h-48 object-cover opacity-75">
-                    <div class="absolute top-4 left-4 bg-gray-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        SELESAI
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">Cashew Cooking Class</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        Workshop masak menggunakan kacang mede sebagai bahan utama. Resep eksklusif dari chef profesional.
-                    </p>
-                    <div class="flex justify-between items-center text-sm text-secondary-gray-orange">
-                        <span><i class="ri-calendar-line mr-1"></i>25 Juli 2025</span>
-                        <span><i class="ri-map-pin-line mr-1"></i>Online</span>
-                    </div>
-                </div>
+            @empty
+            <div class="col-span-3 text-center py-8">
+                <p class="text-secondary-gray-orange text-lg">Tidak ada event yang telah berlalu.</p>
             </div>
-
-            <!-- Past Event 3 -->
-            <div class="bg-white rounded-xl overflow-hidden shadow-lg">
-                <div class="relative">
-                    <img src="https://images.unsplash.com/photo-1556742049-0cfed4f6a45d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Charity Event" class="w-full h-48 object-cover opacity-75">
-                    <div class="absolute top-4 left-4 bg-gray-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        SELESAI
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">Charity Event Ramadhan</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        Berbagi kebahagiaan dengan menyalurkan 1000 paket takjil kacang mede untuk anak yatim piatu.
-                    </p>
-                    <div class="flex justify-between items-center text-sm text-secondary-gray-orange">
-                        <span><i class="ri-calendar-line mr-1"></i>10 April 2025</span>
-                        <span><i class="ri-map-pin-line mr-1"></i>Berbagai Lokasi</span>
-                    </div>
-                </div>
-            </div>
+            @endforelse
         </div>
     </div>
 </section>
@@ -538,83 +285,83 @@
                 Bergabunglah dengan jaringan partner terpercaya yang telah mengadakan event bersama Renjana Cashew
             </p>
         </div>
-        
+
         <!-- Animated Logo Slider -->
         <div class="relative overflow-hidden bg-white rounded-2xl shadow-lg py-8">
             <!-- Gradient overlay untuk smooth edge effect -->
             <div class="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-white to-transparent z-10"></div>
             <div class="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-white to-transparent z-10"></div>
-            
+
             <!-- Animasi Logo Berjalan -->
             <div class="flex items-center justify-start animate-scroll-left">
                 <!-- Logo Set 1 -->
                 <div class="flex items-center space-x-12 min-w-max">
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/123BAZAR.jpeg') }}" 
-                             alt="PT Pusri Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/EASTFOOD.png') }}" 
-                             alt="BPP Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/ehub-cover.png') }}"  
-                             alt="Edcco Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/FurtastiC.png') }}" 
-                             alt="Geo Gea Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/IBSE.jpeg') }}" 
-                             alt="Jembatan Muara Bara Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/IFBC.png') }}" 
-                             alt="Mineral Trobos Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/INABUYER.png') }}" 
-                             alt="Mineral Trobos Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/JAPKOR.jpeg') }}" 
-                             alt="Mineral Trobos Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/STARKGARAGE.png') }}" 
-                             alt="Mineral Trobos Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
-                    </div>
-                    
-                    <!-- Duplikat Logo untuk Seamless Loop -->
-                    <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/123BAZAR.jpeg') }}" 
-                             alt="PT Pusri Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                        <img src="{{ asset('assets/img/logo_collab/123BAZAR.jpeg') }}"
+                            alt="PT Pusri Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
                         <img src="{{ asset('assets/img/logo_collab/EASTFOOD.png') }}"
-                             alt="BPP Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                            alt="BPP Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/logo_collab/ehub-cover.png') }}"  
-                             alt="Edcco Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                        <img src="{{ asset('assets/img/logo_collab/ehub-cover.png') }}"
+                            alt="Edcco Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                       <img src="{{ asset('assets/img/logo_collab/FurtastiC.png') }}" 
-                             alt="Geo Gea Logo" 
-                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                        <img src="{{ asset('assets/img/logo_collab/FurtastiC.png') }}"
+                            alt="Geo Gea Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/IBSE.jpeg') }}"
+                            alt="Jembatan Muara Bara Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/IFBC.png') }}"
+                            alt="Mineral Trobos Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/INABUYER.png') }}"
+                            alt="Mineral Trobos Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/JAPKOR.jpeg') }}"
+                            alt="Mineral Trobos Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/STARKGARAGE.png') }}"
+                            alt="Mineral Trobos Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+
+                    <!-- Duplikat Logo untuk Seamless Loop -->
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/123BAZAR.jpeg') }}"
+                            alt="PT Pusri Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/EASTFOOD.png') }}"
+                            alt="BPP Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/ehub-cover.png') }}"
+                            alt="Edcco Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/FurtastiC.png') }}"
+                            alt="Geo Gea Logo"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                 </div>
             </div>
@@ -631,17 +378,17 @@
         <p class="text-xl text-gray-300 mb-8">
             Daftarkan email Anda untuk mendapatkan notifikasi event dan promo eksklusif dari Renjana Cashew.
         </p>
-        
+
         <form class="max-w-md mx-auto">
             <div class="flex flex-col sm:flex-row gap-4">
-                <input type="email" placeholder="Masukkan email Anda" 
+                <input type="email" placeholder="Masukkan email Anda"
                     class="flex-1 px-6 py-4 rounded-full bg-white text-secondary-dark-brown focus:outline-none focus:ring-2 focus:ring-primary-gold">
                 <button type="submit" class="bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                     Subscribe
                 </button>
             </div>
         </form>
-        
+
         <p class="text-sm text-gray-400 mt-4">
             * Kami menghargai privasi Anda dan tidak akan spam email Anda
         </p>
@@ -657,17 +404,17 @@
                 <i class="ri-close-line text-2xl"></i>
             </button>
         </div>
-        
+
         <div class="p-6">
             <div class="h-[70vh]">
-                <iframe id="brochurePdfViewer" 
-                        src="{{ asset('assets/pdf/renjana-event-brochure.pdf') }}" 
-                        class="w-full h-full border-0 rounded-lg" 
-                        title="Event Brochure PDF">
+                <iframe id="brochurePdfViewer"
+                    src="{{ asset('assets/pdf/renjana-event-brochure.pdf') }}"
+                    class="w-full h-full border-0 rounded-lg"
+                    title="Event Brochure PDF">
                 </iframe>
             </div>
         </div>
-        
+
         <div class="flex justify-end gap-4 p-6 border-t border-gray-200">
             <button onclick="downloadEventBrochure()" class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-download-line mr-2"></i>
@@ -681,89 +428,90 @@
 </div>
 
 <style>
-/* Animasi Logo Berjalan ke Kiri */
-@keyframes scroll-left {
-    0% {
-        transform: translateX(0);
+    /* Animasi Logo Berjalan ke Kiri */
+    @keyframes scroll-left {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
     }
-    100% {
-        transform: translateX(-50%);
-    }
-}
 
-.animate-scroll-left {
-    animation: scroll-left 20s linear infinite;
-}
-
-/* Pause animasi saat hover untuk UX yang lebih baik */
-.animate-scroll-left:hover {
-    animation-play-state: paused;
-}
-
-/* Smooth scroll untuk anchor link */
-html {
-    scroll-behavior: smooth;
-}
-
-/* Responsive adjustments untuk animasi */
-@media (max-width: 768px) {
     .animate-scroll-left {
-        animation-duration: 15s;
+        animation: scroll-left 20s linear infinite;
     }
-}
+
+    /* Pause animasi saat hover untuk UX yang lebih baik */
+    .animate-scroll-left:hover {
+        animation-play-state: paused;
+    }
+
+    /* Smooth scroll untuk anchor link */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Responsive adjustments untuk animasi */
+    @media (max-width: 768px) {
+        .animate-scroll-left {
+            animation-duration: 15s;
+        }
+    }
 </style>
 
 <script>
-// Modal Functions untuk Event Brochure
-function openEventBrochureModal() {
-    const modal = document.getElementById('eventBrochureModal');
-    modal.classList.remove('hidden');
-    modal.classList.add('flex');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeEventBrochureModal() {
-    const modal = document.getElementById('eventBrochureModal');
-    modal.classList.add('hidden');
-    modal.classList.remove('flex');
-    document.body.style.overflow = 'auto';
-}
-
-function downloadEventBrochure() {
-    const link = document.createElement('a');
-    link.href = '{{ asset("assets/pdf/renjana-event-brochure.pdf") }}';
-    link.download = 'renjana-event-brochure.pdf';
-    document.body.appendChild(link);
-    link.click();
-    document.body.removeChild(link);
-}
-
-// Close modal ketika click outside
-document.getElementById('eventBrochureModal').addEventListener('click', function(e) {
-    if (e.target === this) {
-        closeEventBrochureModal();
+    // Modal Functions untuk Event Brochure
+    function openEventBrochureModal() {
+        const modal = document.getElementById('eventBrochureModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
     }
-});
 
-// Close modal dengan ESC key
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-        closeEventBrochureModal();
+    function closeEventBrochureModal() {
+        const modal = document.getElementById('eventBrochureModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = 'auto';
     }
-});
 
-// Smooth scroll untuk anchor links
-document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-    anchor.addEventListener('click', function (e) {
-        e.preventDefault();
-        const target = document.querySelector(this.getAttribute('href'));
-        if (target) {
-            target.scrollIntoView({
-                behavior: 'smooth',
-                block: 'start'
-            });
+    function downloadEventBrochure() {
+        const link = document.createElement('a');
+        link.href = '{{ asset("assets/pdf/renjana-event-brochure.pdf") }}';
+        link.download = 'renjana-event-brochure.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+
+    // Close modal ketika click outside
+    document.getElementById('eventBrochureModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeEventBrochureModal();
         }
     });
-});
+
+    // Close modal dengan ESC key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeEventBrochureModal();
+        }
+    });
+
+    // Smooth scroll untuk anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
 </script>
 @endsection

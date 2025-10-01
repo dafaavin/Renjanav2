@@ -25,6 +25,8 @@ class CampaignForm
                 \Filament\Forms\Components\FileUpload::make('placeholder')
                     ->required()
                     ->acceptedFileTypes(['image/*'])
+                    ->directory('campaigns')
+                    ->disk('public')
                     ->columnSpanFull(),
                 \Filament\Forms\Components\Select::make('type')
                     ->required()

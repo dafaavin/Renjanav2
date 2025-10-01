@@ -15,9 +15,11 @@ return new class extends Migration
             $table->id();
             $table->string('product_name');
             $table->text('description');
-            $table->double('price');
             $table->string('image');
+            $table->enum('category', ['kacang-mete', 'kacang-almond'])
+                ->nullable();
             $table->enum('type', ['individual', 'hampers']);
+            $table->boolean('is_featured');
             $table->timestamps();
         });
     }

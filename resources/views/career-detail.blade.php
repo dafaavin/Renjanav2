@@ -1,19 +1,19 @@
 @extends('layouts.app')
 
-@section('title', 'Detail Karir - Social Media Admin - Renjana Cashew')
+@section('title', 'Detail Karir - {{ $carrier->job_title }} - Renjana Cashew')
 
 @section('content')
 <!-- Hero Banner untuk Detail Karir -->
 <section class="relative py-20 overflow-hidden">
-    <!-- Background dengan overlay -->
-    <div class="absolute inset-0 bg-gradient-to-br from-secondary-dark-brown via-primary-gold to-secondary-dark-brown opacity-90"></div>
-    <div class="absolute inset-0 bg-black opacity-20"></div>
-    
-    <!-- Background Pattern -->
-    <div class="absolute inset-0 opacity-10">
-        <div class="absolute top-0 left-0 w-full h-full" style="background-image: radial-gradient(circle at 25% 25%, white 2px, transparent 2px); background-size: 40px 40px;"></div>
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+    <!-- Background Image -->
+    @if($banners && $banners->banner_file)
+    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="Event Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @else
+    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="Event Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    @endif
     </div>
-    
+
     <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
         <div class="mb-8">
             <span class="bg-white bg-opacity-20 text-white px-4 py-2 rounded-full text-sm font-medium">
@@ -21,28 +21,28 @@
                 Lowongan Kerja
             </span>
         </div>
-        
-        <h1 class="text-4xl md:text-5xl font-bold mb-6">Social Media Admin</h1>
-        
+
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">{{ $carrier->job_title }}</h1>
+
         <div class="flex flex-wrap justify-center gap-4 mb-8">
             <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">
                 <i class="ri-map-pin-line mr-2"></i>
-                Remote / Surabaya
+                {{ $carrier->city }}
             </div>
             <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">
                 <i class="ri-time-line mr-2"></i>
-                Internship / Part-time
+                {{ ucfirst($carrier->type) }}
             </div>
             <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">
                 <i class="ri-calendar-line mr-2"></i>
                 Segera
             </div>
         </div>
-        
+
         <p class="text-xl text-gray-200 max-w-2xl mx-auto mb-8">
-            Bergabunglah dengan tim marketing Renjana Cashew sebagai Social Media Admin dan kembangkan skill digital marketing Anda
+            Bergabunglah dengan tim Renjana Cashew sebagai {{ $carrier->job_title }} dan kembangkan skill Anda bersama kami
         </p>
-        
+
         <div class="flex flex-col sm:flex-row justify-center gap-4">
             <button onclick="scrollToApplication()" class="bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-send-plane-line mr-2"></i>
@@ -65,35 +65,40 @@
                 <div class="sticky top-8">
                     <div class="bg-light rounded-2xl p-8 shadow-lg">
                         <h3 class="text-2xl font-bold text-secondary-dark-brown mb-6">Ringkasan Posisi</h3>
-                        
+
                         <div class="space-y-4">
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Posisi:</label>
-                                <p class="text-secondary-dark-brown font-medium">Social Media Admin</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->job_title }}</p>
                             </div>
-                            
+
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Lokasi:</label>
-                                <p class="text-secondary-dark-brown font-medium">Remote / Surabaya</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->city }}</p>
                             </div>
-                            
+
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Status:</label>
-                                <p class="text-secondary-dark-brown font-medium">Internship / Part-time</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ ucfirst($carrier->type) }}</p>
                             </div>
-                            
+
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Departemen:</label>
-                                <p class="text-secondary-dark-brown font-medium">Digital Marketing</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->division }}</p>
                             </div>
-                            
+
                             <div>
+                                <label class="text-sm font-semibold text-secondary-gray-orange">Salary Range:</label>
+                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->range_salary }}</p>
+                            </div>
+
+                            <!-- <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Deadline:</label>
                                 <p class="text-red-600 font-medium">15 Oktober 2025</p>
-                            </div>
+                            </div> -->
                         </div>
-                        
-                        <div class="mt-8 pt-6 border-t border-gray-200">
+
+                        <!-- <div class="mt-8 pt-6 border-t border-gray-200">
                             <h4 class="font-bold text-secondary-dark-brown mb-4">Bagikan Lowongan</h4>
                             <div class="flex gap-3">
                                 <button class="flex-1 bg-blue-500 text-white px-4 py-2 rounded-lg hover:bg-blue-600 transition-colors">
@@ -109,11 +114,11 @@
                                     <i class="ri-linkedin-fill"></i>
                                 </button>
                             </div>
-                        </div>
+                        </div> -->
                     </div>
                 </div>
             </div>
-            
+
             <!-- Detail Content -->
             <div class="lg:col-span-2">
                 <div class="space-y-8">
@@ -125,33 +130,12 @@
                             </div>
                             <h3 class="text-2xl font-bold text-secondary-dark-brown">Deskripsi Pekerjaan</h3>
                         </div>
-                        
+
                         <div class="prose max-w-none text-secondary-gray-orange">
-                            <ul class="space-y-3">
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Melayani pelanggan melalui WhatsApp dan platform e-commerce dengan responsif</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Mendata SKU dari pelanggan WhatsApp setiap bulan</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Berkoordinasi dengan tim produksi, serta divisi lain seperti Business Development, Desain Grafis, E-commerce Analyst, dan calon mitra eksternal</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Membuat dan mengirim broadcast WhatsApp (WA Blazz), termasuk menyusun template chat</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Mengunggah story promosi atau live update secara rutin di WhatsApp</span>
-                                </li>
-                            </ul>
+                            {!! nl2br(e($carrier->description)) !!}
                         </div>
                     </div>
-                    
+
                     <!-- Kualifikasi -->
                     <div class="bg-white rounded-2xl shadow-lg p-8">
                         <div class="flex items-center mb-6">
@@ -160,37 +144,12 @@
                             </div>
                             <h3 class="text-2xl font-bold text-secondary-dark-brown">Kualifikasi</h3>
                         </div>
-                        
+
                         <div class="prose max-w-none text-secondary-gray-orange">
-                            <ul class="space-y-3">
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Mahasiswa aktif atau fresh graduate dari semua jurusan (diutamakan bidang terkait)</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Komunikatif, baik secara lisan maupun tulisan</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Mampu bekerja mandiri maupun dalam tim</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Terbiasa menggunakan Google Workspace (Docs, Sheets, Slides) atau tools kerja lainnya</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Inisiatif tinggi, proaktif, dan terbuka terhadap feedback</span>
-                                </li>
-                                <li class="flex items-start">
-                                    <i class="ri-check-line text-primary-gold mt-1 mr-3"></i>
-                                    <span>Bersedia mengikuti masa magang sesuai ketentuan yang berlaku</span>
-                                </li>
-                            </ul>
+                            {!! nl2br(e($carrier->qualification)) !!}
                         </div>
                     </div>
-                    
+
                     <!-- Benefits -->
                     <div class="bg-white rounded-2xl shadow-lg p-8">
                         <div class="flex items-center mb-6">
@@ -199,38 +158,9 @@
                             </div>
                             <h3 class="text-2xl font-bold text-secondary-dark-brown">Benefit</h3>
                         </div>
-                        
-                        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
-                            <div class="flex items-center">
-                                <div class="w-8 h-8 bg-green-100 rounded-full flex items-center justify-center mr-3">
-                                    <i class="ri-money-dollar-circle-line text-green-600"></i>
-                                </div>
-                                <span class="text-secondary-gray-orange">Monthly fee</span>
-                            </div>
-                            <div class="flex items-center">
-                                <div class="w-8 h-8 bg-blue-100 rounded-full flex items-center justify-center mr-3">
-                                    <i class="ri-briefcase-line text-blue-600"></i>
-                                </div>
-                                <span class="text-secondary-gray-orange">Pengalaman kerja langsung</span>
-                            </div>
-                            <div class="flex items-center">
-                                <div class="w-8 h-8 bg-yellow-100 rounded-full flex items-center justify-center mr-3">
-                                    <i class="ri-award-line text-yellow-600"></i>
-                                </div>
-                                <span class="text-secondary-gray-orange">Sertifikat magang</span>
-                            </div>
-                            <div class="flex items-center">
-                                <div class="w-8 h-8 bg-purple-100 rounded-full flex items-center justify-center mr-3">
-                                    <i class="ri-team-line text-purple-600"></i>
-                                </div>
-                                <span class="text-secondary-gray-orange">Networking & bonding tim</span>
-                            </div>
-                            <div class="flex items-center md:col-span-2">
-                                <div class="w-8 h-8 bg-indigo-100 rounded-full flex items-center justify-center mr-3">
-                                    <i class="ri-lightbulb-line text-indigo-600"></i>
-                                </div>
-                                <span class="text-secondary-gray-orange">Pengembangan skill komunikasi dan digital</span>
-                            </div>
+
+                        <div class="prose max-w-none text-secondary-gray-orange">
+                            {!! nl2br(e($carrier->benefits)) !!}
                         </div>
                     </div>
                 </div>
@@ -240,7 +170,7 @@
 </section>
 
 <!-- Form Aplikasi -->
-<section id="application" class="py-20 bg-light">
+<!-- <section id="application" class="py-20 bg-light">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
             <h2 class="text-3xl md:text-4xl font-bold text-secondary-dark-brown mb-4">
@@ -324,10 +254,10 @@
             </form>
         </div>
     </div>
-</section>
+</section> -->
 
 <!-- Call to Action -->
-<section class="py-20 bg-secondary-dark-brown text-white">
+<!-- <section class="py-20 bg-secondary-dark-brown text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-3xl md:text-4xl font-bold mb-6">
             Ada Pertanyaan?
@@ -347,34 +277,34 @@
             </a>
         </div>
     </div>
-</section>
+</section> -->
 
 <script>
-function scrollToApplication() {
-    document.getElementById('application').scrollIntoView({
-        behavior: 'smooth'
-    });
-}
+    function scrollToApplication() {
+        document.getElementById('application').scrollIntoView({
+            behavior: 'smooth'
+        });
+    }
 
-// File upload handling
-document.getElementById('cv-upload').addEventListener('change', function(e) {
-    const file = e.target.files[0];
-    if (file) {
-        const label = e.target.nextElementSibling;
-        label.innerHTML = `
+    // File upload handling
+    document.getElementById('cv-upload').addEventListener('change', function(e) {
+        const file = e.target.files[0];
+        if (file) {
+            const label = e.target.nextElementSibling;
+            label.innerHTML = `
             <i class="ri-file-pdf-line text-4xl text-primary-gold mb-2"></i>
             <p class="text-secondary-dark-brown font-medium">${file.name}</p>
             <p class="text-sm text-gray-400">Klik untuk ganti file</p>
         `;
-    }
-});
+        }
+    });
 
-// Form submission
-document.querySelector('form').addEventListener('submit', function(e) {
-    e.preventDefault();
-    
-    // Show success message (replace with actual form handling)
-    alert('Aplikasi Anda telah berhasil dikirim! Tim HR akan menghubungi Anda dalam 3-5 hari kerja.');
-});
+    // Form submission
+    document.querySelector('form').addEventListener('submit', function(e) {
+        e.preventDefault();
+
+        // Show success message (replace with actual form handling)
+        alert('Aplikasi Anda telah berhasil dikirim! Tim HR akan menghubungi Anda dalam 3-5 hari kerja.');
+    });
 </script>
 @endsection

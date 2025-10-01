@@ -14,6 +14,8 @@ class TestimonialForm
                 \Filament\Forms\Components\FileUpload::make('image')
                     ->required()
                     ->acceptedFileTypes(['image/*'])
+                    ->directory('testimonial')
+                    ->disk('public')
                     ->columnSpanFull(),
             ]);
     }

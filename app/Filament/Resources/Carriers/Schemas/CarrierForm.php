@@ -3,6 +3,7 @@
 namespace App\Filament\Resources\Carriers\Schemas;
 
 use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Textarea;
 use Filament\Schemas\Schema;
 
 class CarrierForm
@@ -17,11 +18,19 @@ class CarrierForm
                     ->required(),
                 TextInput::make('city')
                     ->required(),
+                Textarea::make('description')
+                    ->required(),
+                Textarea::make('qualification')
+                    ->required(),
+                Textarea::make('benefits')
+                    ->required(),
                 \Filament\Forms\Components\Select::make('type')
                     ->required()
                     ->options([
-                        'part-time' => 'Part Time ',
+                        'part-time' => 'Part Time',
                         'full-time' => 'Full Time',
+                        'internship' => 'Internship',
+                        'freelance' => 'Freelance',
                     ]),
                 TextInput::make('range_salary')
                     ->prefix('Rp')
