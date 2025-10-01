@@ -19,6 +19,7 @@ class BannerForm
                     ->acceptedFileTypes(['image/*', 'video/*'])
                     ->directory('banners')
                     ->disk('public')
+                    ->maxSize(15000) // 15MB limit in KB
                     ->columnSpanFull(),
             ]);
     }
