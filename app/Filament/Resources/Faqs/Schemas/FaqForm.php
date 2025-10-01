@@ -18,13 +18,6 @@ class FaqForm
                 Textarea::make('answer')
                     ->required()
                     ->columnSpanFull(),
-                \Filament\Forms\Components\Select::make('type')
-                    ->required()
-                    ->options([
-                        'product-quality' => 'Product & Quality',
-                        'order-delivery' => 'Order & Delivery',
-                        'partnership-business' => 'Partnership & Business',
-                    ]),
             ]);
     }
 }
