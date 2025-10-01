@@ -28,9 +28,9 @@ Route::get('/product', [ProductController::class, 'index'])->name('product');
 Route::get('/event', [EventController::class, 'index'])->name('event');
 Route::get('/shop', [ShopController::class, 'index'])->name('shop');
 Route::get('/collaboration', [CollaborationController::class, 'index'])->name('collaboration');
-Route::get('/career', [CareerController::class, 'index'])->name('career');
-Route::get('/career/{slug}', [CareerController::class, 'detail'])->name('career.detail');
+Route::get('/carrier', [CareerController::class, 'index'])->name('carrier');
+Route::get('/carrier/{slug}', [CareerController::class, 'detail'])->name('carrier.detail');
 Route::get('/contact', [ContactController::class, 'index'])->name('contact');
 Route::get('/faq', [FaqController::class, 'index'])->name('faq');
 
-require __DIR__.'/auth.php';
+require __DIR__ . '/auth.php';

@@ -57,7 +57,10 @@
                         </div>
                         <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
                             <i class="ri-time-line mr-1"></i>
-                            {{ now()->diffInDays($event->end_date) }} hari tersisa
+                            @php
+                            $daysLeft = max(0, now()->diffInDays($event->end_date));
+                            @endphp
+                            {{ $daysLeft }} hari tersisa
                         </div>
                     </div>
                     <div class="p-6">
@@ -77,10 +80,10 @@
                             </div>
                         </div>
 
-                        <button onclick="openEventModal('event{{ $event->id }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <!-- <button onclick="openEventModal('event{{ $event->id }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                             <i class="ri-file-pdf-line mr-2"></i>
                             Lihat Detail
-                        </button>
+                        </button> -->
                     </div>
                 </div>
                 @empty
@@ -144,14 +147,14 @@
                             </div>
                         </div>
 
-                        <div class="flex flex-col sm:flex-row gap-3">
+                        <!-- <div class="flex flex-col sm:flex-row gap-3">
                             <button class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                                 Daftar Sekarang
                             </button>
                             <button onclick="openEventModal('event{{ $event->id }}')" class="border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
                                 Detail Event
                             </button>
-                        </div>
+                        </div> -->
                     </div>
                 </div>
             </div>
@@ -210,7 +213,10 @@
                     <div class="border-t pt-4">
                         <div class="flex justify-between items-center">
                             <span class="text-sm text-secondary-gray-orange">Sisa waktu:</span>
-                            <span class="text-lg font-bold text-red-600">{{ now()->diffInDays($promo->end_date) }} hari</span>
+                            @php
+                            $daysLeft = max(0, now()->diffInDays($promo->end_date));
+                            @endphp
+                            <span class="text-lg font-bold text-red-600">{{ $daysLeft }} hari</span>
                         </div>
                     </div>
                 </div>

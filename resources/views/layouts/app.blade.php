@@ -113,7 +113,7 @@
                     <!-- <a href="{{ route('home') }}#kolaborasi" class="text-secondary-dark-brown hover:text-primary-gold transition-colors">
                         Kolaborasi
                     </a> -->
-                    <a href="{{ route('career') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('career') ? 'text-primary-gold font-semibold' : '' }}">
+                    <a href="{{ route('carrier') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('carrier') ? 'text-primary-gold font-semibold' : '' }}">
                         Karir
                     </a>
                     <a href="{{ route('contact') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('contact') ? 'text-primary-gold font-semibold' : '' }}">
@@ -154,7 +154,7 @@
                 <!-- <a href="{{ route('home') }}#kolaborasi" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors">
                         Kolaborasi
                     </a> -->
-                <a href="{{ route('career') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('career') ? 'text-primary-gold font-semibold' : '' }}">
+                <a href="{{ route('carrier') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('carrier') ? 'text-primary-gold font-semibold' : '' }}">
                     Karir
                 </a>
                 <a href="{{ route('contact') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('contact') ? 'text-primary-gold font-semibold' : '' }}">
@@ -209,7 +209,7 @@
                         <li><a href="{{ route('about') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Tentang</a></li>
                         <li><a href="{{ route('product') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Produk</a></li>
                         <li><a href="{{ route('collaboration') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Kolaborasi</a></li>
-                        <li><a href="{{ route('career') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Karir</a></li>
+                        <li><a href="{{ route('carrier') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Karir</a></li>
                     </ul>
                 </div>
 
@@ -233,7 +233,7 @@
                 </div>
 
                 <!-- Newsletter -->
-                <div>
+                <!-- <div>
                     <h3 class="text-lg font-semibold mb-4">Newsletter</h3>
                     <p class="text-gray-300 text-sm mb-4">
                         Dapatkan info terbaru tentang produk dan promo kami.
@@ -245,7 +245,7 @@
                             Subscribe
                         </button>
                     </form>
-                </div>
+                </div> -->
             </div>
 
             <div class="border-t border-gray-700 mt-8 pt-6">

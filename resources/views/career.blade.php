@@ -1,9 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'Career - Renjana Cashew')
+@section('title', 'carrier - Renjana Cashew')
 
 @section('content')
-<!-- Banner Career -->
+<!-- Banner carrier -->
 <section class="relative h-96 flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-gradient-gold opacity-90"></div>
     <div class="absolute inset-0 bg-black opacity-20"></div>
@@ -162,7 +162,7 @@
                 </div>
                 
                 <div class="flex gap-3">
-                    <a href="{{ route('career.detail', 'digital-marketing-manager') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                    <a href="{{ route('carrier.detail', 'digital-marketing-manager') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
                         Lihat Detail
                     </a>
                     <button class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
@@ -348,7 +348,7 @@
                 </div>
                 
                 <div class="flex gap-3">
-                    <a href="{{ route('career.detail', 'marketing-intern') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                    <a href="{{ route('carrier.detail', 'marketing-intern') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
                         Lihat Detail
                     </a>
                     <button class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
@@ -387,7 +387,7 @@
                 </div>
                 
                 <div class="flex gap-3">
-                    <a href="{{ route('career.detail', 'content-writer-freelance') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                    <a href="{{ route('carrier.detail', 'content-writer-freelance') }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
                         Lihat Detail
                     </a>
                     <button class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
