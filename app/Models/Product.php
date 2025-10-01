@@ -20,6 +20,7 @@ class Product extends Model
         'image',
         'category',
         'type',
+        'is_featured',
     ];
 
     /**

@@ -19,6 +19,7 @@ return new class extends Migration
             $table->enum('category', ['kacang-mete', 'kacang-almond'])
                 ->nullable();
             $table->enum('type', ['individual', 'hampers']);
+            $table->boolean('is_featured');
             $table->timestamps();
         });
     }

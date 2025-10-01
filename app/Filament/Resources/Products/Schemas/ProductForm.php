@@ -21,7 +21,7 @@ class ProductForm
                 \Filament\Forms\Components\FileUpload::make('image')
                     ->required()
                     ->acceptedFileTypes(['image/*'])
-                    ->directory('campaigns')
+                    ->directory('products')
                     ->disk('public')
                     ->columnSpanFull(),
                 \Filament\Forms\Components\Select::make('category')
@@ -35,6 +35,10 @@ class ProductForm
                         'individual' => 'Individual',
                         'hampers' => 'Hampers',
                     ]),
+                \Filament\Forms\Components\Toggle::make('is_featured')
+                    ->label('Featured Product')
+                    ->helperText('Display this product in featured sections')
+                    ->default(false),
             ]);
     }
 }

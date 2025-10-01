@@ -25,6 +25,12 @@ class ProductsTable
                     ->searchable(),
                 TextColumn::make('type')
                     ->searchable(),
+                \Filament\Tables\Columns\IconColumn::make('is_featured')
+                    ->boolean()
+                    ->label('Featured')
+                    ->sortable()
+                    ->trueIcon('heroicon-o-star')
+                    ->falseIcon('heroicon-o-x-mark'),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()
