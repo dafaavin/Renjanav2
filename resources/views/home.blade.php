@@ -184,7 +184,7 @@
                 <div class="relative overflow-hidden">
                     <img src="{{ asset('assets/img/home/bestseller2.jpg') }}"
                         alt="Honey Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
-                    <div class="absolute top-4 left-4 bg-secondary-gray-orange text-white px-3 py-1 rounded-full text-sm font-medium">
+                    <div class="absolute top-4 left-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
                         Premium
                     </div>
                 </div>
