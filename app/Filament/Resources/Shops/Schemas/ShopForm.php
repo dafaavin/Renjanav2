@@ -17,6 +17,8 @@ class ShopForm
                 \Filament\Forms\Components\FileUpload::make('shop_logo')
                     ->required()
                     ->acceptedFileTypes(['image/*'])
+                    ->directory('shop_logos')
+                    ->disk('public')
                     ->columnSpanFull(),
                 TextInput::make('description')
                     ->required(),

@@ -6,6 +6,7 @@ use Filament\Actions\BulkActionGroup;
 use Filament\Actions\DeleteBulkAction;
 use Filament\Actions\EditAction;
 use Filament\Tables\Columns\TextColumn;
+use Filament\Tables\Columns\ImageColumn;
 use Filament\Tables\Table;
 
 class ShopsTable
@@ -16,8 +17,10 @@ class ShopsTable
             ->columns([
                 TextColumn::make('shop_name')
                     ->searchable(),
-                TextColumn::make('shop_logo')
-                    ->searchable(),
+                ImageColumn::make('shop_logo')
+                    ->disk('public')
+                    ->url(fn($record) => "/storage/{$record->shop_logo}")
+                    ->openUrlInNewTab(),
                 TextColumn::make('description')
                     ->searchable(),
                 TextColumn::make('rating')

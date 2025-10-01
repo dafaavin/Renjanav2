@@ -17,6 +17,8 @@ class BannerForm
                 \Filament\Forms\Components\FileUpload::make('banner_file')
                     ->required()
                     ->acceptedFileTypes(['image/*', 'video/*'])
+                    ->directory('banners')
+                    ->disk('public')
                     ->columnSpanFull(),
             ]);
     }
