@@ -110,7 +110,14 @@ php artisan db:seed
 php artisan livewire:publish --assets
 ```
 
-### 10. Membuat Pengguna Admin Filament
+### 10. Membuat Symlink untuk Storage
+
+```bash
+# Buat symbolic link dari public/storage ke storage/app/public
+php artisan storage:link
+```
+
+### 11. Membuat Pengguna Admin Filament
 
 ```bash
 # Buat user admin untuk Filament
@@ -123,7 +130,7 @@ Ikuti instruksi di layar untuk membuat user admin:
 -   Masukkan alamat email
 -   Masukkan password (minimal 8 karakter)
 
-### 11. Menjalankan Aplikasi
+### 12. Menjalankan Aplikasi
 
 Buka dua terminal/command prompt terpisah untuk menjalankan server dan kompilasi aset.
 
