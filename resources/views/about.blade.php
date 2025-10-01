@@ -5,7 +5,10 @@
 @section('content')
 <!-- Hero Banner -->
 <section class="relative h-96 flex items-center justify-center bg-gradient-to-r from-renjana-brown to-renjana-gray-orange">
-    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
+    <div class="absolute inset-0 bg-black bg-opacity-70"></div>
+    <!-- Background Image -->
+    <div class="absolute inset-0 bg-cover bg-center bg-opacity-50" style="background-image: url('{{ asset('assets/img/about_us/banner.jpg') }}')"></div>
+    </div>
     <div class="relative z-10 text-center text-white px-4">
         <h1 class="text-4xl md:text-6xl font-bold mb-4">Tentang Renjana</h1>
         <p class="text-xl md:text-2xl max-w-2xl mx-auto">
@@ -45,12 +48,12 @@
             
             <div class="relative">
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="https://images.unsplash.com/photo-1566554273541-37a9ca77b91b?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
+                    <img src="{{ asset('assets/img/about_us/renjana_story.jpg') }}" 
                          alt="Renjana Factory" class="w-full h-96 object-cover">
                 </div>
                 <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-light rounded-2xl flex items-center justify-center shadow-lg">
                     <div class="text-center">
-                        <div class="text-3xl font-bold text-primary-gold">2020</div>
+                        <div class="text-3xl font-bold text-primary-gold">2021</div>
                         <div class="text-sm text-secondary-gray-orange">Didirikan</div>
                     </div>
                 </div>
@@ -73,9 +76,10 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="https://images.unsplash.com/photo-1599599810694-57a2ca8276a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
-                         alt="Cashew Production" class="w-full h-96 object-cover">
+                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}" 
+                        alt="Cashew Production" class="w-full h-96 object-cover">
                 </div>
+
             </div>
             <div>
                 <div class="prose prose-lg text-secondary-gray-orange">
@@ -113,7 +117,7 @@
                 <div class="grid grid-cols-1 md:grid-cols-3 gap-8 items-center">
                     <div class="md:col-span-1">
                         <div class="relative rounded-2xl overflow-hidden shadow-xl mx-auto max-w-xs">
-                            <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=400&q=80" 
+                            <img src="{{ asset('assets/img/Founder.jpg') }}" 
                                  alt="Founder" class="w-full h-80 object-cover">
                         </div>
                         <div class="text-center mt-6">
@@ -160,10 +164,6 @@
                 <p class="text-lg text-secondary-gray-orange leading-relaxed">
                     Being a snack company premium oven Cashew in Indonesia, starting from Surabaya, with high quality taste in every bite.
                 </p>
-                <div class="mt-6 relative">
-                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Vision" class="w-full h-40 object-cover rounded-lg">
-                </div>
             </div>
 
             <!-- Mission -->

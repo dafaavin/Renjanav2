@@ -23,9 +23,9 @@
                 <i class="ri-file-pdf-line mr-2"></i>
                 Download Brosur Event
             </button>
-            <a href="#jadwal-event" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+            <!-- <a href="#jadwal-event" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
                 Lihat Jadwal Event
-            </a>
+            </a> -->
         </div>
     </div>
 </section>
@@ -550,54 +550,69 @@
                 <!-- Logo Set 1 -->
                 <div class="flex items-center space-x-12 min-w-max">
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-1.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/123BAZAR.jpeg') }}" 
                              alt="PT Pusri Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-2.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/EASTFOOD.png') }}" 
                              alt="BPP Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-3.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/ehub-cover.png') }}"  
                              alt="Edcco Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-4.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/FurtastiC.png') }}" 
                              alt="Geo Gea Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-5.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/IBSE.jpeg') }}" 
                              alt="Jembatan Muara Bara Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-6.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/IFBC.png') }}" 
+                             alt="Mineral Trobos Logo" 
+                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/INABUYER.png') }}" 
+                             alt="Mineral Trobos Logo" 
+                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/JAPKOR.jpeg') }}" 
+                             alt="Mineral Trobos Logo" 
+                             class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/logo_collab/STARKGARAGE.png') }}" 
                              alt="Mineral Trobos Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     
                     <!-- Duplikat Logo untuk Seamless Loop -->
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-1.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/123BAZAR.jpeg') }}" 
                              alt="PT Pusri Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-2.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/EASTFOOD.png') }}"
                              alt="BPP Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-3.png') }}" 
+                        <img src="{{ asset('assets/img/logo_collab/ehub-cover.png') }}"  
                              alt="Edcco Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
                     <div class="flex items-center justify-center w-32 h-20">
-                        <img src="{{ asset('assets/img/collaboration-logo-4.png') }}" 
+                       <img src="{{ asset('assets/img/logo_collab/FurtastiC.png') }}" 
                              alt="Geo Gea Logo" 
                              class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
                     </div>
