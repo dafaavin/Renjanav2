@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('job_title');
             $table->string('division');
             $table->string('city');
-            $table->enum('type', ['part-time', 'full-time']);
+            $table->enum('type', ['part-time', 'full-time', 'internship', 'freelance']);
             $table->string('range_salary');
             $table->timestamps();
         });

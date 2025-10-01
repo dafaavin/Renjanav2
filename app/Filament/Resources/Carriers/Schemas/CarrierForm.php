@@ -20,8 +20,10 @@ class CarrierForm
                 \Filament\Forms\Components\Select::make('type')
                     ->required()
                     ->options([
-                        'part-time' => 'Part Time ',
+                        'part-time' => 'Part Time',
                         'full-time' => 'Full Time',
+                        'internship' => 'Internship',
+                        'freelance' => 'Freelance',
                     ]),
                 TextInput::make('range_salary')
                     ->prefix('Rp')
