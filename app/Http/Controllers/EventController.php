@@ -37,12 +37,19 @@ class EventController extends Controller
             ->latest()
             ->get();
 
+        // Get upcoming promos
+        $upcomingPromos = Campaign::upcoming()
+            ->promo()
+            ->latest()
+            ->get();
+
         return view('event', compact(
             'banners',
             'activeEvents',
             'upcomingEvents',
             'pastEvents',
-            'activePromos'
+            'activePromos',
+            'upcomingPromos'
         ));
     }
 }

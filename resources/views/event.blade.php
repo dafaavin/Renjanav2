@@ -230,6 +230,76 @@
     </div>
 </section>
 
+<!-- Promo Akan Datang -->
+<section class="py-20 bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Promo Mendatang</h2>
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Promo yang Akan Datang
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            @forelse($upcomingPromos as $promo)
+            <!-- Promo -->
+            <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                <div class="relative">
+                    <img src="{{ asset('storage/' . $promo->placeholder) }}"
+                        alt="{{ $promo->title }}" class="w-full h-48 object-cover">
+                    <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        SEGERA HADIR
+                    </div>
+                    @if(Str::contains(strtolower($promo->title), 'off') || Str::contains(strtolower($promo->description), 'diskon'))
+                    <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        {{ Str::contains(strtolower($promo->title), '%') ? Str::of($promo->title)->match('/\d+\%/')->first() : '10% OFF' }}
+                    </div>
+                    @endif
+                    <!-- <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
+                        <i class="ri-time-line mr-1"></i>
+                        @php
+                        $daysToStart = max(0, now()->diffInDays($promo->start_date));
+                        @endphp
+                        {{ $daysToStart }} hari lagi
+                    </div> -->
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $promo->title }}</h4>
+                    <p class="text-secondary-gray-orange mb-4">
+                        {{ Str::limit($promo->description, 100) }}
+                    </p>
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-sm text-secondary-gray-orange">
+                            <i class="ri-calendar-line mr-1"></i>Mulai: {{ $promo->start_date->format('d M Y') }}
+                        </span>
+                        @if(Str::contains(strtolower($promo->description), 'min') || Str::contains(strtolower($promo->description), 'minimum'))
+                        <span class="bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
+                            Min. {{ Str::of($promo->description)->match('/min[.\s]*[\w\s\d]+/i')->first() ?? 'Pembelian' }}
+                        </span>
+                        @endif
+                    </div>
+                    <div class="border-t pt-4">
+                        <div class="flex justify-between items-center">
+                            <span class="text-xs text-secondary-gray-orange">
+                                <i class="ri-alarm-line mr-1"></i>Berlaku: {{ $promo->start_date->format('d M') }} - {{ $promo->end_date->format('d M Y') }}
+                            </span>
+                            <span class="text-xs text-secondary-gray-orange">
+                                <i class="ri-store-2-line mr-1"></i>{{ Str::contains($promo->description, 'lokasi:') ? Str::of($promo->description)->after('lokasi:')->before('.')->trim() : 'Semua Outlet' }}
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            @empty
+            <div class="col-span-3 text-center py-8">
+                <p class="text-secondary-gray-orange text-lg">Tidak ada promo mendatang saat ini.</p>
+            </div>
+            @endforelse
+        </div>
+    </div>
+</section>
+
 <!-- List Event Yang Sudah Berlangsung -->
 <section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -370,7 +440,7 @@
 </section>
 
 <!-- Newsletter Subscription -->
-<section class="py-20 bg-secondary-dark-brown text-white">
+<!-- <section class="py-20 bg-secondary-dark-brown text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-3xl md:text-4xl font-bold mb-4">
             Jangan Lewatkan Event & Promo Terbaru!
@@ -393,7 +463,7 @@
             * Kami menghargai privasi Anda dan tidak akan spam email Anda
         </p>
     </div>
-</section>
+</section> -->
 
 <!-- Modal untuk Event Brochure PDF -->
 <div id="eventBrochureModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">

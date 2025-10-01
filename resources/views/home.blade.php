@@ -223,6 +223,30 @@
 
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
             <!-- Promo Card -->
+            @if($activePromo)
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
+                        <i class="ri-percent-line text-xl text-green-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-secondary-dark-brown">{{ $activePromo->title }}</h4>
+                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-sm font-medium">Aktif</span>
+                    </div>
+                </div>
+                <p class="text-secondary-gray-orange mb-4">
+                    {{ Str::limit($activePromo->description, 100) }}
+                </p>
+                <div class="flex justify-between items-center">
+                    <span class="text-sm text-secondary-gray-orange">
+                        Valid: {{ $activePromo->start_date->format('d M') }}-{{ $activePromo->end_date->format('d M Y') }}
+                    </span>
+                    <a href="{{ route('event') }}" class="text-primary-gold font-semibold hover:text-primary-light-gold">
+                        Selengkapnya →
+                    </a>
+                </div>
+            </div>
+            @else
             <div class="bg-white rounded-xl p-8 shadow-lg">
                 <div class="flex items-center mb-6">
                     <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
@@ -243,8 +267,33 @@
                     </a>
                 </div>
             </div>
+            @endif
 
             <!-- Event Card -->
+            @if($upcomingEvent)
+            <div class="bg-white rounded-xl p-8 shadow-lg">
+                <div class="flex items-center mb-6">
+                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
+                        <i class="ri-calendar-event-line text-xl text-blue-600"></i>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-secondary-dark-brown">{{ $upcomingEvent->title }}</h4>
+                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full text-sm font-medium">Akan Datang</span>
+                    </div>
+                </div>
+                <p class="text-secondary-gray-orange mb-4">
+                    {{ Str::limit($upcomingEvent->description, 100) }}
+                </p>
+                <div class="flex justify-between items-center">
+                    <span class="text-sm text-secondary-gray-orange">
+                        {{ $upcomingEvent->start_date->format('d') }}-{{ $upcomingEvent->end_date->format('d M Y') }}
+                    </span>
+                    <a href="{{ route('event') }}" class="text-primary-gold font-semibold hover:text-primary-light-gold">
+                        Selengkapnya →
+                    </a>
+                </div>
+            </div>
+            @else
             <div class="bg-white rounded-xl p-8 shadow-lg">
                 <div class="flex items-center mb-6">
                     <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
@@ -265,6 +314,7 @@
                     </a>
                 </div>
             </div>
+            @endif
         </div>
 
         <div class="text-center mt-12">
