@@ -20,274 +20,691 @@
     </div>
 </section>
 
-<!-- 2 Kategori: Individual Products & Signature Hampers -->
+<!-- KATEGORI 1: KACANG METE -->
 <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Kategori Produk</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Pilihan Produk Terbaik
+                Kacang Mete Premium
             </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Koleksi lengkap kacang mete premium dengan berbagai varian rasa yang menggugah selera
+            </p>
         </div>
         
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
-            <!-- Individual Products -->
-            <div class="bg-light rounded-2xl p-8">
-                <div class="text-center mb-8">
-                    <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-gift-line text-3xl text-white"></i>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Produk Mete 1 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Original Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        BEST SELLER
                     </div>
-                    <h4 class="text-3xl font-bold text-secondary-dark-brown mb-4">Individual Products</h4>
-                    <p class="text-secondary-gray-orange">
-                        Produk kacang mede premium dalam kemasan individual untuk konsumsi pribadi atau keluarga.
-                    </p>
+                    <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        15% OFF
+                    </div>
                 </div>
-                
-                <!-- Product Grid -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
-                    <!-- Product 1 -->
-                    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer product-item" data-product="original">
-                        <div class="relative mb-4">
-                            <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-                                 alt="Renjana Original" class="w-full h-40 object-cover rounded-lg">
-                            <div class="absolute top-2 left-2 bg-primary-gold text-white px-2 py-1 rounded-full text-xs font-medium">
-                                Bestseller
-                            </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Original</h4>
+                    <p class="text-secondary-gray-orange mb-4">Kacang mete original dengan rasa gurih alami tanpa tambahan bumbu</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
                         </div>
-                        <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Renjana Original</h5>
-                        <p class="text-secondary-gray-orange text-sm mb-3">
-                            Kacang mede original dengan rasa gurih alami, tanpa tambahan penyedap.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <span class="text-xl font-bold text-primary-gold">Rp 85.000</span>
-                            <span class="text-sm text-secondary-gray-orange">250g</span>
-                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(245 reviews)</span>
                     </div>
-
-                    <!-- Product 2 -->
-                    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer product-item" data-product="honey">
-                        <div class="relative mb-4">
-                            <img src="https://images.unsplash.com/photo-1599599810694-57a2ca8276a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-                                 alt="Renjana Honey" class="w-full h-40 object-cover rounded-lg">
-                            <div class="absolute top-2 left-2 bg-secondary-gray-orange text-white px-2 py-1 rounded-full text-xs font-medium">
-                                Premium
-                            </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-sm text-secondary-gray-orange line-through">Rp 85.000</span>
+                            <span class="text-xl font-bold text-secondary-dark-brown ml-2">Rp 72.250</span>
                         </div>
-                        <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Renjana Honey</h5>
-                        <p class="text-secondary-gray-orange text-sm mb-3">
-                            Perpaduan manis madu alami dengan gurihnya kacang mede premium.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <span class="text-xl font-bold text-primary-gold">Rp 95.000</span>
-                            <span class="text-sm text-secondary-gray-orange">250g</span>
-                        </div>
+                        <span class="text-sm text-secondary-gray-orange">500g</span>
                     </div>
-
-                    <!-- Product 3 -->
-                    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer product-item" data-product="spicy">
-                        <div class="relative mb-4">
-                            <img src="https://images.unsplash.com/photo-1580013759032-c96505e24cff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-                                 alt="Renjana Spicy" class="w-full h-40 object-cover rounded-lg">
-                            <div class="absolute top-2 left-2 bg-red-500 text-white px-2 py-1 rounded-full text-xs font-medium">
-                                Spicy
-                            </div>
-                        </div>
-                        <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Renjana Spicy</h5>
-                        <p class="text-secondary-gray-orange text-sm mb-3">
-                            Sensasi pedas yang menggugah dengan bumbu rempah tradisional.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <span class="text-xl font-bold text-primary-gold">Rp 90.000</span>
-                            <span class="text-sm text-secondary-gray-orange">250g</span>
-                        </div>
-                    </div>
-
-                    <!-- Product 4 -->
-                    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow cursor-pointer product-item" data-product="bbq">
-                        <div class="relative mb-4">
-                            <img src="https://images.unsplash.com/photo-1599599877506-7d517b780923?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-                                 alt="Renjana BBQ" class="w-full h-40 object-cover rounded-lg">
-                            <div class="absolute top-2 left-2 bg-orange-500 text-white px-2 py-1 rounded-full text-xs font-medium">
-                                New
-                            </div>
-                        </div>
-                        <h5 class="text-lg font-bold text-secondary-dark-brown mb-2">Renjana BBQ</h5>
-                        <p class="text-secondary-gray-orange text-sm mb-3">
-                            Rasa BBQ smoky yang unik dengan sentuhan bumbu Indonesia.
-                        </p>
-                        <div class="flex justify-between items-center">
-                            <span class="text-xl font-bold text-primary-gold">Rp 92.000</span>
-                            <span class="text-sm text-secondary-gray-orange">250g</span>
-                        </div>
-                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
                 </div>
             </div>
 
-            <!-- Signature Hampers -->
-            <div class="bg-light rounded-2xl p-8">
-                <div class="text-center mb-8">
-                    <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-gift-2-line text-3xl text-white"></i>
+            <!-- Produk Mete 2 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1582049194936-bd4eaa5c2ad4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Honey Roasted" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        NEW
                     </div>
-                    <h4 class="text-3xl font-bold text-secondary-dark-brown mb-4">Signature Hampers</h4>
-                    <p class="text-secondary-gray-orange">
-                        Paket hampers eksklusif dengan berbagai varian rasa, cocok untuk hadiah atau acara spesial.
-                    </p>
                 </div>
-                
-                <!-- Hampers Grid -->
-                <div class="space-y-6">
-                    <!-- Hampers 1 -->
-                    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-center gap-6">
-                            <div class="relative flex-shrink-0">
-                                <img src="https://images.unsplash.com/photo-1549298916-b41d501d3772?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-                                     alt="Hampers Classic" class="w-32 h-32 object-cover rounded-lg">
-                                <div class="absolute top-2 left-2 bg-primary-gold text-white px-2 py-1 rounded-full text-xs font-medium">
-                                    Popular
-                                </div>
-                            </div>
-                            <div class="flex-1 text-center md:text-left">
-                                <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Classic</h5>
-                                <p class="text-secondary-gray-orange text-sm mb-3">
-                                    Paket 3 varian rasa: Original, Honey, dan Spicy dalam kemasan premium
-                                </p>
-                                <div class="flex justify-between items-center">
-                                    <span class="text-2xl font-bold text-primary-gold">Rp 250.000</span>
-                                    <span class="text-sm text-secondary-gray-orange">3 x 250g</span>
-                                </div>
-                            </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Honey Roasted</h4>
+                    <p class="text-secondary-gray-orange mb-4">Kacang mete dengan lapisan madu alami yang memberikan rasa manis gurih</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
                         </div>
+                        <span class="text-sm text-secondary-gray-orange">(187 reviews)</span>
                     </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 89.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">500g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
 
-                    <!-- Hampers 2 -->
-                    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-center gap-6">
-                            <div class="relative flex-shrink-0">
-                                <img src="https://images.unsplash.com/photo-1607083206968-13611e3d76db?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-                                     alt="Hampers Premium" class="w-32 h-32 object-cover rounded-lg">
-                                <div class="absolute top-2 left-2 bg-purple-500 text-white px-2 py-1 rounded-full text-xs font-medium">
-                                    Exclusive
-                                </div>
-                            </div>
-                            <div class="flex-1 text-center md:text-left">
-                                <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Premium</h5>
-                                <p class="text-secondary-gray-orange text-sm mb-3">
-                                    Paket 4 varian lengkap: Original, Honey, Spicy, BBQ dengan box eksklusif
-                                </p>
-                                <div class="flex justify-between items-center">
-                                    <span class="text-2xl font-bold text-primary-gold">Rp 350.000</span>
-                                    <span class="text-sm text-secondary-gray-orange">4 x 250g</span>
-                                </div>
-                            </div>
+            <!-- Produk Mete 3 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Spicy" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Spicy</h4>
+                    <p class="text-secondary-gray-orange mb-4">Kacang mete dengan bumbu pedas yang pas, cocok untuk pencinta makanan pedas</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
                         </div>
+                        <span class="text-sm text-secondary-gray-orange">(156 reviews)</span>
                     </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 82.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">500g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
 
-                    <!-- Hampers 3 -->
-                    <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-                        <div class="flex flex-col md:flex-row items-center gap-6">
-                            <div class="relative flex-shrink-0">
-                                <img src="https://images.unsplash.com/photo-1513475382585-d06e58bcb0e0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=500&q=80" 
-                                     alt="Hampers Corporate" class="w-32 h-32 object-cover rounded-lg">
-                                <div class="absolute top-2 left-2 bg-blue-500 text-white px-2 py-1 rounded-full text-xs font-medium">
-                                    Corporate
-                                </div>
-                            </div>
-                            <div class="flex-1 text-center md:text-left">
-                                <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Corporate</h5>
-                                <p class="text-secondary-gray-orange text-sm mb-3">
-                                    Paket corporate gift dengan custom branding dan kemasan mewah
-                                </p>
-                                <div class="flex justify-between items-center">
-                                    <span class="text-2xl font-bold text-primary-gold">Rp 450.000</span>
-                                    <span class="text-sm text-secondary-gray-orange">Custom</span>
-                                </div>
-                            </div>
+            <!-- Produk Mete 4 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1582049194936-bd4eaa5c2ad4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Salted Caramel" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Salted Caramel</h4>
+                    <p class="text-secondary-gray-orange mb-4">Perpaduan rasa manis karamel dan asin yang menciptakan sensasi unik</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
                         </div>
+                        <span class="text-sm text-secondary-gray-orange">(203 reviews)</span>
                     </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 95.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">500g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk Mete 5 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1599599810769-bcde5a160d32?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana BBQ" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana BBQ Flavour</h4>
+                    <p class="text-secondary-gray-orange mb-4">Rasa BBQ yang smoky dan gurih memberikan pengalaman rasa yang berbeda</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(89 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 87.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">500g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk Mete 6 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1582049194936-bd4eaa5c2ad4?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Sea Salt" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Sea Salt</h4>
+                    <p class="text-secondary-gray-orange mb-4">Kacang mete dengan garam laut alami yang memberikan rasa gurih premium</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(312 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 79.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">500g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Link ke Pilihan E-commerce -->
-<section class="py-20 bg-secondary-dark-brown text-white">
+<!-- KATEGORI 2: KACANG ALMOND -->
+<section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-light-gold tracking-wide uppercase mb-4">Belanja Online</h2>
-            <h3 class="text-4xl md:text-5xl font-bold mb-6">
-                Temukan Produk Kami di
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Kacang Almond Premium
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <p class="text-xl text-gray-300 max-w-3xl mx-auto">
-                Produk Renjana Cashew tersedia di berbagai platform e-commerce terpercaya untuk kemudahan belanja Anda.
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Kacang almond berkualitas tinggi dengan berbagai varian rasa yang kaya nutrisi dan lezat
             </p>
         </div>
         
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-            <!-- Shopee -->
-            <a href="https://shopee.co.id" target="_blank" class="group">
-                <div class="bg-white rounded-xl p-8 text-center hover:shadow-xl transition-all group-hover:scale-105">
-                    <div class="w-16 h-16 bg-orange-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-shopping-bag-3-line text-2xl text-white"></i>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Produk Almond 1 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1508747703725-719777637510?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Almond Natural" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        PREMIUM
                     </div>
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Shopee</h4>
-                    <p class="text-secondary-gray-orange text-sm">Belanja mudah dengan berbagai promo menarik</p>
                 </div>
-            </a>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Almond Natural</h4>
+                    <p class="text-secondary-gray-orange mb-4">Kacang almond natural tanpa tambahan garam, cocok untuk diet sehat</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(189 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 125.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">400g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
 
-            <!-- Tokopedia -->
-            <a href="https://tokopedia.com" target="_blank" class="group">
-                <div class="bg-white rounded-xl p-8 text-center hover:shadow-xl transition-all group-hover:scale-105">
-                    <div class="w-16 h-16 bg-green-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-store-line text-2xl text-white"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Tokopedia</h4>
-                    <p class="text-secondary-gray-orange text-sm">Platform belanja online terpercaya di Indonesia</p>
+            <!-- Produk Almond 2 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1508747703725-719777637510?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Almond Roasted" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                 </div>
-            </a>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Almond Roasted</h4>
+                    <p class="text-secondary-gray-orange mb-4">Kacang almond panggang dengan rasa gurih yang sempurna</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(156 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 135.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">400g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
 
-            <!-- TikTok Shop -->
-            <a href="https://shop.tiktok.com" target="_blank" class="group">
-                <div class="bg-white rounded-xl p-8 text-center hover:shadow-xl transition-all group-hover:scale-105">
-                    <div class="w-16 h-16 bg-black rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-tiktok-line text-2xl text-white"></i>
+            <!-- Produk Almond 3 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1508747703725-719777637510?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Almond Chocolate" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-orange-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        NEW
                     </div>
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">TikTok Shop</h4>
-                    <p class="text-secondary-gray-orange text-sm">Belanja sambil menonton video produk</p>
                 </div>
-            </a>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Almond Chocolate</h4>
+                    <p class="text-secondary-gray-orange mb-4">Kacang almond berlapis coklat premium yang manis dan lezat</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(98 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 149.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">350g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
 
-            <!-- Blibli -->
-            <a href="https://blibli.com" target="_blank" class="group">
-                <div class="bg-white rounded-xl p-8 text-center hover:shadow-xl transition-all group-hover:scale-105">
-                    <div class="w-16 h-16 bg-blue-500 rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-shopping-cart-line text-2xl text-white"></i>
-                    </div>
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Blibli</h4>
-                    <p class="text-secondary-gray-orange text-sm">Belanja premium dengan layanan terbaik</p>
+            <!-- Produk Almond 4 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1508747703725-719777637510?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Almond Honey" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                 </div>
-            </a>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Almond Honey</h4>
+                    <p class="text-secondary-gray-orange mb-4">Perpaduan almond premium dengan madu alami yang manis dan bergizi</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(234 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 142.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">400g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
+
+            <!-- Produk Almond 5 -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1508747703725-719777637510?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Renjana Almond Wasabi" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Renjana Almond Wasabi</h4>
+                    <p class="text-secondary-gray-orange mb-4">Sensasi pedas wasabi yang unik pada kacang almond premium</p>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(76 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 145.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">400g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-shopping-cart-line mr-2"></i>
+                        Tambah ke Keranjang
+                    </button>
+                </div>
+            </div>
         </div>
+    </div>
+</section>
 
-        <!-- Call to Action -->
-        <div class="text-center mt-16">
-            <div class="bg-light rounded-2xl p-8 md:p-12 max-w-4xl mx-auto">
-                <h4 class="text-3xl font-bold text-secondary-dark-brown mb-4">
-                    Butuh Bantuan Memilih Produk?
-                </h4>
-                <p class="text-xl text-secondary-gray-orange mb-8">
-                    Tim customer service kami siap membantu Anda memilih produk yang sesuai dengan kebutuhan dan preferensi.
-                </p>
-                <div class="flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="{{ route('contact') }}" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                        Hubungi Kami
-                    </a>
-                    <a href="https://wa.me/6281234567890" target="_blank" class="inline-block bg-green-500 text-white px-8 py-4 rounded-full font-semibold hover:bg-green-600 transition-colors">
-                        <i class="ri-whatsapp-line mr-2"></i>WhatsApp
-                    </a>
+<!-- KATEGORI 3: HAMPERS -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Hampers & Gift Set
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Paket hampers eksklusif untuk berbagai acara spesial, tersaji dalam kemasan premium yang elegan
+            </p>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            <!-- Hampers 1 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1549508463-ac0b714c4fdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Hampers Premium Classic" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        BEST GIFT
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Premium Classic</h4>
+                    <p class="text-secondary-gray-orange mb-4">Paket lengkap berisi 3 varian kacang mete premium dalam kemasan eksklusif</p>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-secondary-gray-orange mb-2">Isi Paket:</p>
+                        <ul class="text-xs text-secondary-gray-orange space-y-1">
+                            <li>• Renjana Original 300g</li>
+                            <li>• Renjana Honey 300g</li>
+                            <li>• Renjana Spicy 300g</li>
+                            <li>• Box Premium + Greeting Card</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(145 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-sm text-secondary-gray-orange line-through">Rp 285.000</span>
+                            <span class="text-xl font-bold text-secondary-dark-brown ml-2">Rp 249.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">900g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-gift-line mr-2"></i>
+                        Pesan Hampers
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hampers 2 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1549508463-ac0b714c4fdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Hampers Executive" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-gold-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        LUXURY
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Executive</h4>
+                    <p class="text-secondary-gray-orange mb-4">Paket premium untuk corporate gift dengan kemasan mewah</p>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-secondary-gray-orange mb-2">Isi Paket:</p>
+                        <ul class="text-xs text-secondary-gray-orange space-y-1">
+                            <li>• Mix Cashew & Almond 400g</li>
+                            <li>• Renjana Honey Roasted 400g</li>
+                            <li>• Premium Wooden Box</li>
+                            <li>• Custom Corporate Card</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(89 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 399.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">800g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-gift-line mr-2"></i>
+                        Pesan Hampers
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hampers 3 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1549508463-ac0b714c4fdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Hampers Family Pack" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Family Pack</h4>
+                    <p class="text-secondary-gray-orange mb-4">Paket keluarga dengan berbagai varian untuk selera berbeda</p>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-secondary-gray-orange mb-2">Isi Paket:</p>
+                        <ul class="text-xs text-secondary-gray-orange space-y-1">
+                            <li>• Renjana Original 250g (2 pack)</li>
+                            <li>• Renjana Spicy 250g</li>
+                            <li>• Almond Natural 200g</li>
+                            <li>• Canvas Tote Bag</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(203 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 325.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">950g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-gift-line mr-2"></i>
+                        Pesan Hampers
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hampers 4 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1549508463-ac0b714c4fdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Hampers Wedding Special" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-pink-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        WEDDING
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Wedding Special</h4>
+                    <p class="text-secondary-gray-orange mb-4">Paket khusus pernikahan dengan kemasan romantic dan elegan</p>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-secondary-gray-orange mb-2">Isi Paket:</p>
+                        <ul class="text-xs text-secondary-gray-orange space-y-1">
+                            <li>• Renjana Honey 300g</li>
+                            <li>• Almond Chocolate 200g</li>
+                            <li>• Custom Wedding Box</li>
+                            <li>• Personalized Card</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-line text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(67 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 275.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">500g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-gift-line mr-2"></i>
+                        Pesan Hampers
+                    </button>
+                </div>
+            </div>
+
+            <!-- Hampers 5 -->
+            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative">
+                    <img src="https://images.unsplash.com/photo-1549508463-ac0b714c4fdc?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=80" 
+                         alt="Hampers Eid Collection" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <div class="absolute top-4 left-4 bg-green-600 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        EID SPECIAL
+                    </div>
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Hampers Eid Collection</h4>
+                    <p class="text-secondary-gray-orange mb-4">Paket spesial Lebaran dengan kemasan tradisional modern</p>
+                    
+                    <div class="mb-4">
+                        <p class="text-sm text-secondary-gray-orange mb-2">Isi Paket:</p>
+                        <ul class="text-xs text-secondary-gray-orange space-y-1">
+                            <li>• Renjana Original 400g</li>
+                            <li>• Renjana Salted Caramel 300g</li>
+                            <li>• Traditional Ketupat Box</li>
+                            <li>• Eid Mubarak Card</li>
+                        </ul>
+                    </div>
+                    
+                    <div class="flex items-center mb-4">
+                        <div class="flex text-primary-gold mr-2">
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                            <i class="ri-star-fill text-sm"></i>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">(178 reviews)</span>
+                    </div>
+                    
+                    <div class="flex items-center justify-between mb-4">
+                        <div>
+                            <span class="text-xl font-bold text-secondary-dark-brown">Rp 289.000</span>
+                        </div>
+                        <span class="text-sm text-secondary-gray-orange">700g</span>
+                    </div>
+                    
+                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-gift-line mr-2"></i>
+                        Pesan Hampers
+                    </button>
                 </div>
             </div>
         </div>
@@ -342,74 +759,3 @@
 </section>
 @endsection
 
-<!-- E-commerce Selection Modal -->
-<div id="ecommerce-modal" class="fixed inset-0 bg-black bg-opacity-50 flex items-center justify-center z-50 hidden">
-    <div class="bg-white rounded-2xl p-8 max-w-md mx-4 relative">
-        <button id="close-modal" class="absolute top-4 right-4 text-gray-500 hover:text-gray-700">
-            <i class="ri-close-line text-2xl"></i>
-        </button>
-        
-        <div class="text-center mb-6">
-            <h3 class="text-2xl font-bold text-secondary-dark-brown mb-2">Belanja Lemonilo makin mudah!</h3>
-            <p class="text-secondary-gray-orange">Nikmati hidup sehat dengan produk-produk alami dari Lemonilo.</p>
-            <p class="text-secondary-gray-orange">Dapatkan semua produk favoritmu dengan sekali klik.</p>
-        </div>
-        
-        <div class="grid grid-cols-3 gap-4">
-            <!-- Shopee -->
-            <a href="https://shopee.co.id/renjana-cashew" target="_blank" class="group">
-                <div class="bg-orange-500 text-white px-4 py-3 rounded-lg text-center hover:bg-orange-600 transition-colors">
-                    <i class="ri-shopping-bag-line text-xl mb-1 block"></i>
-                    <span class="text-sm font-medium">Shopee</span>
-                </div>
-            </a>
-            
-            <!-- Tokopedia -->
-            <a href="https://tokopedia.com/renjana-cashew" target="_blank" class="group">
-                <div class="bg-green-500 text-white px-4 py-3 rounded-lg text-center hover:bg-green-600 transition-colors">
-                    <i class="ri-store-line text-xl mb-1 block"></i>
-                    <span class="text-sm font-medium">Tokopedia</span>
-                </div>
-            </a>
-            
-            <!-- TikTok Shop -->
-            <a href="https://shop.tiktok.com/renjana-cashew" target="_blank" class="group">
-                <div class="bg-black text-white px-4 py-3 rounded-lg text-center hover:bg-gray-800 transition-colors">
-                    <i class="ri-tiktok-line text-xl mb-1 block"></i>
-                    <span class="text-sm font-medium">TikTok Shop</span>
-                </div>
-            </a>
-        </div>
-        
-        <div class="mt-6 text-center">
-            <a href="https://blibli.com/renjana-cashew" target="_blank" class="inline-block bg-blue-500 text-white px-8 py-3 rounded-lg hover:bg-blue-600 transition-colors">
-                <i class="ri-shopping-cart-line mr-2"></i>
-                Blibli
-            </a>
-        </div>
-    </div>
-</div>
-
-<script>
-document.addEventListener('DOMContentLoaded', function() {
-    const productItems = document.querySelectorAll('.product-item');
-    const modal = document.getElementById('ecommerce-modal');
-    const closeModal = document.getElementById('close-modal');
-    
-    productItems.forEach(item => {
-        item.addEventListener('click', function() {
-            modal.classList.remove('hidden');
-        });
-    });
-    
-    closeModal.addEventListener('click', function() {
-        modal.classList.add('hidden');
-    });
-    
-    modal.addEventListener('click', function(e) {
-        if (e.target === modal) {
-            modal.classList.add('hidden');
-        }
-    });
-});
-</script>

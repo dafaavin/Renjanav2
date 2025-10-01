@@ -159,7 +159,7 @@
             <!-- Produk 1 -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                    <img src="{{ asset('assets/img/home/bestseller1.jpg') }}"
                         alt="Original Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                     <div class="absolute top-4 left-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
                         Terlaris
@@ -182,7 +182,7 @@
             <!-- Produk 2 -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1599599810694-57a2ca8276a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                    <img src="{{ asset('assets/img/home/bestseller2.jpg') }}"
                         alt="Honey Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                     <div class="absolute top-4 left-4 bg-secondary-gray-orange text-white px-3 py-1 rounded-full text-sm font-medium">
                         Premium
@@ -205,7 +205,7 @@
             <!-- Produk 3 -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1580013759032-c96505e24cff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                    <img src="{{ asset('assets/img/home/bestseller3.jpg') }}"
                         alt="Spicy Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                     <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-medium">
                         Spesial
