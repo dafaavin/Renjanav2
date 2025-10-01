@@ -24,32 +24,31 @@ class Carrier extends Model
         'qualification',
         'range_salary',
         'type',
-        'slug',
     ];
 
     /**
      * Boot the model.
      */
-    protected static function boot()
-    {
-        parent::boot();
+    // protected static function boot()
+    // {
+    //     parent::boot();
 
-        static::creating(function ($carrier) {
-            if (!$carrier->slug) {
-                $carrier->slug = Str::slug($carrier->job_title) . '-' . Str::random(5);
-            }
-        });
-    }
+    //     static::creating(function ($carrier) {
+    //         if (!$carrier->slug) {
+    //             $carrier->slug = Str::slug($carrier->job_title) . '-' . Str::random(5);
+    //         }
+    //     });
+    // }
 
     /**
      * Get the route key for the model.
      *
      * @return string
      */
-    public function getRouteKeyName()
-    {
-        return 'slug';
-    }
+    // public function getRouteKeyName()
+    // {
+    //     return 'slug';
+    // }
 
     /**
      * Scope a query to only include full-time jobs.
