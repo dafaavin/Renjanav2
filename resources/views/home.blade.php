@@ -15,7 +15,7 @@
         <!-- Dark overlay for better text readability -->
         <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
     </div>
-    
+
     <div class="relative z-20 text-center text-white px-4">
         <h1 class="text-5xl md:text-7xl font-bold mb-6">Renjana Cashew</h1>
         <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
@@ -30,7 +30,7 @@
             </a>
         </div>
     </div>
-    
+
     <!-- Scroll Indicator -->
     <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce z-20">
         <i class="ri-arrow-down-line text-2xl"></i>
@@ -47,7 +47,7 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
         </div>
-        
+
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
                 <div class="prose prose-lg text-secondary-gray-orange">
@@ -65,11 +65,11 @@
                     </div>
                 </div>
             </div>
-            
+
             <div class="relative">
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="https://images.unsplash.com/photo-1508747703725-719777637510?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80" 
-                         alt="Renjana Story" class="w-full h-96 object-cover">
+                    <img src="{{ asset('assets/img/renjana-story.jpg') }}"
+                        alt="Renjana Story" class="w-full h-96 object-cover">
                 </div>
                 <div class="absolute -bottom-6 -left-6 w-24 h-24 bg-primary-gold rounded-full flex items-center justify-center">
                     <i class="ri-heart-3-fill text-3xl text-white"></i>
@@ -159,8 +159,8 @@
             <!-- Produk 1 -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Original Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <img src="https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                        alt="Original Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                     <div class="absolute top-4 left-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
                         Terlaris
                     </div>
@@ -182,8 +182,8 @@
             <!-- Produk 2 -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1599599810694-57a2ca8276a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Honey Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <img src="https://images.unsplash.com/photo-1599599810694-57a2ca8276a8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                        alt="Honey Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                     <div class="absolute top-4 left-4 bg-secondary-gray-orange text-white px-3 py-1 rounded-full text-sm font-medium">
                         Premium
                     </div>
@@ -205,8 +205,8 @@
             <!-- Produk 3 -->
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
-                    <img src="https://images.unsplash.com/photo-1580013759032-c96505e24cff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80" 
-                         alt="Spicy Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                    <img src="https://images.unsplash.com/photo-1580013759032-c96505e24cff?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                        alt="Spicy Cashew" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
                     <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-medium">
                         Spesial
                     </div>
@@ -291,7 +291,7 @@
                 </div>
             </div>
         </div>
-        
+
         <div class="text-center mt-12">
             <a href="{{ route('event') }}" class="inline-flex items-center px-8 py-4 bg-gradient-gold text-white font-semibold rounded-full hover:opacity-90 transition-opacity">
                 Lihat Selengkapnya
@@ -310,7 +310,7 @@
                 Apa Kata Mereka?
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            
+
             <!-- Category Toggle -->
             <div class="flex justify-center mb-12">
                 <div class="bg-light rounded-full p-2 inline-flex">
@@ -341,10 +341,10 @@
                             </div>
                         </div>
                     </div>
-                    <img src="{{ asset('assets/img/testimoni1.jpg') }}" 
-                         alt="Testimoni Shopee Maya Lestari" 
-                         class="w-full h-64 object-cover">
-                    
+                    <img src="{{ asset('assets/img/testimoni1.jpg') }}"
+                        alt="Testimoni Shopee Maya Lestari"
+                        class="w-full h-64 object-cover">
+
                 </div>
 
                 <!-- Testimoni Screenshot 2 -->
@@ -364,9 +364,9 @@
                             </div>
                         </div>
                     </div>
-                    <img src="{{ asset('assets/img/testimoni2.jpg') }}" 
-                         alt="Testimoni Shopee Maya Lestari" 
-                         class="w-full h-64 object-cover">
+                    <img src="{{ asset('assets/img/testimoni2.jpg') }}"
+                        alt="Testimoni Shopee Maya Lestari"
+                        class="w-full h-64 object-cover">
                 </div>
 
                 <!-- Testimoni Screenshot 3 -->
@@ -386,9 +386,9 @@
                             </div>
                         </div>
                     </div>
-                    <img src="{{ asset('assets/img/testimoni3.jpg') }}" 
-                         alt="Testimoni Shopee Maya Lestari" 
-                         class="w-full h-64 object-cover">
+                    <img src="{{ asset('assets/img/testimoni3.jpg') }}"
+                        alt="Testimoni Shopee Maya Lestari"
+                        class="w-full h-64 object-cover">
                 </div>
             </div>
         </div>
@@ -512,12 +512,12 @@
                 Temukan jawaban atas pertanyaan yang sering diajukan tentang produk dan layanan Renjana Cashew
             </p>
         </div>
-        
+
         <!-- FAQ Categories -->
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
             <!-- Product & Quality -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('product-quality-faq')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('product-quality-faq')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-product-hunt-line text-2xl text-white"></i>
                 </div>
@@ -529,8 +529,8 @@
             </div>
 
             <!-- Order & Shipping -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('order-shipping-faq')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('order-shipping-faq')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-truck-line text-2xl text-white"></i>
                 </div>
@@ -542,8 +542,8 @@
             </div>
 
             <!-- Partnership & Business -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('partnership-business-faq')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('partnership-business-faq')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-handshake-line text-2xl text-white"></i>
                 </div>
@@ -554,7 +554,7 @@
                 <div class="text-primary-gold font-semibold">6 Pertanyaan</div>
             </div>
         </div>
-        
+
         <!-- Product & Quality FAQ -->
         <div id="product-quality-faq" class="mb-16">
             <div class="text-center mb-12">
@@ -564,12 +564,12 @@
                 <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Produk & Kualitas</h2>
                 <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
             </div>
-            
+
             <div class="space-y-4 max-w-4xl mx-auto">
                 <!-- FAQ Item 1 -->
                 <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
                     <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                            onclick="toggleFaq(this)">
+                        onclick="toggleFaq(this)">
                         <div class="flex justify-between items-center">
                             <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                                 Apa yang membedakan kacang mede Renjana dengan produk lain di pasaran?
@@ -587,7 +587,7 @@
                 <!-- FAQ Item 2 -->
                 <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
                     <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                            onclick="toggleFaq(this)">
+                        onclick="toggleFaq(this)">
                         <div class="flex justify-between items-center">
                             <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                                 Berapa lama masa simpan produk kacang mede Renjana?
@@ -605,7 +605,7 @@
                 <!-- FAQ Item 3 -->
                 <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
                     <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                            onclick="toggleFaq(this)">
+                        onclick="toggleFaq(this)">
                         <div class="flex justify-between items-center">
                             <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                                 Apakah semua produk Renjana sudah bersertifikat halal?
@@ -631,11 +631,11 @@
                 <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Pemesanan & Pengiriman</h2>
                 <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
             </div>
-            
+
             <div class="space-y-4 max-w-4xl mx-auto">
                 <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
                     <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                            onclick="toggleFaq(this)">
+                        onclick="toggleFaq(this)">
                         <div class="flex justify-between items-center">
                             <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                                 Bagaimana cara memesan produk Renjana Cashew?
@@ -652,7 +652,7 @@
 
                 <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
                     <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                            onclick="toggleFaq(this)">
+                        onclick="toggleFaq(this)">
                         <div class="flex justify-between items-center">
                             <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                                 Berapa ongkos kirim ke seluruh Indonesia?
@@ -678,11 +678,11 @@
                 <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Kemitraan & Bisnis</h2>
                 <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
             </div>
-            
+
             <div class="space-y-4 max-w-4xl mx-auto">
                 <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
                     <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                            onclick="toggleFaq(this)">
+                        onclick="toggleFaq(this)">
                         <div class="flex justify-between items-center">
                             <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                                 Bagaimana cara bergabung menjadi reseller Renjana?
@@ -699,7 +699,7 @@
 
                 <div class="bg-light rounded-xl border border-gray-200 overflow-hidden">
                     <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                            onclick="toggleFaq(this)">
+                        onclick="toggleFaq(this)">
                         <div class="flex justify-between items-center">
                             <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                                 Apakah ada program affiliate marketing?
@@ -746,7 +746,7 @@
                         Strategic business partnerships for mutual growth
                     </p>
                 </div>
-                
+
                 <div class="mb-6">
                     <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
                     <ul class="space-y-2 text-secondary-gray-orange text-sm">
@@ -768,7 +768,7 @@
                         </li>
                     </ul>
                 </div>
-                
+
                 <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                     Learn More
                 </button>
@@ -785,7 +785,7 @@
                         Join our network of authorized resellers
                     </p>
                 </div>
-                
+
                 <div class="mb-6">
                     <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
                     <ul class="space-y-2 text-secondary-gray-orange text-sm">
@@ -807,7 +807,7 @@
                         </li>
                     </ul>
                 </div>
-                
+
                 <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                     Learn More
                 </button>
@@ -824,7 +824,7 @@
                         Earn commissions by promoting our products
                     </p>
                 </div>
-                
+
                 <div class="mb-6">
                     <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
                     <ul class="space-y-2 text-secondary-gray-orange text-sm">
@@ -846,7 +846,7 @@
                         </li>
                     </ul>
                 </div>
-                
+
                 <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                     Learn More
                 </button>
@@ -861,7 +861,7 @@
             <p class="text-xl text-gray-300 mb-8">
                 Mari bergabung dengan jaringan mitra Renjana dan ciptakan peluang bisnis yang saling menguntungkan
             </p>
-            
+
             <div class="flex flex-col sm:flex-row justify-center gap-4">
                 <a href="mailto:partnership@renjanacashew.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                     Hubungi Tim Kolaborasi
@@ -884,14 +884,14 @@
                 <i class="ri-close-line text-2xl"></i>
             </button>
         </div>
-        
+
         <div class="p-6">
             <div id="modalContent" class="h-[70vh]">
                 <!-- PDF akan dimuat di sini -->
                 <iframe id="pdfViewer" src="" class="w-full h-full border-0 rounded-lg" title="Event Detail PDF"></iframe>
             </div>
         </div>
-        
+
         <div class="flex justify-end gap-4 p-6 border-t border-gray-200">
             <button onclick="downloadPDF()" class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-download-line mr-2"></i>
@@ -905,94 +905,94 @@
 </div>
 
 <script>
-function toggleFaq(button) {
-    const content = button.nextElementSibling;
-    const icon = button.querySelector('i');
-    
-    if (content.classList.contains('hidden')) {
-        content.classList.remove('hidden');
-        icon.style.transform = 'rotate(180deg)';
-    } else {
-        content.classList.add('hidden');
-        icon.style.transform = 'rotate(0deg)';
-    }
-}
+    function toggleFaq(button) {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('i');
 
-function scrollToSection(sectionId) {
-    document.getElementById(sectionId).scrollIntoView({
-        behavior: 'smooth'
-    });
-}
-
-// Modal Event Functions
-let currentEventPDF = '';
-
-function openEventModal(eventId) {
-    const modal = document.getElementById('eventModal');
-    const modalTitle = document.getElementById('modalTitle');
-    const pdfViewer = document.getElementById('pdfViewer');
-    
-    // Data event dengan PDF masing-masing
-    const eventData = {
-        'event1': {
-            title: 'Renjana Food Festival Jakarta - Detail Event',
-            pdfUrl: '{{ asset("assets/pdf/renjana-food-festival-jakarta.pdf") }}'
-        },
-        'event2': {
-            title: 'Cashew Cooking Workshop - Detail Event',
-            pdfUrl: '{{ asset("assets/pdf/cashew-cooking-workshop.pdf") }}'
-        },
-        'event3': {
-            title: 'Renjana Health Expo - Detail Event',
-            pdfUrl: '{{ asset("assets/pdf/renjana-health-expo.pdf") }}'
+        if (content.classList.contains('hidden')) {
+            content.classList.remove('hidden');
+            icon.style.transform = 'rotate(180deg)';
+        } else {
+            content.classList.add('hidden');
+            icon.style.transform = 'rotate(0deg)';
         }
-    };
-    
-    if (eventData[eventId]) {
-        modalTitle.textContent = eventData[eventId].title;
-        pdfViewer.src = eventData[eventId].pdfUrl;
-        currentEventPDF = eventData[eventId].pdfUrl;
-        
-        modal.classList.remove('hidden');
-        modal.classList.add('flex');
-        document.body.style.overflow = 'hidden';
     }
-}
 
-function closeEventModal() {
-    const modal = document.getElementById('eventModal');
-    const pdfViewer = document.getElementById('pdfViewer');
-    
-    modal.classList.add('hidden');
-    modal.classList.remove('flex');
-    pdfViewer.src = '';
-    document.body.style.overflow = 'auto';
-}
-
-function downloadPDF() {
-    if (currentEventPDF) {
-        // Membuat link download
-        const link = document.createElement('a');
-        link.href = currentEventPDF;
-        link.download = 'event-detail-renjana.pdf';
-        document.body.appendChild(link);
-        link.click();
-        document.body.removeChild(link);
+    function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({
+            behavior: 'smooth'
+        });
     }
-}
 
-// Tutup modal ketika mengklik di luar area modal
-document.getElementById('eventModal').addEventListener('click', function(e) {
-    if (e.target === this) {
-        closeEventModal();
-    }
-});
+    // Modal Event Functions
+    let currentEventPDF = '';
 
-// Tutup modal dengan tombol ESC
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape') {
-        closeEventModal();
+    function openEventModal(eventId) {
+        const modal = document.getElementById('eventModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const pdfViewer = document.getElementById('pdfViewer');
+
+        // Data event dengan PDF masing-masing
+        const eventData = {
+            'event1': {
+                title: 'Renjana Food Festival Jakarta - Detail Event',
+                pdfUrl: '{{ asset("assets/pdf/renjana-food-festival-jakarta.pdf") }}'
+            },
+            'event2': {
+                title: 'Cashew Cooking Workshop - Detail Event',
+                pdfUrl: '{{ asset("assets/pdf/cashew-cooking-workshop.pdf") }}'
+            },
+            'event3': {
+                title: 'Renjana Health Expo - Detail Event',
+                pdfUrl: '{{ asset("assets/pdf/renjana-health-expo.pdf") }}'
+            }
+        };
+
+        if (eventData[eventId]) {
+            modalTitle.textContent = eventData[eventId].title;
+            pdfViewer.src = eventData[eventId].pdfUrl;
+            currentEventPDF = eventData[eventId].pdfUrl;
+
+            modal.classList.remove('hidden');
+            modal.classList.add('flex');
+            document.body.style.overflow = 'hidden';
+        }
     }
-});
+
+    function closeEventModal() {
+        const modal = document.getElementById('eventModal');
+        const pdfViewer = document.getElementById('pdfViewer');
+
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        pdfViewer.src = '';
+        document.body.style.overflow = 'auto';
+    }
+
+    function downloadPDF() {
+        if (currentEventPDF) {
+            // Membuat link download
+            const link = document.createElement('a');
+            link.href = currentEventPDF;
+            link.download = 'event-detail-renjana.pdf';
+            document.body.appendChild(link);
+            link.click();
+            document.body.removeChild(link);
+        }
+    }
+
+    // Tutup modal ketika mengklik di luar area modal
+    document.getElementById('eventModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeEventModal();
+        }
+    });
+
+    // Tutup modal dengan tombol ESC
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeEventModal();
+        }
+    });
 </script>
 @endsection
