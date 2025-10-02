@@ -55,8 +55,8 @@ class AdminPanelProvider extends PanelProvider
             ->authMiddleware([
                 Authenticate::class,
             ])
-            // ->brandLogo(url('images/Renjana_Logo.png'))
-            // ->favicon(url('images/Renjana_Logo.png'))
+            ->brandLogo(url('assets/img/Renjana_Logo.png'))
+            ->favicon(url('assets/img/Renjana_Logo.png'))
             ->font('Poppins')
             ->brandName('Renjana Cashew');
     }
