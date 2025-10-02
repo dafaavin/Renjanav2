@@ -41,6 +41,10 @@ class BannerSeeder extends Seeder
                 'banner_key' => 'carrier',
                 'banner_file' => '-',
             ],
+            [
+                'banner_key' => 'collaboration',
+                'banner_file' => '-',
+            ],
         ];
 
         foreach ($banners as $banner) {

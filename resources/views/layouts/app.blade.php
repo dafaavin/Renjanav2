@@ -110,9 +110,9 @@
                     <a href="{{ route('shop') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('shop') ? 'text-primary-gold font-semibold' : '' }}">
                         Shop
                     </a>
-                    <!-- <a href="{{ route('home') }}#kolaborasi" class="text-secondary-dark-brown hover:text-primary-gold transition-colors">
+                    <a href="{{ route('collaboration') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('collaboration') ? 'text-primary-gold font-semibold' : '' }}">
                         Kolaborasi
-                    </a> -->
+                    </a>
                     <a href="{{ route('carrier') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('carrier') ? 'text-primary-gold font-semibold' : '' }}">
                         Karir
                     </a>
@@ -151,9 +151,9 @@
                 <a href="{{ route('shop') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('shop') ? 'text-primary-gold font-semibold' : '' }}">
                     Shop
                 </a>
-                <!-- <a href="{{ route('home') }}#kolaborasi" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors">
-                        Kolaborasi
-                    </a> -->
+                <a href="{{ route('collaboration') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('collaboration') ? 'text-primary-gold font-semibold' : '' }}">
+                    Kolaborasi
+                </a>
                 <a href="{{ route('carrier') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('carrier') ? 'text-primary-gold font-semibold' : '' }}">
                     Karir
                 </a>

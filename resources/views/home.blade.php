@@ -47,6 +47,10 @@
     </div>
 </section>
 
+<!-- Advertisement Modal will be at the bottom of the page -->
+<!-- Hidden element to store ad state for JavaScript -->
+<div id="adDataElement" data-has-ad="{{ isset($latestAd) && $latestAd ? 'true' : 'false' }}" class="hidden"></div>
+
 <!-- Renjana Story (brand meaning & filosofi) -->
 <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -529,83 +533,6 @@
 </section>
 
 
-<!-- Collaboration Section -->
-<section id="kolaborasi" class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Kolaborasi</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Kolaborasi Bersama Renjana
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Mari bersama membangun kemitraan yang saling menguntungkan dan berkelanjutan
-            </p>
-        </div>
-
-        <!-- Types of Collaboration -->
-        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
-            @forelse($collaborations as $collaboration)
-            <!-- Collaboration Item -->
-            <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="text-center mb-6">
-                    <!-- <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                        <i class="ri-handshake-line text-3xl text-white"></i>
-                    </div> -->
-                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">{{ $collaboration->title }}</h4>
-                    <p class="text-secondary-gray-orange mb-6">
-                        {{ $collaboration->description }}
-                    </p>
-                </div>
-
-                <div class="mb-6">
-                    <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
-                    <ul class="space-y-2 text-secondary-gray-orange text-sm">
-                        @foreach(explode("\n", $collaboration->benefits) as $benefit)
-                        @if(!empty(trim($benefit)))
-                        <li class="flex items-center">
-                            <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
-                            <span>{{ trim($benefit) }}</span>
-                        </li>
-                        @endif
-                        @endforeach
-                    </ul>
-                </div>
-
-                <!-- <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                    Learn More
-                </button> -->
-            </div>
-            @empty
-            <!-- No collaborations available -->
-            <div class="col-span-3 text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Belum ada program kolaborasi yang tersedia.</p>
-            </div>
-            @endforelse
-        </div>
-
-        <!-- CTA Section -->
-        <div class="bg-secondary-dark-brown text-white rounded-2xl p-8 lg:p-12 text-center">
-            <h4 class="text-3xl md:text-4xl font-bold mb-6">
-                Siap Memulai Kolaborasi Bersama Kami?
-            </h4>
-            <p class="text-xl text-gray-300 mb-8">
-                Mari bergabung dengan jaringan mitra Renjana dan ciptakan peluang bisnis yang saling menguntungkan
-            </p>
-
-            <div class="flex flex-col sm:flex-row justify-center gap-4">
-                <a href="mailto:partnership@renjanacashew.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                    Hubungi Tim Kolaborasi
-                </a>
-                <a href="https://wa.me/6281234567890" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
-                    <i class="ri-whatsapp-line mr-2"></i>
-                    Chat WhatsApp
-                </a>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- Modal untuk Event Detail PDF -->
 <div id="eventModal" class="fixed inset-0 bg-black bg-opacity-50 hidden items-center justify-center z-50">
     <div class="bg-white rounded-xl shadow-2xl max-w-4xl w-full mx-4 max-h-[90vh] overflow-hidden">
@@ -636,6 +563,8 @@
 </div>
 
 <script>
+    // No PHP variables needed here
+
     function toggleFaq(button) {
         const content = button.nextElementSibling;
         const icon = button.querySelector('i');
@@ -723,7 +652,55 @@
     document.addEventListener('keydown', function(e) {
         if (e.key === 'Escape') {
             closeEventModal();
+            closeAdModal();
+        }
+    });
+
+    // Ad Modal Functions
+    function openAdModal() {
+        const adModal = document.getElementById('adModal');
+        adModal.classList.remove('hidden');
+        adModal.classList.add('flex');
+        document.body.style.overflow = 'hidden'; // Prevent scrolling when modal is open
+    }
+
+    function closeAdModal() {
+        const adModal = document.getElementById('adModal');
+        adModal.classList.add('hidden');
+        adModal.classList.remove('flex');
+        document.body.style.overflow = 'auto'; // Re-enable scrolling
+    }
+
+    // Open ad modal automatically when page loads
+    window.addEventListener('DOMContentLoaded', function() {
+        // Get ad state from the hidden element
+        var adDataElement = document.getElementById('adDataElement');
+        var hasAd = adDataElement && adDataElement.dataset.hasAd === 'true';
+
+        if (hasAd) {
+            setTimeout(function() {
+                openAdModal();
+            }, 1000); // Wait 1 second before showing the ad
         }
     });
 </script>
+
+<!-- Ad Modal Popup -->
+@if($latestAd)
+<div id="adModal" class="fixed inset-0 bg-black bg-opacity-70 hidden items-center justify-center z-50">
+    <div class="bg-white rounded-xl shadow-2xl max-w-3xl w-full mx-4 relative overflow-hidden">
+        <!-- Close button -->
+        <button onclick="closeAdModal()" class="absolute top-2 right-2 bg-white rounded-full p-1 shadow-lg z-10">
+            <i class="ri-close-line text-2xl text-secondary-dark-brown"></i>
+        </button>
+
+        <!-- Ad content -->
+        <div class="flex flex-col">
+            <div class="p-0">
+                <img src="{{ asset('storage/' . $latestAd->poster) }}" alt="Advertisement" class="w-full object-cover">
+            </div>
+        </div>
+    </div>
+</div>
+@endif
 @endsection

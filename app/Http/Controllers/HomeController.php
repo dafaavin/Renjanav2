@@ -6,8 +6,8 @@ use App\Models\Banner;
 use App\Models\Product;
 use App\Models\Testimonial;
 use App\Models\Faq;
-use App\Models\Collaboration;
 use App\Models\Campaign;
+use App\Models\Ad;
 use Illuminate\Http\Request;
 
 class HomeController extends Controller
@@ -30,23 +30,23 @@ class HomeController extends Controller
         // Get FAQs of all types
         $faqs = Faq::all();
 
-        // Get collaborations
-        $collaborations = Collaboration::latest()->get();
-
         // Get active promos (limit to 1)
         $activePromo = Campaign::active()->promo()->latest()->first();
 
         // Get upcoming event (limit to 1)
         $upcomingEvent = Campaign::upcoming()->event()->latest()->first();
 
+        // Get the latest ad
+        $latestAd = Ad::latest()->first();
+
         return view('home', compact(
             'banners',
             'featuredProducts',
             'testimonials',
             'faqs',
-            'collaborations',
             'activePromo',
-            'upcomingEvent'
+            'upcomingEvent',
+            'latestAd'
         ));
     }
 }
