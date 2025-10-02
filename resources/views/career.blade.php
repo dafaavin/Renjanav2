@@ -71,7 +71,7 @@
 
             <div class="relative">
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/about_us/renjana_story.jpg') }}"
+                    <img src="{{ asset('assets/img/benefit.jpeg') }}"
                         alt="Renjana Factory" class="w-full h-96 object-cover">
                 </div>
                 <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-light rounded-2xl flex items-center justify-center shadow-lg">
@@ -98,7 +98,7 @@
         <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
             <div>
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}"
+                    <img src="{{ asset('assets/img/benefit2.jpeg') }}"
                         alt="Cashew Production" class="w-full h-96 object-cover">
                 </div>
 
