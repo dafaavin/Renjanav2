@@ -15,7 +15,8 @@ class Testimonial extends Model
      * @var array<int, string>
      */
     protected $fillable = [
-        'image',
+        'name',
+        'comment',
     ];
 
     /**

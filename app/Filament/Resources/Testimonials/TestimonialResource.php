@@ -20,7 +20,7 @@ class TestimonialResource extends Resource
 
     protected static string|BackedEnum|null $navigationIcon = Heroicon::OutlinedChatBubbleBottomCenterText;
 
-    protected static ?string $recordTitleAttribute = 'Testimoni';
+    protected static ?string $recordTitleAttribute = 'Testimonial';
 
     public static function form(Schema $schema): Schema
     {

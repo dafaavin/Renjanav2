@@ -2,8 +2,9 @@
 
 namespace App\Filament\Resources\Testimonials\Schemas;
 
-use Filament\Forms\Components\Textarea;
 use Filament\Schemas\Schema;
+use Filament\Forms\Components\TextInput;
+use Filament\Forms\Components\Textarea;
 
 class TestimonialForm
 {
@@ -11,11 +12,10 @@ class TestimonialForm
     {
         return $schema
             ->components([
-                \Filament\Forms\Components\FileUpload::make('image')
+                TextInput::make('name')
+                    ->required(),
+                Textarea::make('comment')
                     ->required()
-                    ->acceptedFileTypes(['image/*'])
-                    ->directory('testimonial')
-                    ->disk('public')
                     ->columnSpanFull(),
             ]);
     }
