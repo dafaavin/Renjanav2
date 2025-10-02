@@ -40,9 +40,9 @@
             @forelse($meteProducts as $product)
             <!-- Produk Mete -->
             <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
-                <div class="relative">
+                <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
-                        alt="{{ $product->product_name }}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                        alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
                     @if($product->is_featured)
                     <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         BEST SELLER
@@ -53,7 +53,7 @@
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
                     <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
 
-                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                    <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                         <i class="ri-shopping-cart-line mr-2"></i>
                         Pesan Sekarang
                     </button>
@@ -85,9 +85,9 @@
             @forelse($almondProducts as $product)
             <!-- Produk Almond -->
             <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
-                <div class="relative">
+                <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
-                        alt="{{ $product->product_name }}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                        alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
                     @if($product->is_featured)
                     <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         PREMIUM
@@ -97,7 +97,7 @@
                 <div class="p-6">
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
                     <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
-                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                    <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                         <i class="ri-shopping-cart-line mr-2"></i>
                         Pesan Sekarang
                     </button>
@@ -129,9 +129,9 @@
             @forelse($hampersProducts as $product)
             <!-- Hampers -->
             <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
-                <div class="relative">
+                <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
-                        alt="{{ $product->product_name }}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform">
+                        alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
                     @if($product->is_featured)
                     <div class="absolute top-4 left-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         BEST GIFT
@@ -155,7 +155,7 @@
                     </div>
                     @endif
 
-                    <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                    <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                         <i class="ri-gift-line mr-2"></i>
                         Pesan Hampers
                     </button>
@@ -216,4 +216,87 @@
         </div>
     </div>
 </section>
+
+<!-- Order Modal -->
+<div id="orderModal" class="fixed inset-0 z-50 hidden bg-black bg-opacity-50 items-center justify-center">
+    <div class="bg-white rounded-2xl p-6 max-w-sm w-full mx-4">
+        <div class="text-center mb-6">
+            <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                <i class="ri-shopping-cart-2-line text-2xl text-white"></i>
+            </div>
+            <h3 class="text-xl font-bold text-secondary-dark-brown mb-2">Belanja Renjana Cashew makin mudah!</h3>
+            <p class="text-secondary-gray-orange text-sm">Pilih platform favoritmu</p>
+        </div>
+        
+        <div class="space-y-3">
+            <button onclick="redirectToShop('shopee')" class="w-full flex items-center justify-center py-3 px-4 bg-orange-500 text-white rounded-lg hover:bg-orange-600 transition-colors">
+                <i class="ri-shopping-bag-line mr-2"></i>
+                <span class="font-semibold">Shopee</span>
+            </button>
+            
+            <button onclick="redirectToShop('tokopedia')" class="w-full flex items-center justify-center py-3 px-4 bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors">
+                <i class="ri-store-2-line mr-2"></i>
+                <span class="font-semibold">Tokopedia</span>
+            </button>
+            
+            <button onclick="redirectToShop('tiktokshop')" class="w-full flex items-center justify-center py-3 px-4 bg-black text-white rounded-lg hover:bg-gray-800 transition-colors">
+                <i class="ri-music-2-line mr-2"></i>
+                <span class="font-semibold">TikTok Shop</span>
+            </button>
+        </div>
+        
+        <button onclick="closeOrderModal()" class="w-full mt-4 py-2 text-secondary-gray-orange hover:text-secondary-dark-brown transition-colors">
+            Tutup
+        </button>
+    </div>
+</div>
+
+<script>
+let currentProductName = '';
+
+function openOrderModal(productName) {
+    currentProductName = productName;
+    const modal = document.getElementById('orderModal');
+    modal.classList.remove('hidden');
+    modal.classList.add('flex');
+    document.body.style.overflow = 'hidden';
+}
+
+function closeOrderModal() {
+    const modal = document.getElementById('orderModal');
+    modal.classList.add('hidden');
+    modal.classList.remove('flex');
+    document.body.style.overflow = 'auto';
+    currentProductName = '';
+}
+
+function redirectToShop(platform) {
+    // URLs untuk setiap platform - ganti dengan URL toko yang sebenarnya
+    const shopUrls = {
+        'shopee': 'https://shopee.co.id/search?keyword=renjana+cashew',
+        'tokopedia': 'https://www.tokopedia.com/search?st=product&q=renjana+cashew',
+        'tiktokshop': 'https://www.tiktok.com/@renjanacashew'
+    };
+    
+    if (shopUrls[platform]) {
+        window.open(shopUrls[platform], '_blank');
+        closeOrderModal();
+    }
+}
+
+// Close modal when clicking outside
+document.getElementById('orderModal').addEventListener('click', function(e) {
+    if (e.target === this) {
+        closeOrderModal();
+    }
+});
+
+// Close modal with ESC key
+document.addEventListener('keydown', function(e) {
+    if (e.key === 'Escape' && !document.getElementById('orderModal').classList.contains('hidden')) {
+        closeOrderModal();
+    }
+});
+</script>
+
 @endsection
