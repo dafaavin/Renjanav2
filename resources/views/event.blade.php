@@ -300,48 +300,6 @@
     </div>
 </section>
 
-<!-- List Event Yang Sudah Berlangsung -->
-<section class="py-20 bg-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Event Sebelumnya</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Event yang Telah Berlangsung
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            @forelse($pastEvents as $event)
-            <!-- Past Event -->
-            <div class="bg-white rounded-xl overflow-hidden shadow-lg">
-                <div class="relative">
-                    <img src="{{ asset('storage/' . $event->placeholder) }}"
-                        alt="{{ $event->title }}" class="w-full h-48 object-cover opacity-75">
-                    <div class="absolute top-4 left-4 bg-gray-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        SELESAI
-                    </div>
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        {{ Str::limit($event->description, 100) }}
-                    </p>
-                    <div class="flex justify-between items-center text-sm text-secondary-gray-orange">
-                        <span><i class="ri-calendar-line mr-1"></i>{{ $event->start_date->format('d') }}-{{ $event->end_date->format('d M Y') }}</span>
-                        <span><i class="ri-map-pin-line mr-1"></i>{{ Str::contains($event->description, 'lokasi:') ? Str::of($event->description)->after('lokasi:')->before('.')->trim() : 'Jakarta' }}</span>
-                    </div>
-                </div>
-            </div>
-            @empty
-            <div class="col-span-3 text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Tidak ada event yang telah berlalu.</p>
-            </div>
-            @endforelse
-        </div>
-    </div>
-</section>
-
 <!-- Partner & Kolaborasi Logo Section dengan Animasi -->
 <section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
