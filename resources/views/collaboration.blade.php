@@ -50,6 +50,12 @@
                     </p>
                 </div>
 
+                @if($collaboration->image)
+                <div class="mb-6">
+                    <img src="{{ asset('storage/' . $collaboration->image) }}" alt="{{ $collaboration->title }}" class="w-full h-48 object-cover rounded-lg">
+                </div>
+                @endif
+
                 <div class="mb-6">
                     <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
                     <ul class="space-y-2 text-secondary-gray-orange text-sm">
@@ -64,9 +70,9 @@
                     </ul>
                 </div>
 
-                <!-- <button class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                    Learn More
-                </button> -->
+                <a href="{{ route('contact') }}" class="block w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                    Hubungi Kami
+                </a>
             </div>
             @empty
             <!-- No collaborations available -->

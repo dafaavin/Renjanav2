@@ -20,6 +20,13 @@ class CollaborationForm
                 Textarea::make('benefits')
                     ->required()
                     ->columnSpanFull(),
+                \Filament\Forms\Components\FileUpload::make('image')
+                    ->required()
+                    ->acceptedFileTypes(['image/*'])
+                    ->directory('collaborations')
+                    ->disk('public')
+                    ->maxSize(15000)
+                    ->columnSpanFull(),
             ]);
     }
 }

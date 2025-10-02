@@ -18,5 +18,6 @@ class Collaboration extends Model
         'title',
         'description',
         'benefits',
+        'image',
     ];
 }
