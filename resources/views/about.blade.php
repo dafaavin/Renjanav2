@@ -132,10 +132,7 @@
                     <div class="md:col-span-2">
                         <div class="prose prose-lg text-secondary-gray-orange">
                             <p class="text-lg leading-relaxed mb-6">
-                                Renjana was founded by a graduate student from <strong class="text-primary-gold">Ciputra University</strong> master's degree in management, IBM-IC.
-                            </p>
-                            <p class="text-lg leading-relaxed">
-                                Renjana initially emerged as part of fulfilling a business assignment during his undergraduate studies in 2019-2021. Dengan visi yang kuat dan dedikasi tinggi, beliau mengembangkan Renjana menjadi brand kacang mete premium yang dikenal luas.
+                                Renjana was founded by a graduate student from <strong class="text-primary-gold">Ciputra University</strong> master's degree in management, IBM-IC. Renjana initially emerged as part of fulfilling a business assignment during his undergraduate studies in 2019-2021.
                             </p>
                         </div>
                     </div>
@@ -174,7 +171,7 @@
             <div class="bg-white rounded-2xl p-8 shadow-lg">
                 <div class="flex items-center mb-6">
                     <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mr-6">
-                        <i class="ri-target-line text-2xl text-white"></i>
+                        <i class="ri-flag-line text-2xl text-white"></i>
                     </div>
                     <h4 class="text-2xl font-bold text-secondary-dark-brown">Misi</h4>
                 </div>
@@ -223,54 +220,141 @@
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
             <!-- Eksternal Values -->
             <div>
-                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Nilai Eksternal</h4>
+                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">VALUE EXTERNAL</h4>
                 <div class="space-y-6">
-                    <div>
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Customer First</h5>
-                        <p class="text-secondary-gray-orange">Kepuasan dan kebahagiaan pelanggan adalah prioritas utama dalam setiap keputusan bisnis.</p>
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Best services</h5>
+                            <p class="text-secondary-gray-orange">Provide a satisfying service experience and always oriented to customer needs with high standards.</p>
+                        </div>
                     </div>
-                    <div>
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Quality Excellence</h5>
-                        <p class="text-secondary-gray-orange">Komitmen terhadap kualitas premium yang konsisten dan terus meningkat.</p>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Responsive</h5>
+                            <p class="text-secondary-gray-orange">Quickly respond to every customer problem and need with a deft attitude and the right solution.</p>
+                        </div>
                     </div>
-                    <div>
-                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Trust & Integrity</h5>
-                        <p class="text-secondary-gray-orange">Membangun kepercayaan melalui transparansi dan integritas dalam setiap interaksi.</p>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Integrity and Trust</h5>
+                            <p class="text-secondary-gray-orange">Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Empathy</h5>
+                            <p class="text-secondary-gray-orange">Prioritizing empathy and collaboration to build strong customer relationships. Sustainable</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Impact</h5>
+                            <p class="text-secondary-gray-orange">Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.</p>
+                        </div>
                     </div>
                 </div>
             </div>
 
             <!-- Internal Values -->
             <div>
-                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Nilai Internal</h4>
+                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">VALUE INTERNAL</h4>
                 <div class="space-y-6">
                     <div class="flex items-start">
-                        <div class="w-12 h-12 bg-secondary-gray-orange rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                            <i class="ri-team-line text-xl text-white"></i>
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
                         </div>
                         <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Teamwork</h5>
-                            <p class="text-secondary-gray-orange">Kekuatan tim yang solid dan kolaboratif untuk mencapai tujuan bersama.</p>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Berdedikasi</h5>
+                            <p class="text-secondary-gray-orange">Prinsip yang mencerminkan dedikasi penuh dalam menyelesaikan tugas.</p>
                         </div>
                     </div>
 
                     <div class="flex items-start">
-                        <div class="w-12 h-12 bg-secondary-gray-orange rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                            <i class="ri-lightbulb-line text-xl text-white"></i>
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
                         </div>
                         <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Innovation</h5>
-                            <p class="text-secondary-gray-orange">Semangat inovasi berkelanjutan untuk menghadirkan produk dan layanan terbaik.</p>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Edukasi</h5>
+                            <p class="text-secondary-gray-orange">Renjana menjadi landasan bagi anggota untuk belajar dari kesalahan, berkembang, dan mencari solusi terbaik.</p>
                         </div>
                     </div>
 
                     <div class="flex items-start">
-                        <div class="w-12 h-12 bg-secondary-gray-orange rounded-full flex items-center justify-center mr-4 flex-shrink-0">
-                            <i class="ri-plant-line text-xl text-white"></i>
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
                         </div>
                         <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Sustainability</h5>
-                            <p class="text-secondary-gray-orange">Komitmen terhadap praktik bisnis yang berkelanjutan dan ramah lingkungan.</p>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Relasi</h5>
+                            <p class="text-secondary-gray-orange">Renjana mengutamakan membangun hubungan kerja yang baik tanpa diskriminasi, dengan rasa kebersamaan.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Keterbukaan</h5>
+                            <p class="text-secondary-gray-orange">Renjana mendukung kebebasan berpendapat dan mendukung ide-ide baru dari semua anggota.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Akses</h5>
+                            <p class="text-secondary-gray-orange">Believing that every action today will create opportunities in the future.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Resolusi</h5>
+                            <p class="text-secondary-gray-orange">Renjana guarantees problem solving through deliberation and family spirit.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Integritas</h5>
+                            <p class="text-secondary-gray-orange">Belief in integrity is the basis for gaining trust and good reputation.</p>
+                        </div>
+                    </div>
+
+                    <div class="flex items-start">
+                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
+                            <i class="ri-check-line text-sm text-white"></i>
+                        </div>
+                        <div>
+                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Advance</h5>
+                            <p class="text-secondary-gray-orange">Emphasizes the commitment to move forward and develop in achieving the best potential.</p>
                         </div>
                     </div>
                 </div>
@@ -296,15 +380,10 @@
                 <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-shield-check-line text-3xl text-white"></i>
                 </div>
-                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">Superior Quality</h4>
+                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">Quality</h4>
                 <p class="text-secondary-gray-orange mb-6">
-                    Standar quality control yang ketat dengan teknologi modern memastikan setiap produk memenuhi standar premium internasional.
+                    Renjana maintains high product quality by partnering with a professional manufacturing company equipped with certified, high-tech machinery.
                 </p>
-                <ul class="text-sm text-secondary-gray-orange space-y-2">
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> Sertifikasi SNI & Halal</li>
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> Quality Testing Lab</li>
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> ISO 22000 Compliant</li>
-                </ul>
             </div>
 
             <!-- Customer Engagement -->
@@ -314,13 +393,8 @@
                 </div>
                 <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">Customer Engagement</h4>
                 <p class="text-secondary-gray-orange mb-6">
-                    Membangun hubungan yang kuat dengan pelanggan melalui layanan yang personal dan responsif di berbagai channel komunikasi.
+                    We strive to build close relationships with customers through transparency, allowing them to understand our brand better.
                 </p>
-                <ul class="text-sm text-secondary-gray-orange space-y-2">
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> 24/7 Customer Support</li>
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> Multi-channel Service</li>
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> Loyalty Program</li>
-                </ul>
             </div>
 
             <!-- Competitive Price -->
@@ -330,13 +404,8 @@
                 </div>
                 <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">Competitive Price</h4>
                 <p class="text-secondary-gray-orange mb-6">
-                    Menawarkan produk premium dengan harga yang kompetitif melalui efisiensi operasional dan partnership yang strategis.
+                    Using a competitive pricing strategy, Renjana targets the middle-upper market with affordable, semi-premium cashews, making the premium taste accessible to everyone.
                 </p>
-                <ul class="text-sm text-secondary-gray-orange space-y-2">
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> Direct from Source</li>
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> Volume Discount</li>
-                    <li class="flex items-center justify-center"><i class="ri-check-line text-primary-gold mr-2"></i> Flexible Payment</li>
-                </ul>
             </div>
         </div>
     </div>
