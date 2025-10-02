@@ -15,24 +15,125 @@
     </div>
 
     <div class="relative z-10 text-center text-white px-4">
-        <h1 class="text-5xl md:text-6xl font-bold mb-6">Karir</h1>
+        <h1 class="text-5xl md:text-6xl font-bold mb-6">Renjana Karir</h1>
+        <h2 class="text-2xl md:text-3xl font-semibold mb-4 text-primary-gold">
+            Tumbuh Bersama. Berkarya Bersama
+        </h2>
         <p class="text-xl md:text-2xl max-w-2xl mx-auto">
-            Bergabunglah dengan tim Renjana Cashew dan kembangkan Karir Anda bersama kami
+            Jadi Bagian dari Renjana
         </p>
     </div>
 </section>
 
-<!-- Why Join Us -->
+<!-- Hero Message -->
+<section class="py-20 bg-light">
+    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="bg-white rounded-3xl p-12 shadow-lg">
+            <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-8">
+                <i class="ri-heart-pulse-line text-3xl text-white"></i>
+            </div>
+            <h2 class="text-3xl md:text-4xl font-bold text-secondary-dark-brown mb-8 leading-relaxed">
+                Filosofi Kerja Kami
+            </h2>
+            <p class="text-lg md:text-xl text-secondary-gray-orange leading-relaxed">
+                Kami percaya bahwa bekerja bukan sekadar rutinitas, tapi perjalanan untuk berkembang. 
+                Renjana memberi ruang untuk tumbuh, berkontribusi, dan jadi bagian dari cerita di balik 
+                setiap produk yang bermakna.
+            </p>
+        </div>
+    </div>
+</section>
+
+<!-- Our Story -->
+<!-- Profil Perusahaan & Produk -->
 <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Mengapa Renjana?</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Alasan Bergabung dengan Kami
+                Apa Benefit Renjana Karir ?
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+        </div>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="prose prose-lg text-secondary-gray-orange space-y-6">
+                    <p class="text-lg leading-relaxed mb-6">
+                        <strong class="text-secondary-dark-brown">PT Manohara Adika Distrindo</strong> adalah perusahaan distribusi yang sejak 2020 mengusung misi "Your Trusted Distribution Partner" untuk memberikan kepuasan kepada stakeholder dan mitra bisnis serta menerapkan tata kelola perusahaan yang baik.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-6">
+                        Saat ini, perusahaan ini memiliki banyak cabang di Pulau Jawa dan Bali, serta menaungi beberapa perusahaan, salah satunya Renjana.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        <strong class="text-primary-gold">Renjana</strong>, didirikan pada 2021 di bawah PT Manohara Adika Distrindo, memproduksi kacang mete oven premium dengan berbagai varian rasa unik. Produk utamanya adalah kacang mete utuh berkualitas dari Kendari, berukuran besar, renyah, dan dilapisi tepung premium dengan bumbu khusus.
+                    </p>
+                </div>
+            </div>
+
+            <div class="relative">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="{{ asset('assets/img/about_us/renjana_story.jpg') }}"
+                        alt="Renjana Factory" class="w-full h-96 object-cover">
+                </div>
+                <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-light rounded-2xl flex items-center justify-center shadow-lg">
+                    <div class="text-center">
+                        <div class="text-3xl font-bold text-primary-gold">2021</div>
+                        <div class="text-sm text-secondary-gray-orange">Didirikan</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Renjana Story -->
+<section class="py-20 bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Mengapa Harus Renjana Karir ?
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <div>
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}"
+                        alt="Cashew Production" class="w-full h-96 object-cover">
+                </div>
+
+            </div>
+            <div>
+                <div class="prose prose-lg text-secondary-gray-orange">
+                    <p class="text-lg leading-relaxed mb-6">
+                        Our product is roasted cashew nuts coated with premium flour and flavored with various unique flavors. We use whole cashew nuts as the main ingredient of our product.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-6">
+                        Our Flavored Roasted Coated Cashew Nuts are presented differently and uniquely compared to our competitors, bigger size of nuts from Indonesia, crunchy texture, and specially crafted flavors.
+                    </p>
+                    <p class="text-lg leading-relaxed mb-6">
+                        The cashew nuts are accumulated fairly and carefully by Indonesian farmers. We use <strong class="text-primary-gold">"Renjana"</strong> as our brand name, Renjana(/ren·ja·na/n) = rasa hati yang kuat (rindu, cinta kasih, berahi, dan sebagainya) = a strong affection (refers to longing, love, or lust); passion.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        Renjana describes the passion of our local farmers to grow the cashew carefully to be loved and attract the international market's heart.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+</section>
+
+<!-- Mengapa Renjana Karir -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Benefit</h2>
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Mengapa Renjana Karir?
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Renjana Cashew menawarkan lingkungan kerja yang dinamis, budaya perusahaan yang positif, dan kesempatan pengembangan Karir yang luas
+                Renjana Cashew menawarkan lingkungan kerja yang dinamis, budaya perusahaan yang positif, dan kesempatan pengembangan karir yang luas
             </p>
         </div>
 
@@ -42,7 +143,7 @@
                     <i class="ri-rocket-line text-2xl text-white"></i>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Pertumbuhan Cepat</h4>
-                <p class="text-secondary-gray-orange">Perusahaan yang berkembang pesat memberikan banyak peluang Karir dan promosi internal</p>
+                <p class="text-secondary-gray-orange">Perusahaan yang berkembang pesat memberikan banyak peluang karir dan promosi internal</p>
             </div>
 
             <div class="text-center">
