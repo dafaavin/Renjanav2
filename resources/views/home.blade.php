@@ -365,15 +365,15 @@
                             <div class="text-center mb-6">
                                 <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
                             </div>
-                            
+
                             <!-- Testimonial Content -->
                             <div class="text-center mb-6">
                                 <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
-                                    "{{ $testimonial->content ?? 'Produk kacang mede Renjana benar-benar luar biasa! Rasanya unik dan kualitasnya premium. Sudah jadi camilan favorit keluarga kami.' }}"
+                                    "{{ $testimonial->comment }}"
                                 </p>
-                                
+
                                 <!-- Rating Stars -->
-                                <div class="flex justify-center mb-4">
+                                <!-- <div class="flex justify-center mb-4">
                                     <div class="flex text-yellow-400">
                                         <i class="ri-star-fill text-lg"></i>
                                         <i class="ri-star-fill text-lg"></i>
@@ -381,20 +381,23 @@
                                         <i class="ri-star-fill text-lg"></i>
                                         <i class="ri-star-fill text-lg"></i>
                                     </div>
-                                </div>
+                                </div> -->
                             </div>
 
                             <!-- Customer Info -->
                             <div class="text-center border-t border-gray-200 pt-6">
+                                @if($testimonial->image)
+                                <div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-full">
+                                    <img src="{{ $testimonial->getImageUrlAttribute() }}" alt="{{ $testimonial->name }}" class="w-full h-full object-cover">
+                                </div>
+                                @else
                                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
                                     <i class="ri-user-3-line text-2xl text-white"></i>
                                 </div>
+                                @endif
                                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">
-                                    {{ $testimonial->customer_name ?? 'Ibu Sarah' }}
+                                    {{ $testimonial->name }}
                                 </h4>
-                                <p class="text-sm text-secondary-gray-orange">
-                                    {{ $testimonial->customer_location ?? 'Jakarta, Indonesia' }}
-                                </p>
                             </div>
                         </div>
                     </div>
@@ -409,7 +412,7 @@
                                 <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
                                     "Kacang mede Renjana benar-benar premium! Rasanya unik dan teksturnya sangat renyah. Sudah jadi camilan favorit keluarga."
                                 </p>
-                                <div class="flex justify-center mb-4">
+                                <!-- <div class="flex justify-center mb-4">
                                     <div class="flex text-yellow-400">
                                         <i class="ri-star-fill text-lg"></i>
                                         <i class="ri-star-fill text-lg"></i>
@@ -417,7 +420,7 @@
                                         <i class="ri-star-fill text-lg"></i>
                                         <i class="ri-star-fill text-lg"></i>
                                     </div>
-                                </div>
+                                </div> -->
                             </div>
                             <div class="text-center border-t border-gray-200 pt-6">
                                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
@@ -808,7 +811,7 @@
         const prevBtn = document.getElementById('prevBtn');
         const nextBtn = document.getElementById('nextBtn');
         const dotsContainer = document.getElementById('dotsContainer');
-        
+
         if (!slider || slides.length === 0) return;
 
         let currentSlide = 0;
@@ -900,10 +903,10 @@
         slider.addEventListener('touchend', (e) => {
             if (!isDragging) return;
             isDragging = false;
-            
+
             const endX = e.changedTouches[0].clientX;
             const diff = startX - endX;
-            
+
             if (Math.abs(diff) > 50) { // Minimum swipe distance
                 if (diff > 0) {
                     nextSlide();
@@ -911,7 +914,7 @@
                     prevSlide();
                 }
             }
-            
+
             startAutoSlide(); // Restart auto slide
         });
 
@@ -941,62 +944,82 @@
 @endif
 
 <style>
-/* Testimonial Slider Responsive Styles */
-@media (min-width: 768px) {
+    /* Testimonial Slider Responsive Styles */
+    @media (min-width: 768px) {
+        .testimonial-slide {
+            min-width: 33.333333%;
+            /* Show 3 slides on desktop */
+        }
+    }
+
+    @media (max-width: 767px) {
+        .testimonial-slide {
+            min-width: 100%;
+            /* Show 1 slide on mobile */
+        }
+
+        #prevBtn,
+        #nextBtn {
+            display: none;
+            /* Hide navigation buttons on mobile */
+        }
+    }
+
+    /* Smooth transitions */
+    #testimonialSlider {
+        transition: transform 0.5s ease-in-out;
+    }
+
+    /* Custom scrollbar for slider */
+    #testimonialSlider::-webkit-scrollbar {
+        display: none;
+    }
+
+    /* Fade in animation for testimonial cards */
     .testimonial-slide {
-        min-width: 33.333333%; /* Show 3 slides on desktop */
-    }
-}
-
-@media (max-width: 767px) {
-    .testimonial-slide {
-        min-width: 100%; /* Show 1 slide on mobile */
-    }
-    
-    #prevBtn, #nextBtn {
-        display: none; /* Hide navigation buttons on mobile */
-    }
-}
-
-/* Smooth transitions */
-#testimonialSlider {
-    transition: transform 0.5s ease-in-out;
-}
-
-/* Custom scrollbar for slider */
-#testimonialSlider::-webkit-scrollbar {
-    display: none;
-}
-
-/* Fade in animation for testimonial cards */
-.testimonial-slide {
-    opacity: 0;
-    animation: fadeInUp 0.8s ease-out forwards;
-}
-
-.testimonial-slide:nth-child(1) { animation-delay: 0.1s; }
-.testimonial-slide:nth-child(2) { animation-delay: 0.2s; }
-.testimonial-slide:nth-child(3) { animation-delay: 0.3s; }
-
-@keyframes fadeInUp {
-    from {
         opacity: 0;
-        transform: translateY(30px);
+        animation: fadeInUp 0.8s ease-out forwards;
     }
-    to {
-        opacity: 1;
-        transform: translateY(0);
+
+    .testimonial-slide:nth-child(1) {
+        animation-delay: 0.1s;
     }
-}
 
-/* Quote icon pulse animation */
-.ri-double-quotes-l {
-    animation: pulse 2s infinite;
-}
+    .testimonial-slide:nth-child(2) {
+        animation-delay: 0.2s;
+    }
 
-@keyframes pulse {
-    0%, 100% { opacity: 1; }
-    50% { opacity: 0.7; }
-}
+    .testimonial-slide:nth-child(3) {
+        animation-delay: 0.3s;
+    }
+
+    @keyframes fadeInUp {
+        from {
+            opacity: 0;
+            transform: translateY(30px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    /* Quote icon pulse animation */
+    .ri-double-quotes-l {
+        animation: pulse 2s infinite;
+    }
+
+    @keyframes pulse {
+
+        0%,
+        100% {
+            opacity: 1;
+        }
+
+        50% {
+            opacity: 0.7;
+        }
+    }
 </style>
 @endsection

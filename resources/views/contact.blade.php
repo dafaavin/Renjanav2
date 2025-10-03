@@ -191,9 +191,9 @@
                     @endif
                 </div>
 
-                @if(isset($office['tour_info']))
+                <!-- @if(isset($office['tour_info'])) -->
                 <!-- Factory Tour Info -->
-                <div class="mt-6 p-4 bg-light rounded-xl">
+                <!-- <div class="mt-6 p-4 bg-light rounded-xl">
                     <h5 class="font-bold text-secondary-dark-brown mb-2 flex items-center">
                         <i class="ri-information-line text-primary-gold mr-2"></i>
                         Info Kunjungan Pabrik
@@ -201,8 +201,8 @@
                     <p class="text-sm text-secondary-gray-orange">
                         {{ $office['tour_info'] }}
                     </p>
-                </div>
-                @endif
+                </div> -->
+                <!-- @endif -->
             </div>
             @endforeach
 
@@ -276,7 +276,7 @@
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
             <!-- Instagram -->
             <a href="https://instagram.com/renjanacashew" target="_blank" class="group">
                 <div class="bg-gradient-to-br from-purple-600 to-pink-600 rounded-2xl p-8 text-center text-white hover:scale-105 transition-transform">
@@ -299,32 +299,6 @@
                     <div class="text-xs opacity-75">
                         <strong>18.2K</strong> Followers<br>
                         Recipe videos & tips
-                    </div>
-                </div>
-            </a>
-
-            <!-- Facebook -->
-            <a href="https://facebook.com/renjanacashew" target="_blank" class="group">
-                <div class="bg-blue-600 rounded-2xl p-8 text-center text-white hover:scale-105 transition-transform">
-                    <i class="ri-facebook-line text-4xl mb-4"></i>
-                    <h4 class="text-xl font-bold mb-2">Facebook</h4>
-                    <p class="text-sm mb-4 opacity-90">Renjana Cashew</p>
-                    <div class="text-xs opacity-75">
-                        <strong>32.5K</strong> Likes<br>
-                        News & community
-                    </div>
-                </div>
-            </a>
-
-            <!-- YouTube -->
-            <a href="https://youtube.com/@renjanacashew" target="_blank" class="group">
-                <div class="bg-red-600 rounded-2xl p-8 text-center text-white hover:scale-105 transition-transform">
-                    <i class="ri-youtube-line text-4xl mb-4"></i>
-                    <h4 class="text-xl font-bold mb-2">YouTube</h4>
-                    <p class="text-sm mb-4 opacity-90">Renjana Cashew</p>
-                    <div class="text-xs opacity-75">
-                        <strong>12.1K</strong> Subscribers<br>
-                        Educational videos
                     </div>
                 </div>
             </a>

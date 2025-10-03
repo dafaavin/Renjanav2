@@ -186,15 +186,15 @@
                         Menyajikan kacang mede premium berkualitas tinggi dengan cita rasa yang menawan dan bergizi.
                     </p>
                     <div class="flex space-x-4">
-                        <a href="https://www.facebook.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                        <!-- <a href="https://www.facebook.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-facebook-fill text-xl"></i>
-                        </a>
+                        </a> -->
                         <a href="https://www.instagram.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-instagram-line text-xl"></i>
                         </a>
-                        <a href="https://twitter.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                        <!-- <a href="https://twitter.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-twitter-x-line text-xl"></i>
-                        </a>
+                        </a> -->
                         <a href="https://www.tiktok.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-tiktok-line text-xl"></i>
                         </a>

@@ -51,8 +51,8 @@
                 </div>
 
                 @if($collaboration->image)
-                <div class="mb-6">
-                    <img src="{{ asset('storage/' . $collaboration->image) }}" alt="{{ $collaboration->title }}" class="w-full h-48 object-cover rounded-lg">
+                <div class="mb-6 text-center">
+                    <img src="{{ asset('storage/' . $collaboration->image) }}" alt="{{ $collaboration->title }}" class="max-w-full rounded-lg mx-auto">
                 </div>
                 @endif
 
