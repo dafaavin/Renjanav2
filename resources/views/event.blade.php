@@ -55,13 +55,13 @@
                         <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-pulse">
                             LIVE NOW
                         </div>
-                        <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
+                        <!-- <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
                             <i class="ri-time-line mr-1"></i>
                             @php
                             $daysLeft = max(0, now()->diffInDays($event->end_date));
                             @endphp
                             {{ $daysLeft }} hari tersisa
-                        </div>
+                        </div> -->
                     </div>
                     <div class="p-6">
                         <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h5>
