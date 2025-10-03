@@ -206,7 +206,130 @@
     </div>
 </section>
 
-<!-- Our Values -->
+<!-- Value Internal -->
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Nilai Perusahaan</h2>
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Value Internal
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Nilai-nilai yang menjadi fondasi budaya kerja dan karakter Renjana dalam mencapai visi dan misi perusahaan
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <!-- Berdedikasi -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Berdedikasi</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Prinsip yang mencerminkan dedikasi penuh dalam menyelesaikan tugas
+                </p>
+            </div>
+
+            <!-- Edukasi -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6L23 9l-11-6zM18.82 9L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Edukasi</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Renjana menjadi landasan bagi anggota untuk belajar dari kesalahan, berkembang, dan mencari solusi terbaik
+                </p>
+            </div>
+
+            <!-- Relasi -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-4h3v4h2v-7.5c0-.83.67-1.5 1.5-1.5S12 9.67 12 10.5V15h2v3h3v-3h1l-2.54-7.63A1.5 1.5 0 0 0 14.09 7H9.91c-.68 0-1.3.43-1.53 1.06L6 16v2H4z"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Relasi</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Renjana mengutamakan membangun hubungan kerja yang baik tanpa diskriminasi, dengan rasa kebersamaan
+                </p>
+            </div>
+
+            <!-- Keterbukaan -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Keterbukaan</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Renjana mendukung kebebasan berpendapat dan mendukung ide-ide baru dari semua anggota
+                </p>
+            </div>
+
+            <!-- Akses -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 11H7v9h2v-9zm4 0h-2v9h2v-9zm4 0h-2v9h2v-9zm2.5-9H18V1h-2v1H8V1H6v1H4.5C3.11 2 2 3.11 2 4.5v15C2 20.89 3.11 22 4.5 22h15c1.39 0 2.5-1.11 2.5-2.5v-15C22 3.11 20.89 2 19.5 2z"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Akses</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Believing that every action today will create opportunities in the future
+                </p>
+            </div>
+
+            <!-- Resolusi -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-2h3v2zm0-4H9V7h3v6z"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Resolusi</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Renjana guarantees problem solving through deliberation and family spirit
+                </p>
+            </div>
+
+            <!-- Integritas -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Integritas</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Belief in integrity is the basis for gaining trust and good reputation
+                </p>
+            </div>
+
+            <!-- Advance -->
+            <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
+                <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M4,2A2,2 0 0,0 2,4V20A2,2 0 0,0 4,22H20A2,2 0 0,0 22,20V4A2,2 0 0,0 20,2H4M4,4H20V20H4V4M6,6V18H8V9H10V18H12V6H6M14,6V18H16V12H18V18H20V6H14Z"/>
+                    </svg>
+                </div>
+                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Advance</h4>
+                <p class="text-secondary-gray-orange text-sm leading-relaxed">
+                    Emphasizes the commitment to move forward and develop in achieving the best potential
+                </p>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<!-- Our Values
 <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
@@ -218,7 +341,6 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <!-- Eksternal Values -->
             <div>
                 <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">VALUE EXTERNAL</h4>
                 <div class="space-y-6">
@@ -274,7 +396,6 @@
                 </div>
             </div>
 
-            <!-- Internal Values -->
             <div>
                 <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">VALUE INTERNAL</h4>
                 <div class="space-y-6">
@@ -361,10 +482,90 @@
             </div>
         </div>
     </div>
+</section> -->
+
+<!-- Our Values -->
+<section class="py-20 bg-white">
+    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+        <div class="text-center mb-16">
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Values</h2>
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Value External
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
+        </div>
+
+        <div class="space-y-8">
+            <!-- Best Services -->
+            <div class="text-center">
+                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Best services</h5>
+                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
+                    Provide a satisfying service experience and always oriented to customer needs with high standards.
+                </p>
+            </div>
+
+            <!-- Responsive -->
+            <div class="text-center">
+                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Responsive</h5>
+                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
+                    Quickly respond to every customer problem and need with a deft attitude and the right solution.
+                </p>
+            </div>
+
+            <!-- Integrity and Trust -->
+            <div class="text-center">
+                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Integrity and Trust</h5>
+                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
+                    Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.
+                </p>
+            </div>
+
+            <!-- Empathy -->
+            <div class="text-center">
+                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Empathy</h5>
+                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
+                    Prioritizing empathy and collaboration to build strong customer relationships. Sustainable
+                </p>
+            </div>
+
+            <!-- Impact -->
+            <div class="text-center">
+                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Impact</h5>
+                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
+                    Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.
+                </p>
+            </div>
+        </div>
+    </div>
 </section>
 
 <!-- Our Strength -->
-<section class="py-20 bg-light">
+<section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Strength</h2>

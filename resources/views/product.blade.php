@@ -243,6 +243,11 @@
                 <i class="ri-music-2-line mr-2"></i>
                 <span class="font-semibold">TikTok Shop</span>
             </button>
+            
+            <button onclick="redirectToShop('blibli')" class="w-full flex items-center justify-center py-3 px-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
+                <i class="ri-store-3-line mr-2"></i>
+                <span class="font-semibold">Blibli</span>
+            </button>
         </div>
         
         <button onclick="closeOrderModal()" class="w-full mt-4 py-2 text-secondary-gray-orange hover:text-secondary-dark-brown transition-colors">
@@ -275,7 +280,8 @@ function redirectToShop(platform) {
     const shopUrls = {
         'shopee': 'https://shopee.co.id/search?keyword=renjana+cashew',
         'tokopedia': 'https://www.tokopedia.com/search?st=product&q=renjana+cashew',
-        'tiktokshop': 'https://www.tiktok.com/@renjanacashew'
+        'tiktokshop': 'https://www.tiktok.com/@renjanacashew',
+        'blibli': 'https://www.blibli.com/search?s=renjana+cashew'
     };
     
     if (shopUrls[platform]) {

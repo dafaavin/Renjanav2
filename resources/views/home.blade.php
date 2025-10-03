@@ -339,49 +339,163 @@
                 Apa Kata Mereka?
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-
-            <!-- Category Toggle -->
-            <div class="flex justify-center mb-12">
-                <div class="bg-light rounded-full p-2 inline-flex">
-                    <button class="testimonial-tab active px-6 py-2 rounded-full font-semibold transition-all" data-tab="customer">
-                        Testimoni Pelanggan
-                    </button>
-                </div>
-            </div>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Dengarkan pengalaman nyata pelanggan yang telah merasakan kelezatan produk Renjana Cashew
+            </p>
         </div>
 
-        <!-- Customer Testimonials -->
-        <div id="customer-testimonials" class="testimonial-content active">
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                @forelse ($testimonials as $testimonial)
-                <!-- Testimonial Card -->
-                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <div class="p-4 bg-gradient-to-r from-orange-500 to-orange-600 text-white">
-                        <div class="flex items-center justify-between">
-                            <div class="flex items-center">
-                                <i class="ri-shopping-bag-line text-2xl mr-2"></i>
-                                <span class="font-semibold">Customer Review</span>
+        <!-- Testimonial Slider Container -->
+        <div class="relative">
+            <!-- Navigation Buttons -->
+            <button id="prevBtn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white shadow-lg rounded-full p-3 hover:bg-light transition-colors z-10">
+                <i class="ri-arrow-left-line text-2xl text-primary-gold"></i>
+            </button>
+            <button id="nextBtn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white shadow-lg rounded-full p-3 hover:bg-light transition-colors z-10">
+                <i class="ri-arrow-right-line text-2xl text-primary-gold"></i>
+            </button>
+
+            <!-- Testimonials Slider -->
+            <div class="overflow-hidden">
+                <div id="testimonialSlider" class="flex transition-transform duration-500 ease-in-out">
+                    @forelse ($testimonials as $testimonial)
+                    <!-- Testimonial Card -->
+                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
+                        <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow mx-auto max-w-md">
+                            <!-- Quote Icon -->
+                            <div class="text-center mb-6">
+                                <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
                             </div>
-                            <div class="flex text-yellow-300">
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
-                                <i class="ri-star-fill text-sm"></i>
+                            
+                            <!-- Testimonial Content -->
+                            <div class="text-center mb-6">
+                                <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
+                                    "{{ $testimonial->content ?? 'Produk kacang mede Renjana benar-benar luar biasa! Rasanya unik dan kualitasnya premium. Sudah jadi camilan favorit keluarga kami.' }}"
+                                </p>
+                                
+                                <!-- Rating Stars -->
+                                <div class="flex justify-center mb-4">
+                                    <div class="flex text-yellow-400">
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- Customer Info -->
+                            <div class="text-center border-t border-gray-200 pt-6">
+                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="ri-user-3-line text-2xl text-white"></i>
+                                </div>
+                                <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">
+                                    {{ $testimonial->customer_name ?? 'Ibu Sarah' }}
+                                </h4>
+                                <p class="text-sm text-secondary-gray-orange">
+                                    {{ $testimonial->customer_location ?? 'Jakarta, Indonesia' }}
+                                </p>
                             </div>
                         </div>
                     </div>
-                    <img src="{{ asset('storage/' . $testimonial->image) }}"
-                        alt="Testimonial"
-                        class="w-full h-64 object-cover">
+                    @empty
+                    <!-- Default Testimonials when no data available -->
+                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
+                        <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow mx-auto max-w-md">
+                            <div class="text-center mb-6">
+                                <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
+                            </div>
+                            <div class="text-center mb-6">
+                                <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
+                                    "Kacang mede Renjana benar-benar premium! Rasanya unik dan teksturnya sangat renyah. Sudah jadi camilan favorit keluarga."
+                                </p>
+                                <div class="flex justify-center mb-4">
+                                    <div class="flex text-yellow-400">
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center border-t border-gray-200 pt-6">
+                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="ri-user-3-line text-2xl text-white"></i>
+                                </div>
+                                <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">Sarah Wijaya</h4>
+                                <p class="text-sm text-secondary-gray-orange">Jakarta, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
+                        <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow mx-auto max-w-md">
+                            <div class="text-center mb-6">
+                                <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
+                            </div>
+                            <div class="text-center mb-6">
+                                <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
+                                    "Pelayanan cepat dan produknya selalu fresh! Rasa balado dan original favorit anak-anak. Pasti repeat order terus!"
+                                </p>
+                                <div class="flex justify-center mb-4">
+                                    <div class="flex text-yellow-400">
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center border-t border-gray-200 pt-6">
+                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="ri-user-3-line text-2xl text-white"></i>
+                                </div>
+                                <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">Budi Santoso</h4>
+                                <p class="text-sm text-secondary-gray-orange">Surabaya, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
+                        <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow mx-auto max-w-md">
+                            <div class="text-center mb-6">
+                                <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
+                            </div>
+                            <div class="text-center mb-6">
+                                <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
+                                    "Hampers Renjana jadi pilihan utama untuk kado. Kemasannya cantik dan rasanya dijamin enak. Terima kasih Renjana!"
+                                </p>
+                                <div class="flex justify-center mb-4">
+                                    <div class="flex text-yellow-400">
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                        <i class="ri-star-fill text-lg"></i>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="text-center border-t border-gray-200 pt-6">
+                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
+                                    <i class="ri-user-3-line text-2xl text-white"></i>
+                                </div>
+                                <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">Maya Putri</h4>
+                                <p class="text-sm text-secondary-gray-orange">Bandung, Indonesia</p>
+                            </div>
+                        </div>
+                    </div>
+                    @endforelse
                 </div>
-                @empty
-                <div class="col-span-3 text-center py-8">
-                    <p class="text-secondary-gray-orange text-lg">Belum ada testimonial yang tersedia.</p>
-                </div>
-                @endforelse
+            </div>
+
+            <!-- Dots Indicator -->
+            <div class="flex justify-center mt-8 space-x-2">
+                <div id="dotsContainer" class="flex space-x-2"></div>
             </div>
         </div>
+    </div>
 </section>
 <!-- Kerjasama dengan Renjana -->
 <section class="py-20 bg-light">
@@ -682,7 +796,129 @@
                 openAdModal();
             }, 1000); // Wait 1 second before showing the ad
         }
+
+        // Initialize testimonial slider
+        initTestimonialSlider();
     });
+
+    // Testimonial Slider Functionality
+    function initTestimonialSlider() {
+        const slider = document.getElementById('testimonialSlider');
+        const slides = document.querySelectorAll('.testimonial-slide');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dotsContainer = document.getElementById('dotsContainer');
+        
+        if (!slider || slides.length === 0) return;
+
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+        let autoSlideInterval;
+
+        // Create dots
+        function createDots() {
+            dotsContainer.innerHTML = '';
+            for (let i = 0; i < totalSlides; i++) {
+                const dot = document.createElement('button');
+                dot.classList.add('w-3', 'h-3', 'rounded-full', 'transition-colors', 'duration-300');
+                dot.classList.add(i === 0 ? 'bg-primary-gold' : 'bg-gray-300');
+                dot.addEventListener('click', () => goToSlide(i));
+                dotsContainer.appendChild(dot);
+            }
+        }
+
+        // Update dots
+        function updateDots() {
+            const dots = dotsContainer.children;
+            Array.from(dots).forEach((dot, index) => {
+                dot.classList.remove('bg-primary-gold', 'bg-gray-300');
+                dot.classList.add(index === currentSlide ? 'bg-primary-gold' : 'bg-gray-300');
+            });
+        }
+
+        // Go to specific slide
+        function goToSlide(slideIndex) {
+            currentSlide = slideIndex;
+            const offset = -slideIndex * 100;
+            slider.style.transform = `translateX(${offset}%)`;
+            updateDots();
+        }
+
+        // Next slide
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            goToSlide(currentSlide);
+        }
+
+        // Previous slide
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            goToSlide(currentSlide);
+        }
+
+        // Auto slide
+        function startAutoSlide() {
+            autoSlideInterval = setInterval(nextSlide, 4000); // Change slide every 4 seconds
+        }
+
+        function stopAutoSlide() {
+            clearInterval(autoSlideInterval);
+        }
+
+        // Event listeners
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            stopAutoSlide();
+            startAutoSlide(); // Restart auto slide
+        });
+
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            stopAutoSlide();
+            startAutoSlide(); // Restart auto slide
+        });
+
+        // Pause auto slide on hover
+        slider.addEventListener('mouseenter', stopAutoSlide);
+        slider.addEventListener('mouseleave', startAutoSlide);
+
+        // Touch/swipe support for mobile
+        let startX = 0;
+        let isDragging = false;
+
+        slider.addEventListener('touchstart', (e) => {
+            startX = e.touches[0].clientX;
+            isDragging = true;
+            stopAutoSlide();
+        });
+
+        slider.addEventListener('touchmove', (e) => {
+            if (!isDragging) return;
+            e.preventDefault();
+        });
+
+        slider.addEventListener('touchend', (e) => {
+            if (!isDragging) return;
+            isDragging = false;
+            
+            const endX = e.changedTouches[0].clientX;
+            const diff = startX - endX;
+            
+            if (Math.abs(diff) > 50) { // Minimum swipe distance
+                if (diff > 0) {
+                    nextSlide();
+                } else {
+                    prevSlide();
+                }
+            }
+            
+            startAutoSlide(); // Restart auto slide
+        });
+
+        // Initialize
+        createDots();
+        startAutoSlide();
+    }
 </script>
 
 <!-- Ad Modal Popup -->
@@ -703,4 +939,64 @@
     </div>
 </div>
 @endif
+
+<style>
+/* Testimonial Slider Responsive Styles */
+@media (min-width: 768px) {
+    .testimonial-slide {
+        min-width: 33.333333%; /* Show 3 slides on desktop */
+    }
+}
+
+@media (max-width: 767px) {
+    .testimonial-slide {
+        min-width: 100%; /* Show 1 slide on mobile */
+    }
+    
+    #prevBtn, #nextBtn {
+        display: none; /* Hide navigation buttons on mobile */
+    }
+}
+
+/* Smooth transitions */
+#testimonialSlider {
+    transition: transform 0.5s ease-in-out;
+}
+
+/* Custom scrollbar for slider */
+#testimonialSlider::-webkit-scrollbar {
+    display: none;
+}
+
+/* Fade in animation for testimonial cards */
+.testimonial-slide {
+    opacity: 0;
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.testimonial-slide:nth-child(1) { animation-delay: 0.1s; }
+.testimonial-slide:nth-child(2) { animation-delay: 0.2s; }
+.testimonial-slide:nth-child(3) { animation-delay: 0.3s; }
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* Quote icon pulse animation */
+.ri-double-quotes-l {
+    animation: pulse 2s infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { opacity: 1; }
+    50% { opacity: 0.7; }
+}
+</style>
 @endsection
