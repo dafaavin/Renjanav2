@@ -814,58 +814,99 @@
 
         if (!slider || slides.length === 0) return;
 
+        // Calculate how many slides per view based on screen size
+        const getItemsPerSlide = () => {
+            return window.innerWidth < 768 ? 1 : 3; // 1 on mobile, 3 on tablet/desktop
+        };
+
+        let itemsPerSlide = getItemsPerSlide();
         let currentSlide = 0;
         const totalSlides = slides.length;
+        // Calculate total number of slide groups
+        const totalGroups = Math.ceil(totalSlides / itemsPerSlide);
         let autoSlideInterval;
 
-        // Create dots
+        // Create dots based on slide groups
         function createDots() {
             dotsContainer.innerHTML = '';
-            for (let i = 0; i < totalSlides; i++) {
+            for (let i = 0; i < totalGroups; i++) {
                 const dot = document.createElement('button');
                 dot.classList.add('w-3', 'h-3', 'rounded-full', 'transition-colors', 'duration-300');
                 dot.classList.add(i === 0 ? 'bg-primary-gold' : 'bg-gray-300');
-                dot.addEventListener('click', () => goToSlide(i));
+                // Go to the first slide of this group
+                dot.addEventListener('click', () => goToSlide(i * itemsPerSlide));
                 dotsContainer.appendChild(dot);
             }
         }
 
-        // Update dots
+        // Update dots to highlight the current group
         function updateDots() {
             const dots = dotsContainer.children;
+            // Calculate which group the current slide belongs to
+            const currentGroup = Math.floor(currentSlide / itemsPerSlide);
+
             Array.from(dots).forEach((dot, index) => {
                 dot.classList.remove('bg-primary-gold', 'bg-gray-300');
-                dot.classList.add(index === currentSlide ? 'bg-primary-gold' : 'bg-gray-300');
+                dot.classList.add(index === currentGroup ? 'bg-primary-gold' : 'bg-gray-300');
             });
         }
 
         // Go to specific slide
         function goToSlide(slideIndex) {
-            currentSlide = slideIndex;
-            const offset = -slideIndex * 100;
+            // Make sure we don't go beyond the last slide
+            currentSlide = Math.min(slideIndex, totalSlides - 1);
+
+            // Calculate translation percentage based on number of slides
+            const slidePercentage = 100 / itemsPerSlide;
+            const offset = -currentSlide * slidePercentage;
+
             slider.style.transform = `translateX(${offset}%)`;
             updateDots();
         }
 
         // Next slide
         function nextSlide() {
-            currentSlide = (currentSlide + 1) % totalSlides;
-            goToSlide(currentSlide);
+            // Move to the next group
+            const nextGroup = Math.floor(currentSlide / itemsPerSlide) + 1;
+            const nextSlideIndex = nextGroup * itemsPerSlide;
+
+            // If we're at the last group or beyond total slides, loop back to the beginning
+            if (nextSlideIndex >= totalSlides) {
+                goToSlide(0); // Go back to first slide
+            } else {
+                goToSlide(nextSlideIndex);
+            }
         }
 
         // Previous slide
         function prevSlide() {
-            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
-            goToSlide(currentSlide);
+            // Move to the previous group
+            const currentGroup = Math.floor(currentSlide / itemsPerSlide);
+
+            if (currentGroup === 0) {
+                // If at the first group, go to the last group
+                const lastGroupIndex = Math.floor((totalSlides - 1) / itemsPerSlide) * itemsPerSlide;
+                goToSlide(lastGroupIndex);
+            } else {
+                // Go to the previous group
+                goToSlide((currentGroup - 1) * itemsPerSlide);
+            }
         }
 
         // Auto slide
         function startAutoSlide() {
-            autoSlideInterval = setInterval(nextSlide, 4000); // Change slide every 4 seconds
+            // Clear any existing interval first to prevent multiple intervals running
+            stopAutoSlide();
+            autoSlideInterval = setInterval(() => {
+                nextSlide();
+            }, 5000); // Change slide every 5 seconds
         }
 
         function stopAutoSlide() {
-            clearInterval(autoSlideInterval);
+            if (autoSlideInterval) {
+                clearInterval(autoSlideInterval);
+                autoSlideInterval = null;
+            }
         }
 
         // Event listeners
@@ -884,6 +925,26 @@
         // Pause auto slide on hover
         slider.addEventListener('mouseenter', stopAutoSlide);
         slider.addEventListener('mouseleave', startAutoSlide);
+
+        // Handle window resize to update slider based on screen size
+        window.addEventListener('resize', () => {
+            // Update items per slide count
+            const newItemsPerSlide = getItemsPerSlide();
+
+            // Only update if the grouping changed
+            if (newItemsPerSlide !== itemsPerSlide) {
+                itemsPerSlide = newItemsPerSlide;
+                // Reset position to beginning of current group
+                const currentGroup = Math.floor(currentSlide / itemsPerSlide);
+                currentSlide = currentGroup * itemsPerSlide;
+
+                // Re-create dots based on new grouping
+                createDots();
+
+                // Update slider position
+                goToSlide(currentSlide);
+            }
+        });
 
         // Touch/swipe support for mobile
         let startX = 0;
@@ -920,7 +981,12 @@
 
         // Initialize
         createDots();
-        startAutoSlide();
+        goToSlide(0); // Make sure we start at the first slide
+
+        // Start auto slide after a short delay to ensure everything is loaded
+        setTimeout(() => {
+            startAutoSlide();
+        }, 1000);
     }
 </script>
 
@@ -949,6 +1015,7 @@
         .testimonial-slide {
             min-width: 33.333333%;
             /* Show 3 slides on desktop */
+            flex: 0 0 33.333333%;
         }
     }
 
@@ -956,12 +1023,14 @@
         .testimonial-slide {
             min-width: 100%;
             /* Show 1 slide on mobile */
+            flex: 0 0 100%;
         }
 
         #prevBtn,
         #nextBtn {
-            display: none;
-            /* Hide navigation buttons on mobile */
+            /* Make buttons more visible on mobile */
+            width: 36px;
+            height: 36px;
         }
     }
 
