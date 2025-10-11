@@ -39,13 +39,30 @@
             <div>
                 <div class="prose prose-lg text-secondary-gray-orange space-y-6">
                     <p class="text-lg leading-relaxed mb-6">
-                        <strong class="text-secondary-dark-brown">PT Manohara Adika Distrindo</strong> adalah perusahaan distribusi yang sejak 2020 mengusung misi "Your Trusted Distribution Partner" untuk memberikan kepuasan kepada stakeholder dan mitra bisnis serta menerapkan tata kelola perusahaan yang baik.
+                        <strong class="text-secondary-dark-brown">PT. Renjana Adika Nusantara</strong> adalah perusahaan yang bergerak di bidang
+                        makanan ringan premium dengan produk unggulan kacang mete. Kami percaya
+                        bahwa setiap camilan tidak hanya sekadar makanan pendamping, melainkan juga
+                        sebuah pengalaman rasa yang mampu menghadirkan momen istimewa bagi setiap
+                        orang. Karena itu, sejak awal berdirinya, Renjana berkomitmen menghadirkan
+                        produk berkualitas tinggi dengan cita rasa otentik, tekstur renyah, serta standar
+                        kebersihan dan pengolahan yang terjaga.
                     </p>
                     <p class="text-lg leading-relaxed mb-6">
-                        Saat ini, perusahaan ini memiliki banyak cabang di Pulau Jawa dan Bali, serta menaungi beberapa perusahaan, salah satunya Renjana.
+                        Menggunakan kacang mete pilihan terbaik yang berasal dari daerah unggulan di
+                        Indonesia, setiap produk Renjana diracik dengan penuh perhatian untuk menjaga
+                        keaslian rasa serta memberikan pengalaman menikmati kacang mete yang berbeda
+                        dari yang lain. Kami terus berinovasi, tidak hanya dalam varian rasa, tetapi juga
+                        dalam cara menghadirkan produk yang sesuai dengan selera konsumen modern
+                        yang menginginkan kualitas, kepraktisan, dan keunikan dalam setiap gigitan.
                     </p>
                     <p class="text-lg leading-relaxed">
-                        <strong class="text-primary-gold">Renjana</strong>, didirikan pada 2021 di bawah PT Manohara Adika Distrindo, memproduksi kacang mete oven premium dengan berbagai varian rasa unik. Produk utamanya adalah kacang mete utuh berkualitas dari Kendari, berukuran besar, renyah, dan dilapisi tepung premium dengan bumbu khusus.
+                        Dalam perjalanan ke depan, PT. Renjana Adika Nusantara memiliki visi untuk
+                        berkembang menjadi pelopor snack premium nomor satu di Indonesia. Dimulai
+                        dari Surabaya sebagai pusat pengembangan, kami bertekad memperluas
+                        jangkauan ke berbagai kota besar di seluruh Indonesia dan nantinya ke pasar
+                        internasional. Dengan semangat inovasi, kualitas tanpa kompromi, dan
+                        keistimewaan produk, Renjana hadir untuk menjadi brand kebanggaan Indonesia
+                        yang mampu bersaing di pasar global.
                     </p>
                 </div>
             </div>
@@ -125,14 +142,17 @@
                                 alt="Founder" class="w-full h-80 object-cover">
                         </div>
                         <div class="text-center mt-6">
-                            <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Bapak Founder</h4>
+                            <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Timothy Jason</h4>
                             <p class="text-primary-gold font-semibold">Founder & CEO</p>
                         </div>
                     </div>
                     <div class="md:col-span-2">
                         <div class="prose prose-lg text-secondary-gray-orange">
                             <p class="text-lg leading-relaxed mb-6">
-                                Renjana was founded by a graduate student from <strong class="text-primary-gold">Ciputra University</strong> master's degree in management, IBM-IC. Renjana initially emerged as part of fulfilling a business assignment during his undergraduate studies in 2019-2021.
+                                PT Renjana Adika Nusantara hadir dengan melahirkan camilan premium dengan kualitas terbaik dan nilai lokal yang membanggakan. Melalui Renjana, kami menghadirkan kacang mete premium dengan balutan rasa unik dari petani Indonesia. Kami percaya, kualitas bukan hanya soal rasa, tetapi juga tentang perjalanan dan nilai di balik prosesnya. Bagi kami, kualitas lahir dari nilai yang dijunjung, dedikasi, dan cerita di balik setiap langkah pembuatannya.
+                                Di masa mendatang, Renjana tidak berhenti pada cashew saja. Kami akan terus berinovasi menghadirkan beragam pilihan camilan premium lainnya, dengan satu tujuan besar menjadi merek snack premium nomor satu di Indonesia.
+                                #RenjanaUntukIndonesia
+                                <!-- Renjana was founded by a graduate student from <strong class="text-primary-gold">Ciputra University</strong> master's degree in management, IBM-IC. Renjana initially emerged as part of fulfilling a business assignment during his undergraduate studies in 2019-2021. -->
                             </p>
                         </div>
                     </div>
@@ -163,7 +183,9 @@
                     <h4 class="text-2xl font-bold text-secondary-dark-brown">Visi</h4>
                 </div>
                 <p class="text-lg text-secondary-gray-orange leading-relaxed">
-                    Being a snack company premium oven Cashew in Indonesia, starting from Surabaya, with high quality taste in every bite.
+                    We aspire to become Indonesia’s No. 1 premium snack brand, beginning in
+                    Surabaya, by crafting high-quality flavors and creating a delightful experience in
+                    every bite.
                 </p>
             </div>
 
@@ -225,7 +247,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5"/>
+                        <path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Berdedikasi</h4>
@@ -238,7 +260,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6L23 9l-11-6zM18.82 9L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+                        <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6L23 9l-11-6zM18.82 9L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Edukasi</h4>
@@ -251,7 +273,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-4h3v4h2v-7.5c0-.83.67-1.5 1.5-1.5S12 9.67 12 10.5V15h2v3h3v-3h1l-2.54-7.63A1.5 1.5 0 0 0 14.09 7H9.91c-.68 0-1.3.43-1.53 1.06L6 16v2H4z"/>
+                        <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-4h3v4h2v-7.5c0-.83.67-1.5 1.5-1.5S12 9.67 12 10.5V15h2v3h3v-3h1l-2.54-7.63A1.5 1.5 0 0 0 14.09 7H9.91c-.68 0-1.3.43-1.53 1.06L6 16v2H4z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Relasi</h4>
@@ -264,7 +286,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Keterbukaan</h4>
@@ -277,7 +299,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 11H7v9h2v-9zm4 0h-2v9h2v-9zm4 0h-2v9h2v-9zm2.5-9H18V1h-2v1H8V1H6v1H4.5C3.11 2 2 3.11 2 4.5v15C2 20.89 3.11 22 4.5 22h15c1.39 0 2.5-1.11 2.5-2.5v-15C22 3.11 20.89 2 19.5 2z"/>
+                        <path d="M9 11H7v9h2v-9zm4 0h-2v9h2v-9zm4 0h-2v9h2v-9zm2.5-9H18V1h-2v1H8V1H6v1H4.5C3.11 2 2 3.11 2 4.5v15C2 20.89 3.11 22 4.5 22h15c1.39 0 2.5-1.11 2.5-2.5v-15C22 3.11 20.89 2 19.5 2z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Akses</h4>
@@ -290,7 +312,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-2h3v2zm0-4H9V7h3v6z"/>
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-2h3v2zm0-4H9V7h3v6z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Resolusi</h4>
@@ -303,7 +325,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"/>
+                        <path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Integritas</h4>
@@ -316,7 +338,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M4,2A2,2 0 0,0 2,4V20A2,2 0 0,0 4,22H20A2,2 0 0,0 22,20V4A2,2 0 0,0 20,2H4M4,4H20V20H4V4M6,6V18H8V9H10V18H12V6H6M14,6V18H16V12H18V18H20V6H14Z"/>
+                        <path d="M4,2A2,2 0 0,0 2,4V20A2,2 0 0,0 4,22H20A2,2 0 0,0 22,20V4A2,2 0 0,0 20,2H4M4,4H20V20H4V4M6,6V18H8V9H10V18H12V6H6M14,6V18H16V12H18V18H20V6H14Z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Advance</h4>
@@ -329,160 +351,66 @@
     </div>
 </section>
 
-<!-- Our Values
-<section class="py-20 bg-white">
+<!-- Gallery -->
+<section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Values</h2>
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Gallery</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Nilai-Nilai Kami
+                Galeri Renjana
             </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Lihat momen-momen berharga dan proses pembuatan produk berkualitas Renjana Cashew
+            </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
-            <div>
-                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">VALUE EXTERNAL</h4>
-                <div class="space-y-6">
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Best services</h5>
-                            <p class="text-secondary-gray-orange">Provide a satisfying service experience and always oriented to customer needs with high standards.</p>
-                        </div>
-                    </div>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+            <!-- Top Row - 2 Images -->
+            <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Gallery Image 1 -->
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}"
+                        alt="Renjana Gallery 1"
+                        class="w-full h-64 md:h-80 object-cover">
+                </div>
 
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Responsive</h5>
-                            <p class="text-secondary-gray-orange">Quickly respond to every customer problem and need with a deft attitude and the right solution.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Integrity and Trust</h5>
-                            <p class="text-secondary-gray-orange">Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Empathy</h5>
-                            <p class="text-secondary-gray-orange">Prioritizing empathy and collaboration to build strong customer relationships. Sustainable</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Impact</h5>
-                            <p class="text-secondary-gray-orange">Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.</p>
-                        </div>
-                    </div>
+                <!-- Gallery Image 2 -->
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/DSC00594.jpg') }}"
+                        alt="Renjana Gallery 2"
+                        class="w-full h-64 md:h-80 object-cover">
                 </div>
             </div>
 
-            <div>
-                <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">VALUE INTERNAL</h4>
-                <div class="space-y-6">
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Berdedikasi</h5>
-                            <p class="text-secondary-gray-orange">Prinsip yang mencerminkan dedikasi penuh dalam menyelesaikan tugas.</p>
-                        </div>
-                    </div>
+            <!-- Right Column - Large Image -->
+            <div class="overflow-hidden rounded-2xl shadow-lg">
+                <div class="overflow-hidden rounded-2xl shadow-lg h-full">
+                    <img src="{{ asset('assets/img/about_us/DSC00604.jpg') }}"
+                        alt="Renjana Gallery 3"
+                        class="w-full h-64 md:h-80 lg:h-full object-cover">
+                </div>
+            </div>
 
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Edukasi</h5>
-                            <p class="text-secondary-gray-orange">Renjana menjadi landasan bagi anggota untuk belajar dari kesalahan, berkembang, dan mencari solusi terbaik.</p>
-                        </div>
-                    </div>
+            <!-- Bottom Row - 2 Images -->
+            <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                <!-- Gallery Image 4 -->
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/DSC00607.jpg') }}"
+                        alt="Renjana Gallery 4"
+                        class="w-full h-64 md:h-80 object-cover">
+                </div>
 
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Relasi</h5>
-                            <p class="text-secondary-gray-orange">Renjana mengutamakan membangun hubungan kerja yang baik tanpa diskriminasi, dengan rasa kebersamaan.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Keterbukaan</h5>
-                            <p class="text-secondary-gray-orange">Renjana mendukung kebebasan berpendapat dan mendukung ide-ide baru dari semua anggota.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Akses</h5>
-                            <p class="text-secondary-gray-orange">Believing that every action today will create opportunities in the future.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Resolusi</h5>
-                            <p class="text-secondary-gray-orange">Renjana guarantees problem solving through deliberation and family spirit.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Integritas</h5>
-                            <p class="text-secondary-gray-orange">Belief in integrity is the basis for gaining trust and good reputation.</p>
-                        </div>
-                    </div>
-
-                    <div class="flex items-start">
-                        <div class="w-6 h-6 bg-primary-gold rounded-full flex items-center justify-center mr-3 mt-1 flex-shrink-0">
-                            <i class="ri-check-line text-sm text-white"></i>
-                        </div>
-                        <div>
-                            <h5 class="text-xl font-bold text-secondary-dark-brown mb-2">Advance</h5>
-                            <p class="text-secondary-gray-orange">Emphasizes the commitment to move forward and develop in achieving the best potential.</p>
-                        </div>
-                    </div>
+                <!-- Gallery Image 5 -->
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/DSC00804.jpg') }}"
+                        alt="Renjana Gallery 5"
+                        class="w-full h-64 md:h-80 object-cover">
                 </div>
             </div>
         </div>
     </div>
-</section> -->
+</section>
 
 <!-- Our Values -->
 <section class="py-20 bg-white">
@@ -500,7 +428,7 @@
             <div class="text-center">
                 <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                 </div>
                 <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Best services</h5>
@@ -513,7 +441,7 @@
             <div class="text-center">
                 <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                 </div>
                 <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Responsive</h5>
@@ -526,7 +454,7 @@
             <div class="text-center">
                 <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                 </div>
                 <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Integrity and Trust</h5>
@@ -539,7 +467,7 @@
             <div class="text-center">
                 <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                 </div>
                 <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Empathy</h5>
@@ -552,7 +480,7 @@
             <div class="text-center">
                 <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
                     </svg>
                 </div>
                 <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Impact</h5>

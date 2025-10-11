@@ -6,6 +6,7 @@ use Filament\Forms\Components\FileUpload;
 use Filament\Forms\Components\TextInput;
 use Filament\Forms\Components\Textarea;
 use Filament\Schemas\Schema;
+use App\Models\ProductCategory;
 
 class ProductForm
 {
@@ -24,16 +25,17 @@ class ProductForm
                     ->directory('products')
                     ->disk('public')
                     ->columnSpanFull(),
-                \Filament\Forms\Components\Select::make('category')
-                    ->options([
-                        'kacang-mete' => 'Kacang Mete',
-                        'kacang-almond' => 'Kacang Almond',
-                    ]),
+                \Filament\Forms\Components\Select::make('category_id')
+                    ->label('Category')
+                    ->required()
+                    ->options(ProductCategory::all()->pluck('category_name', 'id'))
+                    ->searchable(),
                 \Filament\Forms\Components\Select::make('type')
                     ->required()
                     ->options([
                         'individual' => 'Individual',
                         'hampers' => 'Hampers',
+                        'bundling' => 'Bundling',
                     ]),
                 \Filament\Forms\Components\Toggle::make('is_featured')
                     ->label('Featured Product')

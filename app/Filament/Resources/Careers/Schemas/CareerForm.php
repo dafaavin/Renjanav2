@@ -1,12 +1,12 @@
 <?php
 
-namespace App\Filament\Resources\Carriers\Schemas;
+namespace App\Filament\Resources\Careers\Schemas;
 
-use Filament\Forms\Components\TextInput;
-use Filament\Forms\Components\Textarea;
 use Filament\Schemas\Schema;
+use Filament\Forms\Components\Textarea;
+use Filament\Forms\Components\TextInput;
 
-class CarrierForm
+class CareerForm
 {
     public static function configure(Schema $schema): Schema
     {
@@ -35,8 +35,7 @@ class CarrierForm
                 TextInput::make('range_salary')
                     ->prefix('Rp')
                     ->placeholder('6-8 Juta')
-                    ->postfix('/bulan')
-                    ->required(),
+                    ->postfix('/bulan'),
             ]);
     }
 }

@@ -77,6 +77,49 @@
         .hover-gold:hover {
             background-color: var(--color-primary-light-gold);
         }
+
+        /* WhatsApp Floating Button Animation */
+        @keyframes whatsapp-bounce {
+
+            0%,
+            20%,
+            50%,
+            80%,
+            100% {
+                transform: translateY(0);
+            }
+
+            40% {
+                transform: translateY(-10px);
+            }
+
+            60% {
+                transform: translateY(-5px);
+            }
+        }
+
+        .whatsapp-btn {
+            animation: whatsapp-bounce 2s infinite;
+        }
+
+        .whatsapp-btn:hover {
+            animation: none;
+            transform: scale(1.1);
+        }
+
+        /* Responsive positioning for mobile */
+        @media (max-width: 768px) {
+            .whatsapp-btn {
+                bottom: 5rem;
+                right: 1rem;
+                padding: 0.75rem;
+            }
+
+            #back-to-top {
+                bottom: 1rem;
+                right: 1rem;
+            }
+        }
     </style>
 </head>
 
@@ -113,7 +156,7 @@
                     <a href="{{ route('collaboration') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('collaboration') ? 'text-primary-gold font-semibold' : '' }}">
                         Kolaborasi
                     </a>
-                    <a href="{{ route('carrier') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('carrier') ? 'text-primary-gold font-semibold' : '' }}">
+                    <a href="{{ route('career') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('career') ? 'text-primary-gold font-semibold' : '' }}">
                         Karir
                     </a>
                     <a href="{{ route('contact') }}" class="text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('contact') ? 'text-primary-gold font-semibold' : '' }}">
@@ -154,7 +197,7 @@
                 <a href="{{ route('collaboration') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('collaboration') ? 'text-primary-gold font-semibold' : '' }}">
                     Kolaborasi
                 </a>
-                <a href="{{ route('carrier') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('carrier') ? 'text-primary-gold font-semibold' : '' }}">
+                <a href="{{ route('career') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('career') ? 'text-primary-gold font-semibold' : '' }}">
                     Karir
                 </a>
                 <a href="{{ route('contact') }}" class="block px-3 py-2 text-secondary-dark-brown hover:text-primary-gold transition-colors {{ request()->routeIs('contact') ? 'text-primary-gold font-semibold' : '' }}">
@@ -189,13 +232,13 @@
                         <!-- <a href="https://www.facebook.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-facebook-fill text-xl"></i>
                         </a> -->
-                        <a href="https://www.instagram.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                        <a href="https://instagram.com/renjanacashew" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-instagram-line text-xl"></i>
                         </a>
                         <!-- <a href="https://twitter.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-twitter-x-line text-xl"></i>
                         </a> -->
-                        <a href="https://www.tiktok.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                        <a href="https://tiktok.com/@renjanacashew" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-tiktok-line text-xl"></i>
                         </a>
                     </div>
@@ -209,7 +252,7 @@
                         <li><a href="{{ route('about') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Tentang</a></li>
                         <li><a href="{{ route('product') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Produk</a></li>
                         <li><a href="{{ route('collaboration') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Kolaborasi</a></li>
-                        <li><a href="{{ route('carrier') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Karir</a></li>
+                        <li><a href="{{ route('career') }}" class="text-gray-300 hover:text-primary-light-gold transition-colors text-sm">Karir</a></li>
                     </ul>
                 </div>
 
@@ -219,7 +262,7 @@
                     <ul class="space-y-2 text-sm text-gray-300">
                         <li class="flex items-center">
                             <i class="ri-phone-line mr-2"></i>
-                            <span>+62 812-3456-7890</span>
+                            <span>+62 821-8978-8920</span>
                         </li>
                         <li class="flex items-center">
                             <i class="ri-mail-line mr-2"></i>
@@ -262,8 +305,16 @@
         </div>
     </footer>
 
+    <!-- WhatsApp Floating Button -->
+    <a href="https://wa.me/6282189788920?text=Halo%20Renjana%20Cashew!%20Saya%20tertarik%20dengan%20produk%20kacang%20mede%20Anda."
+        target="_blank"
+        class="whatsapp-btn fixed bottom-20 right-6 bg-green-500 hover:bg-green-600 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 z-50"
+        title="Chat WhatsApp">
+        <i class="ri-whatsapp-line text-2xl"></i>
+    </a>
+
     <!-- Back to Top Button -->
-    <button id="back-to-top" class="fixed bottom-6 right-6 bg-gradient-gold text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 opacity-0 pointer-events-none">
+    <button id="back-to-top" class="fixed bottom-6 right-6 bg-gradient-gold text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 opacity-0 pointer-events-none z-50">
         <i class="ri-arrow-up-line text-xl"></i>
     </button>
 
@@ -333,6 +384,38 @@
             if (firstTab) {
                 firstTab.classList.add('bg-gradient-gold', 'text-white');
                 firstTab.classList.remove('text-secondary-gray-orange');
+            }
+
+            // WhatsApp button functionality
+            const whatsappBtn = document.querySelector('.whatsapp-btn');
+            if (whatsappBtn) {
+                // Add click analytics or tracking if needed
+                whatsappBtn.addEventListener('click', function() {
+                    // You can add analytics tracking here
+                    console.log('WhatsApp button clicked');
+                });
+
+                // Show/hide based on scroll position (optional)
+                let lastScrollTop = 0;
+                window.addEventListener('scroll', function() {
+                    let scrollTop = window.pageYOffset || document.documentElement.scrollTop;
+
+                    // Show button when scrolling down, hide when scrolling up quickly
+                    if (scrollTop > lastScrollTop && scrollTop > 100) {
+                        // Scrolling down
+                        whatsappBtn.style.opacity = '1';
+                        whatsappBtn.style.transform = 'translateY(0)';
+                    } else if (scrollTop < lastScrollTop - 5 && scrollTop < 50) {
+                        // Scrolling up quickly to top
+                        whatsappBtn.style.opacity = '0.7';
+                    } else {
+                        // Default visible state
+                        whatsappBtn.style.opacity = '1';
+                        whatsappBtn.style.transform = 'translateY(0)';
+                    }
+
+                    lastScrollTop = scrollTop;
+                }, false);
             }
         });
     </script>

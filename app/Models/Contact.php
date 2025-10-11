@@ -18,7 +18,7 @@ class Contact extends Model
         'title',
         'description',
         'number',
-        'email',
+        'google_form_url',
         'operational_time',
     ];
 }

@@ -21,7 +21,7 @@ class ProductsTable
                     ->disk('public')
                     ->url(fn($record) => "/storage/{$record->image}")
                     ->openUrlInNewTab(),
-                TextColumn::make('category')
+                TextColumn::make('category.category_name')
                     ->searchable(),
                 TextColumn::make('type')
                     ->searchable(),

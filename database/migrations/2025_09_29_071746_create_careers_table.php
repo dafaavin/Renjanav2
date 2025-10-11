@@ -11,12 +11,12 @@ return new class extends Migration
      */
     public function up(): void
     {
-        Schema::create('carriers', function (Blueprint $table) {
+        Schema::create('careers', function (Blueprint $table) {
             $table->id();
             $table->string('job_title');
             $table->string('division');
             $table->string('city');
-            $table->string('range_salary');
+            $table->string('range_salary')->nullable();
             $table->text('description');
             $table->text('qualification');
             $table->text('benefits');
@@ -30,6 +30,6 @@ return new class extends Migration
      */
     public function down(): void
     {
-        Schema::dropIfExists('carriers');
+        Schema::dropIfExists('careers');
     }
 };

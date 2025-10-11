@@ -19,9 +19,8 @@ class ContactForm
                     ->columnSpanFull(),
                 TextInput::make('number')
                     ->required(),
-                TextInput::make('email')
-                    ->label('Email address')
-                    ->email()
+                TextInput::make('google_form_url')
+                    ->label('Google form url')
                     ->required(),
                 Textarea::make('operational_time')
                     ->placeholder("Senin-Jumat: 08:00-17:00 WIB\nSabtu: 08:00-12:00 WIB")

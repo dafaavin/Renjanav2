@@ -64,9 +64,9 @@
                         </a>
                     </div>
                     <div class="flex items-center justify-center">
-                        <i class="ri-mail-line text-primary-gold mr-2"></i>
-                        <a href="mailto:{{ $contact->email }}" class="text-secondary-dark-brown hover:text-primary-gold text-sm">
-                            {{ $contact->email }}
+                        <i class="ri-file-list-3-line text-primary-gold mr-2"></i>
+                        <a href="{{ $contact->google_form_url }}" target="_blank" class="text-secondary-dark-brown hover:text-primary-gold text-sm">
+                            Google Form
                         </a>
                     </div>
                 </div>
@@ -76,9 +76,9 @@
                         <i class="ri-whatsapp-line mr-1"></i>
                         WhatsApp
                     </a>
-                    <a href="mailto:{{ $contact->email }}" class="flex-1 bg-primary-gold text-white py-2 px-4 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity">
-                        <i class="ri-mail-line mr-1"></i>
-                        Email
+                    <a href="{{ $contact->google_form_url }}" target="_blank" class="flex-1 bg-primary-gold text-white py-2 px-4 rounded-full text-sm font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-file-list-3-line mr-1"></i>
+                        Form
                     </a>
                 </div>
 

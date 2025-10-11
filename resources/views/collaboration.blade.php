@@ -40,26 +40,26 @@
             @forelse($collaborations as $collaboration)
             <!-- Collaboration Item -->
             <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="text-center mb-6">
+                <div class="mb-6">
                     <!-- <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
                         <i class="ri-handshake-line text-3xl text-white"></i>
                     </div> -->
-                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">{{ $collaboration->title }}</h4>
-                    <p class="text-secondary-gray-orange mb-6">
-                        {{ $collaboration->description }}
+                    <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4 text-center">{{ $collaboration->title }}</h4>
+                    <p class="text-secondary-gray-orange mb-6 text-left">
+                        {{ Str::limit($collaboration->description, 80) }}
                     </p>
                 </div>
 
                 @if($collaboration->image)
                 <div class="mb-6 text-center">
-                    <img src="{{ asset('storage/' . $collaboration->image) }}" alt="{{ $collaboration->title }}" class="max-w-full rounded-lg mx-auto">
+                    <img src="{{ asset('storage/' . $collaboration->image) }}" alt="{{ $collaboration->title }}" class="max-w-full max-h-full rounded-lg mx-auto">
                 </div>
                 @endif
 
                 <div class="mb-6">
                     <h5 class="font-bold text-secondary-dark-brown mb-3">Benefits:</h5>
                     <ul class="space-y-2 text-secondary-gray-orange text-sm">
-                        @foreach(explode("\n", $collaboration->benefits) as $benefit)
+                        @foreach(array_slice(explode("\n", $collaboration->benefits), 0, 3) as $benefit)
                         @if(!empty(trim($benefit)))
                         <li class="flex items-center">
                             <i class="ri-check-circle-fill text-primary-gold mr-2"></i>
@@ -67,12 +67,22 @@
                         </li>
                         @endif
                         @endforeach
+                        @if(count(explode("\n", $collaboration->benefits)) > 3)
+                        <li class="text-primary-gold text-sm italic">
+                            +{{ count(explode("\n", $collaboration->benefits)) - 3 }} benefits lainnya...
+                        </li>
+                        @endif
                     </ul>
                 </div>
 
-                <a href="{{ route('contact') }}" class="block w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
-                    Hubungi Kami
-                </a>
+                <div class="space-y-3">
+                    <a href="{{ route('collaboration.detail', $collaboration->id) }}" class="block w-full border-2 border-primary-gold text-primary-gold py-2 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors text-center">
+                        Learn More
+                    </a>
+                    <a href="{{ route('contact') }}" class="block w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                        Hubungi Kami
+                    </a>
+                </div>
             </div>
             @empty
             <!-- No collaborations available -->
@@ -195,15 +205,6 @@
         </div>
     </div>
 </section>
-<!-- Removing duplicate content -->
-<!-- 
-@endsection
-
-@section('title', 'Collaboration - Renjana Cashew')
-
-@section('content')
--->
-<!-- Removed duplicate content -->
 
 <!-- Partnership -->
 <section class="py-20 bg-white">
@@ -712,4 +713,9 @@
         </div>
     </div>
 </section>
+
+
+
+
+
 @endsection

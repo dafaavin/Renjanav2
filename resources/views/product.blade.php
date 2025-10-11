@@ -22,24 +22,34 @@
     </div>
 </section>
 
-<!-- KATEGORI 1: KACANG METE -->
-<section class="py-20 bg-white">
+<!-- PRODUK INDIVIDUAL PER KATEGORI -->
+@foreach($individualProductsByCategory as $categoryData)
+@php
+$category = $categoryData['category'];
+$products = $categoryData['products'];
+$isFirstSection = $loop->first;
+$bgColor = $loop->odd ? 'bg-white' : 'bg-light';
+@endphp
+
+<section class="py-20 {{ $bgColor }}">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
+            @if($isFirstSection)
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Kategori Produk</h2>
+            @endif
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Kacang Mete Premium
+                {{ $category->formatted_name ?? ucwords($category->category_name) }}
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Koleksi lengkap kacang mete premium dengan berbagai varian rasa yang menggugah selera
+                Koleksi lengkap {{ strtolower($category->category_name) }} premium dengan berbagai varian rasa yang menggugah selera
             </p>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            @forelse($meteProducts as $product)
-            <!-- Produk Mete -->
-            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+            @forelse($products as $product)
+            <!-- Produk {{ $category->category_name }} -->
+            <div class="bg-{{ $loop->parent->odd ? 'light' : 'white' }} rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
                 <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
                         alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
@@ -48,55 +58,16 @@
                         BEST SELLER
                     </div>
                     @endif
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
 
-                    <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                        <i class="ri-shopping-cart-line mr-2"></i>
-                        Pesan Sekarang
-                    </button>
-                </div>
-            </div>
-            @empty
-            <div class="col-span-3 text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Belum ada produk kacang mete yang tersedia.</p>
-            </div>
-            @endforelse
-        </div>
-    </div>
-</section>
-
-<!-- KATEGORI 2: KACANG ALMOND -->
-<section class="py-20 bg-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Kacang Almond Premium
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Kacang almond berkualitas tinggi dengan berbagai varian rasa yang kaya nutrisi dan lezat
-            </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            @forelse($almondProducts as $product)
-            <!-- Produk Almond -->
-            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
-                <div class="relative aspect-square">
-                    <img src="{{ asset('storage/' . $product->image) }}"
-                        alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
-                    @if($product->is_featured)
-                    <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        PREMIUM
+                    <!-- Category Badge -->
+                    <div class="absolute top-4 right-4 bg-primary-gold text-white px-2 py-1 rounded-full text-xs font-bold">
+                        {{ strtoupper($category->category_name) }}
                     </div>
-                    @endif
                 </div>
                 <div class="p-6">
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
+                    <p class="text-secondary-gray-orange mb-4">{{ Str::limit($product->description, 100) }}</p>
+
                     <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                         <i class="ri-shopping-cart-line mr-2"></i>
                         Pesan Sekarang
@@ -105,15 +76,17 @@
             </div>
             @empty
             <div class="col-span-3 text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Belum ada produk kacang almond yang tersedia.</p>
+                <p class="text-secondary-gray-orange text-lg">Belum ada produk {{ strtolower($category->category_name) }} yang tersedia.</p>
             </div>
             @endforelse
         </div>
     </div>
 </section>
+@endforeach
 
-<!-- KATEGORI 3: HAMPERS -->
-<section class="py-20 bg-white">
+<!-- SECTION HAMPERS -->
+@if($hampersProducts->count() > 0)
+<section class="py-20 {{ count($individualProductsByCategory) % 2 == 0 ? 'bg-white' : 'bg-light' }}">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
@@ -126,9 +99,9 @@
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            @forelse($hampersProducts as $product)
+            @foreach($hampersProducts as $product)
             <!-- Hampers -->
-            <div class="bg-light rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
                 <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
                         alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
@@ -137,10 +110,22 @@
                         BEST GIFT
                     </div>
                     @endif
+
+                    <!-- Type Badge -->
+                    <div class="absolute top-4 right-4 bg-purple-600 text-white px-2 py-1 rounded-full text-xs font-bold">
+                        HAMPERS
+                    </div>
+
+                    <!-- Category Badge if exists -->
+                    @if($product->category)
+                    <div class="absolute bottom-4 right-4 bg-black bg-opacity-50 text-white px-2 py-1 rounded text-xs">
+                        {{ $product->category->category_name }}
+                    </div>
+                    @endif
                 </div>
                 <div class="p-6">
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
+                    <p class="text-secondary-gray-orange mb-4">{{ Str::limit($product->description, 100) }}</p>
 
                     @if(strpos($product->description, 'Isi Paket'))
                     <div class="mb-4">
@@ -161,14 +146,66 @@
                     </button>
                 </div>
             </div>
-            @empty
-            <div class="col-span-3 text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Belum ada produk hampers yang tersedia.</p>
-            </div>
-            @endforelse
+            @endforeach
         </div>
     </div>
 </section>
+@endif
+
+<!-- SECTION BUNDLING -->
+@if($bundlingProducts->count() > 0)
+<section class="py-20 {{ (count($individualProductsByCategory) + ($hampersProducts->count() > 0 ? 1 : 0)) % 2 == 0 ? 'bg-white' : 'bg-light' }}">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Bundling Package
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Paket bundling hemat dengan kombinasi produk pilihan terbaik untuk kebutuhan Anda
+            </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+            @foreach($bundlingProducts as $product)
+            <!-- Bundling -->
+            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow group">
+                <div class="relative aspect-square">
+                    <img src="{{ asset('storage/' . $product->image) }}"
+                        alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
+                    @if($product->is_featured)
+                    <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        BEST VALUE
+                    </div>
+                    @endif
+
+                    <!-- Type Badge -->
+                    <div class="absolute top-4 right-4 bg-blue-600 text-white px-2 py-1 rounded-full text-xs font-bold">
+                        BUNDLING
+                    </div>
+
+                    <!-- Category Badge if exists -->
+                    @if($product->category)
+                    <div class="absolute bottom-4 right-4 bg-black bg-opacity-50 text-white px-2 py-1 rounded text-xs">
+                        {{ $product->category->category_name }}
+                    </div>
+                    @endif
+                </div>
+                <div class="p-6">
+                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
+                    <p class="text-secondary-gray-orange mb-4">{{ Str::limit($product->description, 100) }}</p>
+
+                    <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+                        <i class="ri-package-line mr-2"></i>
+                        Pesan Bundling
+                    </button>
+                </div>
+            </div>
+            @endforeach
+        </div>
+    </div>
+</section>
+@endif
 
 <!-- Product Features -->
 <section class="py-20 bg-white">
@@ -227,29 +264,29 @@
             <h3 class="text-xl font-bold text-secondary-dark-brown mb-2">Belanja Renjana Cashew makin mudah!</h3>
             <p class="text-secondary-gray-orange text-sm">Pilih platform favoritmu</p>
         </div>
-        
+
         <div class="space-y-3">
             <button onclick="redirectToShop('shopee')" class="w-full flex items-center justify-center py-3 px-4 bg-orange-500 text-white rounded-lg hover:bg-orange-600 transition-colors">
                 <i class="ri-shopping-bag-line mr-2"></i>
                 <span class="font-semibold">Shopee</span>
             </button>
-            
+
             <button onclick="redirectToShop('tokopedia')" class="w-full flex items-center justify-center py-3 px-4 bg-green-500 text-white rounded-lg hover:bg-green-600 transition-colors">
                 <i class="ri-store-2-line mr-2"></i>
                 <span class="font-semibold">Tokopedia</span>
             </button>
-            
+
             <button onclick="redirectToShop('tiktokshop')" class="w-full flex items-center justify-center py-3 px-4 bg-black text-white rounded-lg hover:bg-gray-800 transition-colors">
                 <i class="ri-music-2-line mr-2"></i>
                 <span class="font-semibold">TikTok Shop</span>
             </button>
-            
+
             <button onclick="redirectToShop('blibli')" class="w-full flex items-center justify-center py-3 px-4 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">
                 <i class="ri-store-3-line mr-2"></i>
                 <span class="font-semibold">Blibli</span>
             </button>
         </div>
-        
+
         <button onclick="closeOrderModal()" class="w-full mt-4 py-2 text-secondary-gray-orange hover:text-secondary-dark-brown transition-colors">
             Tutup
         </button>
@@ -257,52 +294,52 @@
 </div>
 
 <script>
-let currentProductName = '';
+    let currentProductName = '';
 
-function openOrderModal(productName) {
-    currentProductName = productName;
-    const modal = document.getElementById('orderModal');
-    modal.classList.remove('hidden');
-    modal.classList.add('flex');
-    document.body.style.overflow = 'hidden';
-}
-
-function closeOrderModal() {
-    const modal = document.getElementById('orderModal');
-    modal.classList.add('hidden');
-    modal.classList.remove('flex');
-    document.body.style.overflow = 'auto';
-    currentProductName = '';
-}
-
-function redirectToShop(platform) {
-    // URLs untuk setiap platform - ganti dengan URL toko yang sebenarnya
-    const shopUrls = {
-        'shopee': 'https://shopee.co.id/search?keyword=renjana+cashew',
-        'tokopedia': 'https://www.tokopedia.com/search?st=product&q=renjana+cashew',
-        'tiktokshop': 'https://www.tiktok.com/@renjanacashew',
-        'blibli': 'https://www.blibli.com/search?s=renjana+cashew'
-    };
-    
-    if (shopUrls[platform]) {
-        window.open(shopUrls[platform], '_blank');
-        closeOrderModal();
+    function openOrderModal(productName) {
+        currentProductName = productName;
+        const modal = document.getElementById('orderModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
     }
-}
 
-// Close modal when clicking outside
-document.getElementById('orderModal').addEventListener('click', function(e) {
-    if (e.target === this) {
-        closeOrderModal();
+    function closeOrderModal() {
+        const modal = document.getElementById('orderModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = 'auto';
+        currentProductName = '';
     }
-});
 
-// Close modal with ESC key
-document.addEventListener('keydown', function(e) {
-    if (e.key === 'Escape' && !document.getElementById('orderModal').classList.contains('hidden')) {
-        closeOrderModal();
+    function redirectToShop(platform) {
+        // URLs untuk setiap platform - ganti dengan URL toko yang sebenarnya
+        const shopUrls = {
+            'shopee': 'https://shopee.co.id/search?keyword=renjana+cashew',
+            'tokopedia': 'https://www.tokopedia.com/search?st=product&q=renjana+cashew',
+            'tiktokshop': 'https://www.tiktok.com/@renjanacashew',
+            'blibli': 'https://www.blibli.com/search?s=renjana+cashew'
+        };
+
+        if (shopUrls[platform]) {
+            window.open(shopUrls[platform], '_blank');
+            closeOrderModal();
+        }
     }
-});
+
+    // Close modal when clicking outside
+    document.getElementById('orderModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeOrderModal();
+        }
+    });
+
+    // Close modal with ESC key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape' && !document.getElementById('orderModal').classList.contains('hidden')) {
+            closeOrderModal();
+        }
+    });
 </script>
 
 @endsection

@@ -13,12 +13,16 @@ return new class extends Migration
     {
         Schema::create('products', function (Blueprint $table) {
             $table->id();
+            $table->foreignId("category_id")
+                ->nullable()
+                ->references("id")
+                ->on("product_categories")
+                ->cascadeOnDelete()
+                ->cascadeOnUpdate();
             $table->string('product_name');
             $table->text('description');
             $table->string('image');
-            $table->enum('category', ['kacang-mete', 'kacang-almond'])
-                ->nullable();
-            $table->enum('type', ['individual', 'hampers']);
+            $table->enum('type', ['individual', 'hampers', 'bundling']);
             $table->boolean('is_featured');
             $table->timestamps();
         });

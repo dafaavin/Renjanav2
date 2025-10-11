@@ -20,8 +20,8 @@ class ContactsTable
                     ->searchable(),
                 TextColumn::make('number')
                     ->searchable(),
-                TextColumn::make('email')
-                    ->label('Email address')
+                TextColumn::make('google_form_url')
+                    ->label('Google form url')
                     ->searchable(),
                 TextColumn::make('operational_time')
                     ->searchable(),

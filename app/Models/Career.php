@@ -2,13 +2,10 @@
 
 namespace App\Models;
 
-use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
-use Illuminate\Support\Str;
 
-class Carrier extends Model
+class Career extends Model
 {
-    use HasFactory;
 
     /**
      * The attributes that are mass assignable.
@@ -25,20 +22,6 @@ class Carrier extends Model
         'range_salary',
         'type',
     ];
-
-    /**
-     * Boot the model.
-     */
-    // protected static function boot()
-    // {
-    //     parent::boot();
-
-    //     static::creating(function ($carrier) {
-    //         if (!$carrier->slug) {
-    //             $carrier->slug = Str::slug($carrier->job_title) . '-' . Str::random(5);
-    //         }
-    //     });
-    // }
 
     /**
      * Get the route key for the model.

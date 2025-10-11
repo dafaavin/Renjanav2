@@ -38,7 +38,7 @@ class BannerSeeder extends Seeder
                 'banner_file' => '-',
             ],
             [
-                'banner_key' => 'carrier',
+                'banner_key' => 'career',
                 'banner_file' => '-',
             ],
             [

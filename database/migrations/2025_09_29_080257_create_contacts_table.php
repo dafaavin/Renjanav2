@@ -16,7 +16,7 @@ return new class extends Migration
             $table->string('title');
             $table->text('description');
             $table->string('number');
-            $table->string('email');
+            $table->text('google_form_url');
             $table->text('operational_time');
             $table->timestamps();
         });

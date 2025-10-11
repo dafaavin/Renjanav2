@@ -1,9 +1,9 @@
 @extends('layouts.app')
 
-@section('title', 'carrier - Renjana Cashew')
+@section('title', 'career - Renjana Cashew')
 
 @section('content')
-<!-- Banner carrier -->
+<!-- Banner career -->
 <section class="relative h-96 flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
@@ -15,7 +15,7 @@
     </div>
 
     <div class="relative z-10 text-center text-white px-4">
-        <h1 class="text-5xl md:text-6xl font-bold mb-6">Renjana Karir</h1>
+        <h1 class="text-5xl md:text-6xl font-bold mb-6">Careers At Renjana</h1>
         <h2 class="text-2xl md:text-3xl font-semibold mb-4 text-primary-gold">
             Tumbuh Bersama. Berkarya Bersama
         </h2>
@@ -27,19 +27,51 @@
 
 <!-- Hero Message -->
 <section class="py-20 bg-light">
-    <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="bg-white rounded-3xl p-12 shadow-lg">
-            <div class="w-20 h-20 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-8">
-                <i class="ri-heart-pulse-line text-3xl text-white"></i>
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Content Section -->
+            <div>
+                <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                    Be Part Of Our Story
+                </h3>
+                <div class="w-24 h-1 bg-gradient-gold mb-8"></div>
+                <div class="prose prose-lg text-secondary-gray-orange space-y-6">
+                    <p class="text-lg leading-relaxed">
+                        <strong class="text-secondary-dark-brown">PT. Renjana Adika Nusantara</strong> adalah perusahaan yang bergerak di bidang
+                        makanan ringan premium dengan produk unggulan kacang mete. Kami percaya
+                        bahwa setiap camilan tidak hanya sekadar makanan pendamping, melainkan juga
+                        sebuah pengalaman rasa yang mampu menghadirkan momen istimewa bagi setiap
+                        orang. Karena itu, sejak awal berdirinya, Renjana berkomitmen menghadirkan
+                        produk berkualitas tinggi dengan cita rasa otentik, tekstur renyah, serta standar
+                        kebersihan dan pengolahan yang terjaga.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        Menggunakan kacang mete pilihan terbaik yang berasal dari daerah unggulan di
+                        Indonesia, setiap produk Renjana diracik dengan penuh perhatian untuk menjaga
+                        keaslian rasa serta memberikan pengalaman menikmati kacang mete yang berbeda
+                        dari yang lain. Kami terus berinovasi, tidak hanya dalam varian rasa, tetapi juga
+                        dalam cara menghadirkan produk yang sesuai dengan selera konsumen modern
+                        yang menginginkan kualitas, kepraktisan, dan keunikan dalam setiap gigitan.
+                    </p>
+                    <p class="text-lg leading-relaxed">
+                        Dalam perjalanan ke depan, PT. Renjana Adika Nusantara memiliki visi untuk
+                        berkembang menjadi pelopor snack premium nomor satu di Indonesia. Dimulai
+                        dari Surabaya sebagai pusat pengembangan, kami bertekad memperluas
+                        jangkauan ke berbagai kota besar di seluruh Indonesia dan nantinya ke pasar
+                        internasional. Dengan semangat inovasi, kualitas tanpa kompromi, dan
+                        keistimewaan produk, Renjana hadir untuk menjadi brand kebanggaan Indonesia
+                        yang mampu bersaing di pasar global.
+                    </p>
+                </div>
             </div>
-            <h2 class="text-3xl md:text-4xl font-bold text-secondary-dark-brown mb-8 leading-relaxed">
-                Filosofi Kerja Kami
-            </h2>
-            <p class="text-lg md:text-xl text-secondary-gray-orange leading-relaxed">
-                Kami percaya bahwa bekerja bukan sekadar rutinitas, tapi perjalanan untuk berkembang. 
-                Renjana memberi ruang untuk tumbuh, berkontribusi, dan jadi bagian dari cerita di balik 
-                setiap produk yang bermakna.
-            </p>
+
+            <!-- Image Section -->
+            <div class="relative">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
+                    <img src="{{ asset('assets/img/benefit.jpeg') }}"
+                        alt="Renjana Factory" class="w-full h-full object-cover">
+                </div>
+            </div>
         </div>
     </div>
 </section>
@@ -50,7 +82,7 @@
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Nilai Perusahaan</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Value Internal
+                The Benefits Of Working At Renjana
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
@@ -63,7 +95,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5"/>
+                        <path d="M12 2L3 7l9 5 9-5-9-5zM3 17l9 5 9-5M3 12l9 5 9-5" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Berdedikasi</h4>
@@ -76,7 +108,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6L23 9l-11-6zM18.82 9L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z"/>
+                        <path d="M12 3L1 9l4 2.18v6L12 21l7-3.82v-6L23 9l-11-6zM18.82 9L12 12.72 5.18 9 12 5.28 18.82 9zM17 15.99l-5 2.73-5-2.73v-3.72L12 15l5-2.73v3.72z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Edukasi</h4>
@@ -89,7 +121,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-4h3v4h2v-7.5c0-.83.67-1.5 1.5-1.5S12 9.67 12 10.5V15h2v3h3v-3h1l-2.54-7.63A1.5 1.5 0 0 0 14.09 7H9.91c-.68 0-1.3.43-1.53 1.06L6 16v2H4z"/>
+                        <path d="M16 4c0-1.11.89-2 2-2s2 .89 2 2-.89 2-2 2-2-.89-2-2zM4 18v-4h3v4h2v-7.5c0-.83.67-1.5 1.5-1.5S12 9.67 12 10.5V15h2v3h3v-3h1l-2.54-7.63A1.5 1.5 0 0 0 14.09 7H9.91c-.68 0-1.3.43-1.53 1.06L6 16v2H4z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Relasi</h4>
@@ -102,7 +134,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Keterbukaan</h4>
@@ -115,7 +147,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 11H7v9h2v-9zm4 0h-2v9h2v-9zm4 0h-2v9h2v-9zm2.5-9H18V1h-2v1H8V1H6v1H4.5C3.11 2 2 3.11 2 4.5v15C2 20.89 3.11 22 4.5 22h15c1.39 0 2.5-1.11 2.5-2.5v-15C22 3.11 20.89 2 19.5 2z"/>
+                        <path d="M9 11H7v9h2v-9zm4 0h-2v9h2v-9zm4 0h-2v9h2v-9zm2.5-9H18V1h-2v1H8V1H6v1H4.5C3.11 2 2 3.11 2 4.5v15C2 20.89 3.11 22 4.5 22h15c1.39 0 2.5-1.11 2.5-2.5v-15C22 3.11 20.89 2 19.5 2z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Akses</h4>
@@ -128,7 +160,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-2h3v2zm0-4H9V7h3v6z"/>
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-7 14H9v-2h3v2zm0-4H9V7h3v6z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Resolusi</h4>
@@ -141,7 +173,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z"/>
+                        <path d="M12,1L3,5V11C3,16.55 6.84,21.74 12,23C17.16,21.74 21,16.55 21,11V5L12,1M10,17L6,13L7.41,11.59L10,14.17L16.59,7.58L18,9L10,17Z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Integritas</h4>
@@ -154,7 +186,7 @@
             <div class="bg-white rounded-3xl p-8 shadow-lg hover:shadow-xl transition-all duration-300 hover:-translate-y-1 text-center">
                 <div class="w-20 h-20 bg-gradient-to-br from-yellow-400 to-yellow-600 rounded-2xl flex items-center justify-center mx-auto mb-6" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
                     <svg class="w-8 h-8 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M4,2A2,2 0 0,0 2,4V20A2,2 0 0,0 4,22H20A2,2 0 0,0 22,20V4A2,2 0 0,0 20,2H4M4,4H20V20H4V4M6,6V18H8V9H10V18H12V6H6M14,6V18H16V12H18V18H20V6H14Z"/>
+                        <path d="M4,2A2,2 0 0,0 2,4V20A2,2 0 0,0 4,22H20A2,2 0 0,0 22,20V4A2,2 0 0,0 20,2H4M4,4H20V20H4V4M6,6V18H8V9H10V18H12V6H6M14,6V18H16V12H18V18H20V6H14Z" />
                     </svg>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Advance</h4>
@@ -167,242 +199,18 @@
     </div>
 </section>
 
-<!-- Our Values -->
-<section class="py-20 bg-white">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Values</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Value External
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
-        </div>
-
-        <div class="space-y-8">
-            <!-- Best Services -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Best services</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Provide a satisfying service experience and always oriented to customer needs with high standards.
-                </p>
-            </div>
-
-            <!-- Responsive -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Responsive</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Quickly respond to every customer problem and need with a deft attitude and the right solution.
-                </p>
-            </div>
-
-            <!-- Integrity and Trust -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Integrity and Trust</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.
-                </p>
-            </div>
-
-            <!-- Empathy -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Empathy</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Prioritizing empathy and collaboration to build strong customer relationships. Sustainable
-                </p>
-            </div>
-
-            <!-- Impact -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/>
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Impact</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.
-                </p>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Profil Perusahaan & Produk -->
-<section class="py-20 bg-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Apa Benefit Renjana Karir ?
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-        </div>
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-                <div class="prose prose-lg text-secondary-gray-orange space-y-6">
-                    <p class="text-lg leading-relaxed mb-6">
-                        <strong class="text-secondary-dark-brown">PT Manohara Adika Distrindo</strong> adalah perusahaan distribusi yang sejak 2020 mengusung misi "Your Trusted Distribution Partner" untuk memberikan kepuasan kepada stakeholder dan mitra bisnis serta menerapkan tata kelola perusahaan yang baik.
-                    </p>
-                    <p class="text-lg leading-relaxed mb-6">
-                        Saat ini, perusahaan ini memiliki banyak cabang di Pulau Jawa dan Bali, serta menaungi beberapa perusahaan, salah satunya Renjana.
-                    </p>
-                    <p class="text-lg leading-relaxed">
-                        <strong class="text-primary-gold">Renjana</strong>, didirikan pada 2021 di bawah PT Manohara Adika Distrindo, memproduksi kacang mete oven premium dengan berbagai varian rasa unik. Produk utamanya adalah kacang mete utuh berkualitas dari Kendari, berukuran besar, renyah, dan dilapisi tepung premium dengan bumbu khusus.
-                    </p>
-                </div>
-            </div>
-
-            <div class="relative">
-                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/benefit.jpeg') }}"
-                        alt="Renjana Factory" class="w-full h-96 object-cover">
-                </div>
-                <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-light rounded-2xl flex items-center justify-center shadow-lg">
-                    <div class="text-center">
-                        <div class="text-3xl font-bold text-primary-gold">2021</div>
-                        <div class="text-sm text-secondary-gray-orange">Didirikan</div>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Renjana Story -->
-<section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Mengapa Harus Renjana Karir ?
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-        </div>
-
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/benefit2.jpeg') }}"
-                        alt="Cashew Production" class="w-full h-96 object-cover">
-                </div>
-
-            </div>
-            <div>
-                <div class="prose prose-lg text-secondary-gray-orange">
-                    <p class="text-lg leading-relaxed mb-6">
-                        Our product is roasted cashew nuts coated with premium flour and flavored with various unique flavors. We use whole cashew nuts as the main ingredient of our product.
-                    </p>
-                    <p class="text-lg leading-relaxed mb-6">
-                        Our Flavored Roasted Coated Cashew Nuts are presented differently and uniquely compared to our competitors, bigger size of nuts from Indonesia, crunchy texture, and specially crafted flavors.
-                    </p>
-                    <p class="text-lg leading-relaxed mb-6">
-                        The cashew nuts are accumulated fairly and carefully by Indonesian farmers. We use <strong class="text-primary-gold">"Renjana"</strong> as our brand name, Renjana(/ren·ja·na/n) = rasa hati yang kuat (rindu, cinta kasih, berahi, dan sebagainya) = a strong affection (refers to longing, love, or lust); passion.
-                    </p>
-                    <p class="text-lg leading-relaxed">
-                        Renjana describes the passion of our local farmers to grow the cashew carefully to be loved and attract the international market's heart.
-                    </p>
-                </div>
-            </div>
-        </div>
-    </div>
-</section>
-
-<!-- Mengapa Renjana Karir -->
-<section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Benefit</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Mengapa Renjana Karir?
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Renjana Cashew menawarkan lingkungan kerja yang dinamis, budaya perusahaan yang positif, dan kesempatan pengembangan karir yang luas
-            </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <div class="text-center">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-rocket-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Pertumbuhan Cepat</h4>
-                <p class="text-secondary-gray-orange">Perusahaan yang berkembang pesat memberikan banyak peluang karir dan promosi internal</p>
-            </div>
-
-            <div class="text-center">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-team-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Tim Solid</h4>
-                <p class="text-secondary-gray-orange">Bekerja dengan tim yang kompak, saling mendukung, dan memiliki visi yang sama</p>
-            </div>
-
-            <div class="text-center">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-lightbulb-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Inovasi</h4>
-                <p class="text-secondary-gray-orange">Dorong kreativitas dan inovasi dalam mengembangkan produk dan strategi bisnis</p>
-            </div>
-
-            <div class="text-center">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-book-read-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Pengembangan Diri</h4>
-                <p class="text-secondary-gray-orange">Program training dan pengembangan keterampilan untuk meningkatkan potensi karyawan</p>
-            </div>
-
-            <div class="text-center">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-heart-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Work-Life Balance</h4>
-                <p class="text-secondary-gray-orange">Keseimbangan antara kehidupan pribadi dan profesional yang sehat</p>
-            </div>
-
-            <div class="text-center">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
-                    <i class="ri-gift-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Benefit Menarik</h4>
-                <p class="text-secondary-gray-orange">Paket kompensasi dan benefit yang kompetitif serta program reward karyawan</p>
-            </div>
-        </div>
-    </div>
-</section>
-
 <!-- Employee Benefits -->
 <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Program Magang</h2>
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Program Intern</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Benefit Program Magang Gen Z
+                Opportunities You’ll Get As Renjana Intern
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+            <!-- <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
                 Program magang yang dirancang khusus untuk Gen Z dengan berbagai fasilitas dan benefit menarik
-            </p>
+            </p> -->
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
@@ -507,7 +315,7 @@
         </div>
 
         <!-- Additional Benefits -->
-        <div class="mt-16 bg-secondary-dark-brown rounded-2xl p-8 lg:p-12 text-white">
+        <!-- <div class="mt-16 bg-secondary-dark-brown rounded-2xl p-8 lg:p-12 text-white">
             <h4 class="text-2xl font-bold text-center mb-8">Program Magang Gen Z</h4>
 
             <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
@@ -519,7 +327,7 @@
 
                 <div class="text-center">
                     <i class="ri-road-map-line text-3xl text-primary-gold mb-3"></i>
-                    <h5 class="font-bold mb-2">Carrier Path</h5>
+                    <h5 class="font-bold mb-2">career Path</h5>
                     <p class="text-sm text-gray-300">Jalur Karir yang jelas dan terstruktur</p>
                 </div>
 
@@ -527,6 +335,352 @@
                     <i class="ri-home-wifi-line text-3xl text-primary-gold mb-3"></i>
                     <h5 class="font-bold mb-2">Hybrid Working</h5>
                     <p class="text-sm text-gray-300">Kombinasi work from home dan on site</p>
+                </div>
+            </div>
+        </div> -->
+    </div>
+</section>
+
+<section class="py-20 bg-white">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <!-- <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Program Intern</h2> -->
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Get A Glimpse Of Life At Renjana
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <!-- <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Program magang yang dirancang khusus untuk Gen Z dengan berbagai fasilitas dan benefit menarik
+            </p> -->
+        </div>
+
+        <!-- Animated Logo Slider -->
+        <div class="relative overflow-hidden bg-white rounded-2xl shadow-lg py-8">
+            <!-- Gradient overlay untuk smooth edge effect -->
+            <div class="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-white to-transparent z-10"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-white to-transparent z-10"></div>
+
+            <!-- Animasi Foto Dokumentasi -->
+            <div class="animate-scroll-left-glimpse">
+                <div class="flex items-center space-x-8 min-w-max">
+                    <!-- Set 1: Foto 1-15 -->
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/1.jpg') }}"
+                            alt="Renjana Documentation 1"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/2.jpg') }}"
+                            alt="Renjana Documentation 2"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/3.jpg') }}"
+                            alt="Renjana Documentation 3"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/4.jpg') }}"
+                            alt="Renjana Documentation 4"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/5.jpg') }}"
+                            alt="Renjana Documentation 5"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/6.jpg') }}"
+                            alt="Renjana Documentation 6"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/7.jpg') }}"
+                            alt="Renjana Documentation 7"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/8.jpg') }}"
+                            alt="Renjana Documentation 8"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/9.jpg') }}"
+                            alt="Renjana Documentation 9"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/10.jpg') }}"
+                            alt="Renjana Documentation 10"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/11.jpg') }}"
+                            alt="Renjana Documentation 11"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/12.jpg') }}"
+                            alt="Renjana Documentation 12"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/13.jpg') }}"
+                            alt="Renjana Documentation 13"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/14.jpg') }}"
+                            alt="Renjana Documentation 14"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/15.jpg') }}"
+                            alt="Renjana Documentation 15"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+
+                    <!-- Set 2: Duplikasi untuk infinite loop (Foto 1-15 lagi) -->
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/1.jpg') }}"
+                            alt="Renjana Documentation 1"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/2.jpg') }}"
+                            alt="Renjana Documentation 2"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/3.jpg') }}"
+                            alt="Renjana Documentation 3"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/4.jpg') }}"
+                            alt="Renjana Documentation 4"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/5.jpg') }}"
+                            alt="Renjana Documentation 5"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/6.jpg') }}"
+                            alt="Renjana Documentation 6"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/7.jpg') }}"
+                            alt="Renjana Documentation 7"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/8.jpg') }}"
+                            alt="Renjana Documentation 8"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/9.jpg') }}"
+                            alt="Renjana Documentation 9"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/10.jpg') }}"
+                            alt="Renjana Documentation 10"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/11.jpg') }}"
+                            alt="Renjana Documentation 11"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/12.jpg') }}"
+                            alt="Renjana Documentation 12"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/13.jpg') }}"
+                            alt="Renjana Documentation 13"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/14.jpg') }}"
+                            alt="Renjana Documentation 14"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/15.jpg') }}"
+                            alt="Renjana Documentation 15"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/7.jpg') }}"
+                            alt="Renjana Documentation 7"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/8.jpg') }}"
+                            alt="Renjana Documentation 8"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/9.jpg') }}"
+                            alt="Renjana Documentation 9"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/10.jpg') }}"
+                            alt="Renjana Documentation 10"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/11.jpg') }}"
+                            alt="Renjana Documentation 11"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/12.jpg') }}"
+                            alt="Renjana Documentation 12"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/13.jpg') }}"
+                            alt="Renjana Documentation 13"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/14.jpg') }}"
+                            alt="Renjana Documentation 14"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                    <div class="flex items-center justify-center w-96 h-64 overflow-hidden rounded-2xl shadow-lg flex-shrink-0">
+                        <img src="{{ asset('assets/img/karir/glimpse/15.jpg') }}"
+                            alt="Renjana Documentation 15"
+                            class="w-full h-full object-cover transition-all hover:scale-105">
+                    </div>
+                </div>
+            </div>
+        </div>
+</section>
+
+<section class="py-20 bg-light">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="text-center mb-16">
+            <!-- <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Partner Event</h2> -->
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Universitas yang Sudah Berkolaborasi
+            </h3>
+            <!-- <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Bergabunglah dengan jaringan partner terpercaya yang telah mengadakan event bersama Renjana Cashew
+            </p> -->
+        </div>
+
+        <!-- Animated Logo Slider -->
+        <div class="relative overflow-hidden bg-white rounded-2xl shadow-lg py-8">
+            <!-- Gradient overlay untuk smooth edge effect -->
+            <div class="absolute left-0 top-0 bottom-0 w-16 bg-gradient-to-r from-white to-transparent z-10"></div>
+            <div class="absolute right-0 top-0 bottom-0 w-16 bg-gradient-to-l from-white to-transparent z-10"></div>
+
+            <!-- Animasi Logo Berjalan -->
+            <div class="flex items-center justify-start animate-scroll-left">
+                <!-- Logo Set 1 -->
+                <div class="flex items-center space-x-12 min-w-max">
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/istts.webp') }}"
+                            alt="ISTTS"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/its.webp') }}"
+                            alt="ITS"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/petra.webp') }}"
+                            alt="PETRA"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/tel-u-surabaya.webp') }}"
+                            alt="TELKOM UNIVERSITY SURABAYA"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/unair.png') }}"
+                            alt="UNAIR"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/unbraw.webp') }}"
+                            alt="UNBRAW"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/unesa.webp') }}"
+                            alt="UNESA"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/uwk.png') }}"
+                            alt="UWK"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/uwm.webp') }}"
+                            alt="UWM"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+
+                    <!-- Duplicate set untuk infinite loop -->
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/istts.webp') }}"
+                            alt="ISTTS"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/its.webp') }}"
+                            alt="ITS"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/petra.webp') }}"
+                            alt="PETRA"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/tel-u-surabaya.webp') }}"
+                            alt="TELKOM UNIVERSITY SURABAYA"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/unair.png') }}"
+                            alt="UNAIR"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/unbraw.webp') }}"
+                            alt="UNBRAW"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/unesa.webp') }}"
+                            alt="UNESA"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/uwk.png') }}"
+                            alt="UWK"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
+                    <div class="flex items-center justify-center w-32 h-20">
+                        <img src="{{ asset('assets/img/karir/univ/uwm.webp') }}"
+                            alt="UWM"
+                            class="max-h-16 max-w-full object-contain grayscale hover:grayscale-0 transition-all">
+                    </div>
                 </div>
             </div>
         </div>
@@ -550,19 +704,19 @@
         <!-- Filter Kategori Jabatan -->
         <div class="mb-12">
             <div class="flex flex-wrap justify-center gap-4">
-                <a href="{{ route('carrier') }}" class="filter-btn {{ !request('type') ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-all">
+                <a href="{{ route('career') }}" class="filter-btn {{ !request('type') ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-all">
                     Semua Posisi
                 </a>
-                <a href="{{ route('carrier', ['type' => 'full-time']) }}" class="filter-btn {{ request('type') == 'full-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'full-time']) }}" class="filter-btn {{ request('type') == 'full-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
                     Full-time
                 </a>
-                <a href="{{ route('carrier', ['type' => 'part-time']) }}" class="filter-btn {{ request('type') == 'part-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'part-time']) }}" class="filter-btn {{ request('type') == 'part-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
                     Part-time
                 </a>
-                <a href="{{ route('carrier', ['type' => 'internship']) }}" class="filter-btn {{ request('type') == 'internship' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'internship']) }}" class="filter-btn {{ request('type') == 'internship' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
                     Internship
                 </a>
-                <a href="{{ route('carrier', ['type' => 'freelance']) }}" class="filter-btn {{ request('type') == 'freelance' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'freelance']) }}" class="filter-btn {{ request('type') == 'freelance' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
                     Freelance
                 </a>
             </div>
@@ -570,41 +724,43 @@
 
         <!-- Job Listings -->
         <div id="jobsContainer" class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            @forelse($carriers as $carrier)
-            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="{{ str_replace('-', '', $carrier->type) }}">
+            @forelse($careers as $career)
+            <div class="job-card bg-white rounded-2xl p-8 hover:shadow-xl transition-shadow" data-category="{{ str_replace('-', '', $career->type) }}">
                 <div class="flex justify-between items-start mb-6">
                     <div>
-                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">{{ $carrier->job_title }}</h4>
+                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-2">{{ $career->job_title }}</h4>
                         <div class="flex flex-wrap gap-2 mb-4">
-                            <span class="bg-gradient-gold text-white px-3 py-1 rounded-full text-sm">{{ ucfirst($carrier->type) }}</span>
-                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">{{ $carrier->division }}</span>
-                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">{{ $carrier->city }}</span>
+                            <span class="bg-gradient-gold text-white px-3 py-1 rounded-full text-sm">{{ ucfirst($career->type) }}</span>
+                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm">{{ $career->division }}</span>
+                            <span class="bg-green-100 text-green-800 px-3 py-1 rounded-full text-sm">{{ $career->city }}</span>
                         </div>
                     </div>
+                    @if($career->range_salary)
                     <div class="text-right">
-                        <div class="text-lg font-bold text-primary-gold">{{ $carrier->range_salary }}</div>
+                        <div class="text-lg font-bold text-primary-gold">{{ $career->range_salary }}</div>
                         <div class="text-sm text-secondary-gray-orange">/bulan</div>
                     </div>
+                    @endif
                 </div>
 
                 <div class="space-y-4 mb-6">
                     <div>
                         <h5 class="font-bold text-secondary-dark-brown mb-2">Deskripsi:</h5>
                         <div class="text-secondary-gray-orange text-sm">
-                            {!! Str::limit(nl2br(e($carrier->description)), 150) !!}
+                            {!! Str::limit(nl2br(e($career->description)), 150) !!}
                         </div>
                     </div>
 
                     <div>
                         <h5 class="font-bold text-secondary-dark-brown mb-2">Kualifikasi:</h5>
                         <div class="text-secondary-gray-orange text-sm">
-                            {!! Str::limit(nl2br(e($carrier->qualification)), 150) !!}
+                            {!! Str::limit(nl2br(e($career->qualification)), 150) !!}
                         </div>
                     </div>
                 </div>
 
                 <div class="flex gap-3">
-                    <a href="{{ route('carrier.detail', $carrier->id) }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
+                    <a href="{{ route('career.detail', $career->id) }}" class="flex-1 bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">
                         Lihat Detail
                     </a>
                 </div>
@@ -676,4 +832,140 @@
         transition: all 0.3s ease-in-out;
     }
 </style>
+
+<style>
+    /* Animasi Galeri Foto Dokumentasi */
+    @keyframes scroll-left-glimpse {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+
+    .animate-scroll-left-glimpse {
+        animation: scroll-left-glimpse 60s linear infinite;
+        width: max-content;
+        display: flex;
+    }
+
+    /* Pause animasi saat hover untuk UX yang lebih baik */
+    .animate-scroll-left-glimpse:hover {
+        animation-play-state: paused;
+    }
+
+    /* Smooth scroll untuk anchor link */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Responsive adjustments untuk animasi */
+    @media (max-width: 1024px) {
+        .animate-scroll-left-glimpse {
+            animation-duration: 50s;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .animate-scroll-left-glimpse {
+            animation-duration: 40s;
+        }
+    }
+</style>
+
+<style>
+    /* Animasi Logo Universitas */
+    @keyframes scroll-left-university {
+        0% {
+            transform: translateX(0);
+        }
+
+        100% {
+            transform: translateX(-50%);
+        }
+    }
+
+    .animate-scroll-left {
+        animation: scroll-left-university 25s linear infinite;
+    }
+
+    /* Pause animasi saat hover untuk UX yang lebih baik */
+    .animate-scroll-left:hover {
+        animation-play-state: paused;
+    }
+
+    /* Smooth scroll untuk anchor link */
+    html {
+        scroll-behavior: smooth;
+    }
+
+    /* Responsive adjustments untuk animasi */
+    @media (max-width: 1024px) {
+        .animate-scroll-left {
+            animation-duration: 20s;
+        }
+    }
+
+    @media (max-width: 768px) {
+        .animate-scroll-left {
+            animation-duration: 18s;
+        }
+    }
+</style>
+
+<script>
+    // Modal Functions untuk Event Brochure
+    function openEventBrochureModal() {
+        const modal = document.getElementById('eventBrochureModal');
+        modal.classList.remove('hidden');
+        modal.classList.add('flex');
+        document.body.style.overflow = 'hidden';
+    }
+
+    function closeEventBrochureModal() {
+        const modal = document.getElementById('eventBrochureModal');
+        modal.classList.add('hidden');
+        modal.classList.remove('flex');
+        document.body.style.overflow = 'auto';
+    }
+
+    function downloadEventBrochure() {
+        const link = document.createElement('a');
+        link.href = '{{ asset("assets/pdf/renjana-event-brochure.pdf") }}';
+        link.download = 'renjana-event-brochure.pdf';
+        document.body.appendChild(link);
+        link.click();
+        document.body.removeChild(link);
+    }
+
+    // Close modal ketika click outside
+    document.getElementById('eventBrochureModal').addEventListener('click', function(e) {
+        if (e.target === this) {
+            closeEventBrochureModal();
+        }
+    });
+
+    // Close modal dengan ESC key
+    document.addEventListener('keydown', function(e) {
+        if (e.key === 'Escape') {
+            closeEventBrochureModal();
+        }
+    });
+
+    // Smooth scroll untuk anchor links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+        anchor.addEventListener('click', function(e) {
+            e.preventDefault();
+            const target = document.querySelector(this.getAttribute('href'));
+            if (target) {
+                target.scrollIntoView({
+                    behavior: 'smooth',
+                    block: 'start'
+                });
+            }
+        });
+    });
+</script>
 @endsection

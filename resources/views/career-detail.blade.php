@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Detail Karir - {{ $carrier->job_title }} - Renjana Cashew')
+@section('title', 'Detail Karir - {{ $career->job_title }} - Renjana Cashew')
 
 @section('content')
 <!-- Hero Banner untuk Detail Karir -->
@@ -22,16 +22,16 @@
             </span>
         </div>
 
-        <h1 class="text-4xl md:text-5xl font-bold mb-6">{{ $carrier->job_title }}</h1>
+        <h1 class="text-4xl md:text-5xl font-bold mb-6">{{ $career->job_title }}</h1>
 
         <div class="flex flex-wrap justify-center gap-4 mb-8">
             <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">
                 <i class="ri-map-pin-line mr-2"></i>
-                {{ $carrier->city }}
+                {{ $career->city }}
             </div>
             <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">
                 <i class="ri-time-line mr-2"></i>
-                {{ ucfirst($carrier->type) }}
+                {{ ucfirst($career->type) }}
             </div>
             <div class="bg-white bg-opacity-20 px-4 py-2 rounded-full text-sm font-medium">
                 <i class="ri-calendar-line mr-2"></i>
@@ -40,7 +40,7 @@
         </div>
 
         <p class="text-xl text-gray-200 max-w-2xl mx-auto mb-8">
-            Bergabunglah dengan tim Renjana Cashew sebagai {{ $carrier->job_title }} dan kembangkan skill Anda bersama kami
+            Bergabunglah dengan tim Renjana Cashew sebagai {{ $career->job_title }} dan kembangkan skill Anda bersama kami
         </p>
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
@@ -69,27 +69,27 @@
                         <div class="space-y-4">
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Posisi:</label>
-                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->job_title }}</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ $career->job_title }}</p>
                             </div>
 
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Lokasi:</label>
-                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->city }}</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ $career->city }}</p>
                             </div>
 
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Status:</label>
-                                <p class="text-secondary-dark-brown font-medium">{{ ucfirst($carrier->type) }}</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ ucfirst($career->type) }}</p>
                             </div>
 
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Departemen:</label>
-                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->division }}</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ $career->division }}</p>
                             </div>
 
                             <div>
                                 <label class="text-sm font-semibold text-secondary-gray-orange">Salary Range:</label>
-                                <p class="text-secondary-dark-brown font-medium">{{ $carrier->range_salary }}</p>
+                                <p class="text-secondary-dark-brown font-medium">{{ $career->range_salary }}</p>
                             </div>
 
                             <!-- <div>
@@ -132,7 +132,7 @@
                         </div>
 
                         <div class="prose max-w-none text-secondary-gray-orange">
-                            {!! nl2br(e($carrier->description)) !!}
+                            {!! nl2br(e($career->description)) !!}
                         </div>
                     </div>
 
@@ -146,7 +146,7 @@
                         </div>
 
                         <div class="prose max-w-none text-secondary-gray-orange">
-                            {!! nl2br(e($carrier->qualification)) !!}
+                            {!! nl2br(e($career->qualification)) !!}
                         </div>
                     </div>
 
@@ -160,7 +160,7 @@
                         </div>
 
                         <div class="prose max-w-none text-secondary-gray-orange">
-                            {!! nl2br(e($carrier->benefits)) !!}
+                            {!! nl2br(e($career->benefits)) !!}
                         </div>
                     </div>
                 </div>

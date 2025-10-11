@@ -250,27 +250,6 @@
                     </a>
                 </div>
             </div>
-            @else
-            <div class="bg-white rounded-xl p-8 shadow-lg">
-                <div class="flex items-center mb-6">
-                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
-                        <i class="ri-percent-line text-xl text-green-600"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xl font-bold text-secondary-dark-brown">Promo September Ceria</h4>
-                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-sm font-medium">Aktif</span>
-                    </div>
-                </div>
-                <p class="text-secondary-gray-orange mb-4">
-                    Dapatkan diskon hingga 25% untuk pembelian paket hampers spesial Renjana.
-                </p>
-                <div class="flex justify-between items-center">
-                    <span class="text-sm text-secondary-gray-orange">Valid: 1-30 September 2025</span>
-                    <a href="{{ route('event') }}" class="text-primary-gold font-semibold hover:text-primary-light-gold">
-                        Selengkapnya →
-                    </a>
-                </div>
-            </div>
             @endif
 
             <!-- Event Card -->
@@ -297,26 +276,11 @@
                     </a>
                 </div>
             </div>
-            @else
-            <div class="bg-white rounded-xl p-8 shadow-lg">
-                <div class="flex items-center mb-6">
-                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
-                        <i class="ri-calendar-event-line text-xl text-blue-600"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xl font-bold text-secondary-dark-brown">Festival Kuliner Nusantara</h4>
-                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full text-sm font-medium">Akan Datang</span>
-                    </div>
-                </div>
-                <p class="text-secondary-gray-orange mb-4">
-                    Kunjungi booth Renjana di Festival Kuliner Nusantara, Surabaya.
-                </p>
-                <div class="flex justify-between items-center">
-                    <span class="text-sm text-secondary-gray-orange">15-17 Oktober 2025</span>
-                    <a href="{{ route('event') }}" class="text-primary-gold font-semibold hover:text-primary-light-gold">
-                        Selengkapnya →
-                    </a>
-                </div>
+            @endif
+
+            @if(!$activePromo && !$upcomingEvent)
+            <div class="col-span-2 text-center py-8 flex items-center justify-center">
+                <p class="text-secondary-gray-orange text-lg">Belum ada Promo & Event yang tersedia.</p>
             </div>
             @endif
         </div>
@@ -386,15 +350,10 @@
 
                             <!-- Customer Info -->
                             <div class="text-center border-t border-gray-200 pt-6">
-                                @if($testimonial->image)
-                                <div class="w-16 h-16 mx-auto mb-4 overflow-hidden rounded-full">
-                                    <img src="{{ $testimonial->getImageUrlAttribute() }}" alt="{{ $testimonial->name }}" class="w-full h-full object-cover">
-                                </div>
-                                @else
-                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                                    <i class="ri-user-3-line text-2xl text-white"></i>
-                                </div>
-                                @endif
+                                <!-- <div class="w-16 h-16 bg-gradient-white rounded-full flex items-center justify-center mx-auto mb-4"> -->
+                                <!-- <i class="ri-user-3-line text-2xl text-white"></i> -->
+                                <!-- </div> -->
+                                <img src="{{ asset('assets/img/Renjana_Logo.png') }}" alt="Renjana Cashew Logo" class="w-16 h-16 flex items-center justify-center mx-auto mb-4">
                                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">
                                     {{ $testimonial->name }}
                                 </h4>
@@ -403,91 +362,8 @@
                     </div>
                     @empty
                     <!-- Default Testimonials when no data available -->
-                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
-                        <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow mx-auto max-w-md">
-                            <div class="text-center mb-6">
-                                <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
-                            </div>
-                            <div class="text-center mb-6">
-                                <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
-                                    "Kacang mede Renjana benar-benar premium! Rasanya unik dan teksturnya sangat renyah. Sudah jadi camilan favorit keluarga."
-                                </p>
-                                <!-- <div class="flex justify-center mb-4">
-                                    <div class="flex text-yellow-400">
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                    </div>
-                                </div> -->
-                            </div>
-                            <div class="text-center border-t border-gray-200 pt-6">
-                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                                    <i class="ri-user-3-line text-2xl text-white"></i>
-                                </div>
-                                <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">Sarah Wijaya</h4>
-                                <p class="text-sm text-secondary-gray-orange">Jakarta, Indonesia</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
-                        <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow mx-auto max-w-md">
-                            <div class="text-center mb-6">
-                                <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
-                            </div>
-                            <div class="text-center mb-6">
-                                <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
-                                    "Pelayanan cepat dan produknya selalu fresh! Rasa balado dan original favorit anak-anak. Pasti repeat order terus!"
-                                </p>
-                                <div class="flex justify-center mb-4">
-                                    <div class="flex text-yellow-400">
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="text-center border-t border-gray-200 pt-6">
-                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                                    <i class="ri-user-3-line text-2xl text-white"></i>
-                                </div>
-                                <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">Budi Santoso</h4>
-                                <p class="text-sm text-secondary-gray-orange">Surabaya, Indonesia</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
-                        <div class="bg-light rounded-2xl p-8 shadow-lg hover:shadow-xl transition-shadow mx-auto max-w-md">
-                            <div class="text-center mb-6">
-                                <i class="ri-double-quotes-l text-4xl text-primary-gold"></i>
-                            </div>
-                            <div class="text-center mb-6">
-                                <p class="text-secondary-gray-orange text-lg leading-relaxed italic mb-4">
-                                    "Hampers Renjana jadi pilihan utama untuk kado. Kemasannya cantik dan rasanya dijamin enak. Terima kasih Renjana!"
-                                </p>
-                                <div class="flex justify-center mb-4">
-                                    <div class="flex text-yellow-400">
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                        <i class="ri-star-fill text-lg"></i>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="text-center border-t border-gray-200 pt-6">
-                                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4">
-                                    <i class="ri-user-3-line text-2xl text-white"></i>
-                                </div>
-                                <h4 class="text-xl font-bold text-secondary-dark-brown mb-1">Maya Putri</h4>
-                                <p class="text-sm text-secondary-gray-orange">Bandung, Indonesia</p>
-                            </div>
-                        </div>
+                    <div class="text-center py-8 flex items-center justify-center mx-auto mb-4">
+                        <p class="text-secondary-gray-orange text-lg">Belum ada Testimoni yang tersedia.</p>
                     </div>
                     @endforelse
                 </div>

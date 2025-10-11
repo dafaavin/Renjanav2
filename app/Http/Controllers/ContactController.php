@@ -35,7 +35,7 @@ Minggu & Hari Libur: Tutup',
             [
                 'type' => 'factory',
                 'name' => 'Pabrik Produksi',
-                'icon' => 'ri-factory-line',
+                'icon' => 'ri-building-line',
                 'address' => 'Jl. Industri Raya No. 45
 Kawasan Industri Surabaya
 Sidoarjo, Jawa Timur 61256',

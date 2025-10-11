@@ -1,14 +1,14 @@
 <?php
 
-namespace App\Filament\Resources\Carriers\Pages;
+namespace App\Filament\Resources\Users\Pages;
 
-use App\Filament\Resources\Carriers\CarrierResource;
+use App\Filament\Resources\Users\UserResource;
 use Filament\Actions\DeleteAction;
 use Filament\Resources\Pages\EditRecord;
 
-class EditCarrier extends EditRecord
+class EditUser extends EditRecord
 {
-    protected static string $resource = CarrierResource::class;
+    protected static string $resource = UserResource::class;
 
     protected function getHeaderActions(): array
     {
