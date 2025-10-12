@@ -210,7 +210,7 @@
                         </span>
                         @endif
                     </div>
-                    <div class="border-t pt-4">
+                    <!-- <div class="border-t pt-4">
                         <div class="flex justify-between items-center">
                             <span class="text-sm text-secondary-gray-orange">Sisa waktu:</span>
                             @php
@@ -218,7 +218,7 @@
                             @endphp
                             <span class="text-lg font-bold text-red-600">{{ $daysLeft }} hari</span>
                         </div>
-                    </div>
+                    </div> -->
                 </div>
             </div>
             @empty
