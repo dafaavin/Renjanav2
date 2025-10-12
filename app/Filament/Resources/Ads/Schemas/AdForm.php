@@ -18,6 +18,9 @@ class AdForm
                     ->disk('public')
                     ->maxSize(15000) // 15MB limit in KB
                     ->columnSpanFull(),
+                \Filament\Forms\Components\Textarea::make('url')
+                    ->required()
+                    ->columnSpanFull(),
             ]);
     }
 }

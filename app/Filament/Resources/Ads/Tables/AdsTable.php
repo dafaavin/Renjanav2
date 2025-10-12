@@ -19,6 +19,8 @@ class AdsTable
                     ->disk('public')
                     ->url(fn($record) => "/storage/{$record->poster}")
                     ->openUrlInNewTab(),
+                TextColumn::make('url')
+                    ->searchable(),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()

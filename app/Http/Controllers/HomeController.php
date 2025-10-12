@@ -37,7 +37,7 @@ class HomeController extends Controller
         $upcomingEvent = Campaign::upcoming()->event()->latest()->first();
 
         // Get the latest ad
-        $latestAd = Ad::latest()->first();
+        $latestAd = Ad::inRandomOrder()->first();
 
         return view('home', compact(
             'banners',

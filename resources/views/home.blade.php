@@ -49,7 +49,10 @@
 
 <!-- Advertisement Modal will be at the bottom of the page -->
 <!-- Hidden element to store ad state for JavaScript -->
-<div id="adDataElement" data-has-ad="{{ isset($latestAd) && $latestAd ? 'true' : 'false' }}" class="hidden"></div>
+<div id="adDataElement"
+    data-has-ad="{{ isset($latestAd) && $latestAd ? 'true' : 'false' }}"
+    data-ad-url="{{ isset($latestAd) && $latestAd ? $latestAd->url : '' }}"
+    class="hidden"></div>
 
 <!-- Renjana Story (brand meaning & filosofi) -->
 <section class="py-20 bg-white">
@@ -179,7 +182,7 @@
                         alt="{{ $product->product_name }}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
                     @if($product->category)
                     <div class="absolute top-4 left-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
-                        {{ ucfirst(str_replace('-', ' ', $product->category)) }}
+                        {{ ucfirst(str_replace('-', ' ', $product->category->category_name)) }}
                     </div>
                     @endif
                     <div class="absolute top-4 right-4 bg-white text-secondary-dark-brown px-3 py-1 rounded-full text-sm font-medium">
@@ -652,9 +655,74 @@
     // Ad Modal Functions
     function openAdModal() {
         const adModal = document.getElementById('adModal');
+        const adImage = adModal.querySelector('img');
+
         adModal.classList.remove('hidden');
         adModal.classList.add('flex');
         document.body.style.overflow = 'hidden'; // Prevent scrolling when modal is open
+
+        // Adjust modal size based on image
+        if (adImage) {
+            adImage.onload = function() {
+                adjustModalSize(this);
+            };
+
+            // If image is already loaded
+            if (adImage.complete) {
+                adjustModalSize(adImage);
+            }
+        }
+    }
+
+    function adjustModalSize(img) {
+        const modal = document.getElementById('adModal');
+        const modalContent = modal.querySelector('.relative.bg-white');
+
+        if (!img || !modalContent) return;
+
+        const imgWidth = img.naturalWidth;
+        const imgHeight = img.naturalHeight;
+        const aspectRatio = imgWidth / imgHeight;
+
+        // Get viewport dimensions
+        const vw = Math.max(document.documentElement.clientWidth || 0, window.innerWidth || 0);
+        const vh = Math.max(document.documentElement.clientHeight || 0, window.innerHeight || 0);
+
+        // Calculate maximum dimensions (90% of viewport with padding)
+        const maxWidth = Math.min(vw * 0.9, imgWidth);
+        const maxHeight = Math.min(vh * 0.85, imgHeight);
+
+        // Calculate optimal size while maintaining aspect ratio
+        let modalWidth, modalHeight;
+
+        if (aspectRatio > maxWidth / maxHeight) {
+            // Image is wider - constrain by width
+            modalWidth = maxWidth;
+            modalHeight = maxWidth / aspectRatio;
+        } else {
+            // Image is taller - constrain by height
+            modalHeight = maxHeight;
+            modalWidth = modalHeight * aspectRatio;
+        }
+
+        // Set minimum dimensions for mobile
+        if (vw <= 640) {
+            modalWidth = Math.max(modalWidth, 300);
+            modalHeight = Math.max(modalHeight, 200);
+        } else {
+            modalWidth = Math.max(modalWidth, 400);
+            modalHeight = Math.max(modalHeight, 250);
+        }
+
+        // Apply dimensions to modal content
+        modalContent.style.width = modalWidth + 'px';
+        modalContent.style.height = 'auto';
+
+        console.log('Modal adjusted:', {
+            imageSize: `${imgWidth}x${imgHeight}`,
+            modalSize: `${modalWidth}x${modalHeight}`,
+            aspectRatio: aspectRatio
+        });
     }
 
     function closeAdModal() {
@@ -662,6 +730,33 @@
         adModal.classList.add('hidden');
         adModal.classList.remove('flex');
         document.body.style.overflow = 'auto'; // Re-enable scrolling
+    }
+
+    function openAdLink(url) {
+        console.log('Opening ad link:', url); // Debug log
+
+        if (!url || url.trim() === '') {
+            console.log('No URL provided');
+            return;
+        }
+
+        let finalUrl = url.trim();
+
+        // Add protocol if missing
+        if (!finalUrl.startsWith('http://') && !finalUrl.startsWith('https://')) {
+            finalUrl = 'https://' + finalUrl;
+        }
+
+        console.log('Final URL:', finalUrl); // Debug log
+
+        // Open in new tab
+        try {
+            window.open(finalUrl, '_blank', 'noopener,noreferrer');
+        } catch (error) {
+            console.error('Error opening URL:', error);
+            // Fallback: try to navigate to the URL
+            window.location.href = finalUrl;
+        }
     }
 
     // Open ad modal automatically when page loads
@@ -678,6 +773,40 @@
 
         // Initialize testimonial slider
         initTestimonialSlider();
+
+        // Add click outside modal to close
+        var adModal = document.getElementById('adModal');
+        if (adModal) {
+            adModal.addEventListener('click', function(e) {
+                if (e.target === this) {
+                    closeAdModal();
+                }
+            });
+        }
+
+        // Add ESC key to close modal
+        document.addEventListener('keydown', function(e) {
+            if (e.key === 'Escape') {
+                closeAdModal();
+            }
+        });
+
+        // Add event listeners for ad elements
+        var adClickable = document.querySelector('.ad-clickable');
+        if (adClickable) {
+            adClickable.addEventListener('click', function() {
+                var url = this.getAttribute('data-url');
+                openAdLink(url);
+            });
+        }
+
+        var adButton = document.querySelector('.ad-button');
+        if (adButton) {
+            adButton.addEventListener('click', function() {
+                var url = this.getAttribute('data-url');
+                openAdLink(url);
+            });
+        }
     });
 
     // Testimonial Slider Functionality
@@ -868,24 +997,93 @@
 
 <!-- Ad Modal Popup -->
 @if($latestAd)
-<div id="adModal" class="fixed inset-0 bg-black bg-opacity-70 hidden items-center justify-center z-50">
-    <div class="bg-white rounded-xl shadow-2xl max-w-3xl w-full mx-4 relative overflow-hidden">
+<div id="adModal" class="fixed inset-0 bg-black bg-opacity-70 hidden items-center justify-center z-50 p-4">
+    <div class="relative bg-white rounded-xl shadow-2xl overflow-hidden" style="max-width: 90vw; max-height: 90vh;">
         <!-- Close button -->
-        <button onclick="closeAdModal()" class="absolute top-2 right-2 bg-white rounded-full p-1 shadow-lg z-10">
-            <i class="ri-close-line text-2xl text-secondary-dark-brown"></i>
+        <button onclick="closeAdModal()" class="absolute top-3 right-3 bg-white rounded-full p-2 shadow-lg z-20 hover:bg-gray-100 transition-colors">
+            <i class="ri-close-line text-xl text-secondary-dark-brown"></i>
         </button>
 
         <!-- Ad content -->
-        <div class="flex flex-col">
-            <div class="p-0">
-                <img src="{{ asset('storage/' . $latestAd->poster) }}" alt="Advertisement" class="w-full object-cover">
+        <div class="relative flex items-center justify-center">
+            @if($latestAd->url)
+            <div class="relative group cursor-pointer ad-clickable" data-url="{{ $latestAd->url }}">
+                <img src="{{ asset('storage/' . $latestAd->poster) }}"
+                    alt="Advertisement"
+                    class="block max-w-full max-h-[85vh] w-auto h-auto object-contain hover:opacity-95 transition-opacity duration-300"
+                    title="Klik untuk membuka link"
+                    style="min-width: 300px; min-height: 200px;">
+
+                <!-- Overlay indicator -->
+                <div class="absolute inset-0 bg-black bg-opacity-0 group-hover:bg-opacity-30 transition-all duration-300 flex items-center justify-center">
+                    <div class="opacity-0 group-hover:opacity-100 transition-opacity duration-300 bg-white bg-opacity-90 rounded-full p-3">
+                        <i class="ri-external-link-line text-2xl text-primary-gold"></i>
+                    </div>
+                </div>
+
+                <!-- Click indicator -->
+                <div class="absolute bottom-3 left-3 bg-primary-gold text-white px-3 py-1 rounded-full text-xs font-medium">
+                    <i class="ri-cursor-line mr-1"></i>
+                    Klik untuk membuka
+                </div>
             </div>
+            @else
+            <img src="{{ asset('storage/' . $latestAd->poster) }}"
+                alt="Advertisement"
+                class="block max-w-full max-h-[85vh] w-auto h-auto object-contain"
+                style="min-width: 300px; min-height: 200px;">
+            @endif
         </div>
     </div>
 </div>
 @endif
 
 <style>
+    /* Ad Modal Styles */
+    #adModal {
+        backdrop-filter: blur(4px);
+    }
+
+    #adModal .relative:first-of-type {
+        width: fit-content;
+        max-width: 90vw;
+        max-height: 90vh;
+    }
+
+    #adModal img {
+        display: block;
+        margin: 0 auto;
+        object-fit: contain;
+        background: #f8f9fa;
+    }
+
+    @media (max-width: 640px) {
+        #adModal .relative:first-of-type {
+            max-width: calc(100vw - 2rem);
+            max-height: calc(100vh - 4rem);
+        }
+
+        #adModal img {
+            max-height: calc(100vh - 6rem);
+            min-width: 280px;
+            min-height: 180px;
+        }
+    }
+
+    @media (min-width: 641px) {
+        #adModal img {
+            min-width: 400px;
+            min-height: 250px;
+            max-height: 80vh;
+        }
+    }
+
+    /* Ensure modal container adapts to image size */
+    #adModal>div {
+        width: auto !important;
+        height: auto !important;
+    }
+
     /* Testimonial Slider Responsive Styles */
     @media (min-width: 768px) {
         .testimonial-slide {

@@ -16,5 +16,6 @@ class Ad extends Model
      */
     protected $fillable = [
         'poster',
+        'url',
     ];
 }
