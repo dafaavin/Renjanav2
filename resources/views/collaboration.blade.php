@@ -93,7 +93,7 @@
         </div>
 
         <!-- CTA Section -->
-        <div class="bg-secondary-dark-brown text-white rounded-2xl p-8 lg:p-12 text-center">
+        {{-- <div class="bg-secondary-dark-brown text-white rounded-2xl p-8 lg:p-12 text-center">
             <h4 class="text-3xl md:text-4xl font-bold mb-6">
                 Siap Memulai Kolaborasi Bersama Kami?
             </h4>
@@ -110,7 +110,7 @@
                     Chat WhatsApp
                 </a>
             </div>
-        </div>
+        </div> --}}
     </div>
 </section>
 
@@ -185,7 +185,7 @@
 </section>
 
 <!-- CTA Section -->
-<section class="py-20 bg-secondary-dark-brown text-white">
+{{-- <section class="py-20 bg-secondary-dark-brown text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-3xl md:text-4xl font-bold mb-6">
             Siap Memulai Kolaborasi Bersama Kami?
@@ -204,10 +204,10 @@
             </a>
         </div>
     </div>
-</section>
+</section> --}}
 
 <!-- Partnership -->
-<section class="py-20 bg-white">
+{{-- <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Partnership</h2>
@@ -311,10 +311,10 @@
             </div>
         </div>
     </div>
-</section>
+</section> --}}
 
 <!-- Reseller Program -->
-<section class="py-20 bg-light">
+{{-- <section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Reseller</h2>
@@ -490,10 +490,10 @@
             </div>
         </div>
     </div>
-</section>
+</section> --}}
 
 <!-- Affiliate Program -->
-<section class="py-20 bg-white">
+{{-- <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Affiliate</h2>
@@ -608,10 +608,10 @@
             </div>
         </div>
     </div>
-</section>
+</section> --}}
 
 <!-- Testimoni Partner -->
-<section class="py-20 bg-secondary-dark-brown text-white">
+{{-- <section class="py-20 bg-secondary-dark-brown text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Testimonial</h2>
@@ -689,7 +689,7 @@
             </div>
         </div>
     </div>
-</section>
+</section> --}}
 
 <!-- Contact CTA -->
 <section class="py-20 bg-light">

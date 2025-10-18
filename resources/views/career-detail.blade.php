@@ -44,10 +44,10 @@
         </p>
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <button onclick="scrollToApplication()" class="bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
+            {{-- <button onclick="scrollToApplication()" class="bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-send-plane-line mr-2"></i>
                 Lamar Sekarang
-            </button>
+            </button> --}}
             <button onclick="window.history.back()" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
                 <i class="ri-arrow-left-line mr-2"></i>
                 Kembali

@@ -102,11 +102,11 @@
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Lokasi Kami</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Kantor Pusat & Pabrik
+                Kantor Pusat & Outlet
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Kunjungi langsung kantor pusat dan fasilitas produksi kami untuk melihat proses pembuatan kacang mede premium
+                Kunjungi langsung kantor pusat dan outlet kami untuk menikmati kacang mede premium kami 
             </p>
         </div>
 
@@ -206,7 +206,7 @@
             </div>
             @endforeach
 
-            <div class="flex items-start">
+            {{-- <div class="flex items-start">
                 <i class="ri-time-line text-primary-gold text-xl mr-3 mt-1"></i>
                 <div>
                     <h5 class="font-bold text-secondary-dark-brown mb-1">Jam Operasional:</h5>
@@ -216,9 +216,9 @@
                         Minggu & Hari Libur: Tutup
                     </p>
                 </div>
-            </div>
+            </div> --}}
 
-            <div class="flex items-start">
+            {{-- <div class="flex items-start">
                 <i class="ri-phone-line text-primary-gold text-xl mr-3 mt-1"></i>
                 <div>
                     <h5 class="font-bold text-secondary-dark-brown mb-1">Kontak:</h5>
@@ -231,10 +231,10 @@
                         </a>
                     </p>
                 </div>
-            </div>
+            </div> --}}
         </div>
 
-        <div class="flex gap-3">
+        {{-- <div class="flex gap-3">
             <a href="https://maps.google.com/?q=Jl.+Industri+Raya+No.+45+Sidoarjo" target="_blank"
                 class="flex-1 bg-gradient-gold text-white py-3 px-4 rounded-full font-semibold text-center hover:opacity-90 transition-opacity">
                 <i class="ri-navigation-line mr-2"></i>
@@ -244,10 +244,10 @@
                 class="px-4 py-3 border-2 border-primary-gold text-primary-gold rounded-full hover:bg-primary-gold hover:text-white transition-colors">
                 <i class="ri-mail-line"></i>
             </a>
-        </div>
+        </div> --}}
 
         <!-- Factory Tour Info -->
-        <div class="mt-6 p-4 bg-light rounded-xl">
+        {{-- <div class="mt-6 p-4 bg-light rounded-xl">
             <h5 class="font-bold text-secondary-dark-brown mb-2 flex items-center">
                 <i class="ri-camera-line text-primary-gold mr-2"></i>
                 Factory Tour
@@ -256,7 +256,7 @@
                 Kunjungi pabrik kami dan lihat proses produksi kacang mede premium.
                 <strong>Reservasi diperlukan minimal 3 hari sebelumnya.</strong>
             </p>
-        </div>
+        </div> --}}
     </div>
     </div>
     </div>
@@ -291,7 +291,7 @@
             </a>
 
             <!-- TikTok -->
-            <a href="https://tiktok.com/@renjanacashew" target="_blank" class="group">
+            <a href="https://tiktok.com/@renjana.cashew" target="_blank" class="group">
                 <div class="bg-black rounded-2xl p-8 text-center text-white hover:scale-105 transition-transform">
                     <i class="ri-tiktok-line text-4xl mb-4"></i>
                     <h4 class="text-xl font-bold mb-2">TikTok</h4>
@@ -326,7 +326,7 @@
                     Kami menghargai privacy Anda. Email tidak akan dibagikan ke pihak ketiga.
                 </p>
             </div>
-        </div> -->
+        </div> 
     </div>
 </section>
 
@@ -425,7 +425,7 @@
 </section> -->
 
 <!-- Map & Address -->
-<section class="py-20 bg-white">
+{{-- <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Lokasi</h2>
@@ -450,5 +450,5 @@
             </div>
         </div>
     </div>
-</section>
+</section> --}}
 @endsection

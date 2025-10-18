@@ -21,31 +21,25 @@ class ContactController extends Controller
                 'type' => 'head_office',
                 'name' => 'Kantor Pusat',
                 'icon' => 'ri-building-line',
-                'address' => 'Jl. Raya Surabaya No. 123
-Gedung Renjana Center, Lt. 5-7
-Surabaya, Jawa Timur 60271',
+                'address' => 'Eastwood EW, 7, RW.15, Citraland, Kec. Sambikerep, Surabaya, Jawa Timur 60217',
                 'hours' => 'Senin - Jumat: 08:00 - 17:00 WIB
-Sabtu: 08:00 - 15:00 WIB
-Minggu & Hari Libur: Tutup',
-                'phone' => '+62 31-7890-123',
-                'fax' => '+62 31-7890-124',
-                'map_url' => 'https://maps.google.com/?q=Jl.+Raya+Surabaya+No.+123+Surabaya',
-                'whatsapp' => '+62 812-3456-789',
+Sabtu, Minggu & Hari Libur: Tutup',
+                'phone' => '+62 821-8978-8920',
+                'map_url' => 'https://maps.app.goo.gl/Rrzfcwx9ZUHVyAAC8',
+                'whatsapp' => '+62 821-8978-8920',
             ],
             [
                 'type' => 'factory',
-                'name' => 'Pabrik Produksi',
+                'name' => 'Outlet',
                 'icon' => 'ri-building-line',
-                'address' => 'Jl. Industri Raya No. 45
-Kawasan Industri Surabaya
-Sidoarjo, Jawa Timur 61256',
+                'address' => 'Pakuwon Mall Surabaya
+Jl. Puncak Indah Lontar No. 2
+Surabaya, Jawa Timur',
                 'hours' => 'Senin - Jumat: 07:00 - 16:00 WIB
-Sabtu: 07:00 - 14:00 WIB
-Minggu & Hari Libur: Tutup',
-                'phone' => '+62 31-8765-432',
-                'email' => 'factory@renjanacashew.com',
-                'map_url' => 'https://maps.google.com/?q=Jl.+Industri+Raya+No.+45+Sidoarjo',
-                'tour_info' => 'Kami menerima kunjungan pabrik untuk edukasi dan wisata. Reservasi minimal 3 hari sebelum jadwal kunjungan.',
+Sabtu: 07:00 - 14:00 WIB',
+                'phone' => '+62 821-8978-8920',
+                'email' => 'Renjanacashew@gmail.com',
+                'map_url' => 'https://maps.app.goo.gl/WQYwQYuv1VHybUUh8',
             ]
         ];
 
@@ -64,7 +58,7 @@ Minggu & Hari Libur: Tutup',
                 'platform' => 'TikTok',
                 'icon' => 'ri-tiktok-line',
                 'username' => '@renjanacashew',
-                'url' => 'https://tiktok.com/@renjanacashew',
+                'url' => 'https://tiktok.com/@renjana.cashew',
                 'color_from' => 'black',
                 'color_to' => 'black',
                 'followers' => '15.2K followers',

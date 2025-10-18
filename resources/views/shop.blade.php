@@ -106,7 +106,7 @@
                 <!-- Image Gallery -->
                 <div class="lg:w-1/2">
                     <div class="relative h-96 lg:h-full">
-                        <img src="https://images.unsplash.com/photo-1441986300917-64674bd600d8?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
+                        <img src="{{ asset('assets/img/outlet.jpeg') }}"
                             alt="Renjana Outlet Pakuwon Mall" class="w-full h-full object-cover">
                         <div class="absolute inset-0 bg-black bg-opacity-30"></div>
                         <div class="absolute bottom-4 left-4 right-4">
@@ -151,9 +151,6 @@
                                 <div>
                                     <h5 class="font-bold text-secondary-dark-brown mb-1">Kontak:</h5>
                                     <p class="text-secondary-gray-orange">
-                                        <a href="tel:{{ str_replace(' ', '', $offlineShop['phone']) }}" class="hover:text-primary-gold transition-colors">
-                                            {{ $offlineShop['phone'] }}
-                                        </a><br>
                                         <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $offlineShop['whatsapp']) }}" target="_blank" class="hover:text-primary-gold transition-colors">
                                             WhatsApp: {{ $offlineShop['whatsapp'] }}
                                         </a>

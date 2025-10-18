@@ -21,8 +21,8 @@ class ShopController extends Controller
             'location' => 'Outlet Resmi Pakuwon Mall',
             'address' => 'Pakuwon Mall, Lantai 2 Unit 2A-15, Jl. Puncak Indah Lontar No. 2, Surabaya, Jawa Timur 60216',
             'hours' => 'Senin - Jumat: 10:00 - 22:00 WIB, Sabtu - Minggu: 10:00 - 23:00 WIB',
-            'phone' => '+62 31-7345-6789',
-            'whatsapp' => '+62 812-3456-7890',
+            'phone' => '+62 821-8978-8920',
+            'whatsapp' => '+62 821-8978-8920',
             'gallery' => [
                 [
                     'image' => 'assets/img/outlet-1.jpeg',

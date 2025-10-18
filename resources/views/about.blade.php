@@ -414,83 +414,86 @@
 
 <!-- Our Values -->
 <section class="py-20 bg-white">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Values</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Value External
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
+    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-16">
+        <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Values</h2>
+        <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+          Value External
+        </h3>
+        <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
+      </div>
+  
+      <!-- Values Grid -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+        <!-- Value Item -->
+        <div class="text-center px-4">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Best Services</h5>
+          <p class="text-secondary-gray-orange leading-relaxed">
+            Provide a satisfying service experience and always oriented to customer needs with high standards.
+          </p>
         </div>
-
-        <div class="space-y-8">
-            <!-- Best Services -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Best services</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Provide a satisfying service experience and always oriented to customer needs with high standards.
-                </p>
-            </div>
-
-            <!-- Responsive -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Responsive</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Quickly respond to every customer problem and need with a deft attitude and the right solution.
-                </p>
-            </div>
-
-            <!-- Integrity and Trust -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Integrity and Trust</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.
-                </p>
-            </div>
-
-            <!-- Empathy -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Empathy</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Prioritizing empathy and collaboration to build strong customer relationships. Sustainable
-                </p>
-            </div>
-
-            <!-- Impact -->
-            <div class="text-center">
-                <div class="w-10 h-10 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-4" style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-                    <svg class="w-5 h-5 text-white" fill="currentColor" viewBox="0 0 24 24">
-                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                    </svg>
-                </div>
-                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Impact</h5>
-                <p class="text-secondary-gray-orange leading-relaxed max-w-lg mx-auto">
-                    Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.
-                </p>
-            </div>
+  
+        <div class="text-center px-4">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Responsive</h5>
+          <p class="text-secondary-gray-orange leading-relaxed">
+            Quickly respond to every customer problem and need with a deft attitude and the right solution.
+          </p>
         </div>
+  
+        <div class="text-center px-4">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Integrity and Trust</h5>
+          <p class="text-secondary-gray-orange leading-relaxed">
+            Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.
+          </p>
+        </div>
+  
+        <div class="text-center px-4">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Empathy</h5>
+          <p class="text-secondary-gray-orange leading-relaxed">
+            Prioritizing empathy and collaboration to build strong customer relationships.
+          </p>
+        </div>
+  
+        <div class="text-center px-4 sm:col-span-2 lg:col-span-1 mx-auto">
+          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Impact</h5>
+          <p class="text-secondary-gray-orange leading-relaxed">
+            Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.
+          </p>
+        </div>
+      </div>
     </div>
-</section>
+  </section>
+  
 
 <!-- Our Strength -->
 <section class="py-20 bg-white">

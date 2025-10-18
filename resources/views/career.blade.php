@@ -780,7 +780,7 @@
             <p class="text-secondary-gray-orange mb-6">
                 Tidak menemukan posisi yang sesuai? Kirimkan CV dan surat lamaran untuk posisi lainnya.
             </p>
-            <a href="mailto:hr@renjanacashew.com" class="inline-block bg-gradient-gold text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+            <a href="mailto:Renjanacashew@gmail.com" class="inline-block bg-gradient-gold text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 Kirim Lamaran Umum
             </a>
         </div>
@@ -798,7 +798,7 @@
         </p>
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="mailto:hr@renjanacashew.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
+            <a href="mailto:Renjanacashew@gmail.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-mail-line mr-2"></i>
                 Email HR Team
             </a>

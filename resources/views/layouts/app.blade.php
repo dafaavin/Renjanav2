@@ -232,13 +232,13 @@
                         <!-- <a href="https://www.facebook.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-facebook-fill text-xl"></i>
                         </a> -->
-                        <a href="https://instagram.com/renjanacashew" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                        <a href="https://instagram.com/renjanacashew" target="_blank" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-instagram-line text-xl"></i>
                         </a>
                         <!-- <a href="https://twitter.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-twitter-x-line text-xl"></i>
                         </a> -->
-                        <a href="https://tiktok.com/@renjanacashew" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                        <a href="https://tiktok.com/@renjana.cashew" target="_blank" class="text-gray-300 hover:text-primary-light-gold transition-colors">
                             <i class="ri-tiktok-line text-xl"></i>
                         </a>
                     </div>
@@ -266,7 +266,7 @@
                         </li>
                         <li class="flex items-center">
                             <i class="ri-mail-line mr-2"></i>
-                            <span>info@renjanacashew.com</span>
+                            <span>Renjanacashew@gmail.com</span>
                         </li>
                         <li class="flex items-start">
                             <i class="ri-map-pin-line mr-2 mt-1"></i>
@@ -296,10 +296,10 @@
                     <p class="text-gray-300 text-sm">
                         © 2025 Renjana Cashew. All rights reserved.
                     </p>
-                    <div class="flex space-x-6 mt-4 md:mt-0">
+                    {{-- <div class="flex space-x-6 mt-4 md:mt-0">
                         <a href="#" class="text-gray-300 hover:text-primary-light-gold text-sm transition-colors">Privacy Policy</a>
                         <a href="#" class="text-gray-300 hover:text-primary-light-gold text-sm transition-colors">Terms of Service</a>
-                    </div>
+                    </div> --}}
                 </div>
             </div>
         </div>

@@ -10,9 +10,10 @@ class CareerController extends Controller
 {
     /**
      * Display a listing of the careers.
-     * 
+     *
      * @param  \Illuminate\Http\Request  $request
      * @return \Illuminate\Http\Response
+     * @return \Illuminate\Contracts\View\View|\Illuminate\Contracts\View\Factory
      */
     public function index(Request $request)
     {
@@ -66,11 +67,13 @@ class CareerController extends Controller
      *
      * @param  int  $id
      * @return \Illuminate\Http\Response
+     * @return \Illuminate\Contracts\View\View|\Illuminate\Contracts\View\Factory
      */
     public function show($id)
     {
         $career = Career::findOrFail($id);
+        $banners = Banner::where('banner_key', 'career')->first();
 
-        return view('career-detail', compact('career'));
+        return view('career-detail', compact('career', 'banners'));
     }
 }
