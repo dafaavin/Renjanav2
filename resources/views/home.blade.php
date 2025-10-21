@@ -32,10 +32,10 @@
             Kacang Mede Premium dengan Cita Rasa Menawan dan Berkualitas Tinggi
         </p>
         <div class="space-x-4">
-            <a href="{{ route('product') }}" class="inline-block bg-white text-secondary-dark-brown px-8 py-4 rounded-full font-semibold hover:bg-light transition-colors">
+            <a href="{{ route('product') }}" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 Jelajahi Produk
             </a>
-            <a href="{{ route('about') }}" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+            <a href="{{ route('about') }}" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 Tentang Kami
             </a>
         </div>
@@ -379,6 +379,7 @@
         </div>
     </div>
 </section>
+
 <!-- Kerjasama dengan Renjana -->
 <section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

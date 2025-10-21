@@ -196,14 +196,14 @@
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
             <a href="{{ route('contact') }}" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                Hubungi Tim Kolaborasi
-            </a>
-            <a href="https://wa.me/6281234567890" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
-                <i class="ri-whatsapp-line mr-2"></i>
-                Chat WhatsApp
-            </a>
-        </div>
-    </div>
+Hubungi Tim Kolaborasi
+</a>
+<a href="https://wa.me/6281234567890" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+    <i class="ri-whatsapp-line mr-2"></i>
+    Chat WhatsApp
+</a>
+</div>
+</div>
 </section> --}}
 
 <!-- Partnership -->
@@ -611,85 +611,172 @@
 </section> --}}
 
 <!-- Testimoni Partner -->
-{{-- <section class="py-20 bg-secondary-dark-brown text-white">
+<section class="py-20 bg-secondary-dark-brown text-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Testimonial</h2>
             <h3 class="text-4xl md:text-5xl font-bold mb-6">
                 Kata Partner Kami
             </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
+            <p class="text-xl text-gray-300 max-w-3xl mx-auto">
+                Dengarkan pengalaman nyata partner yang telah merasakan manfaat kolaborasi dengan Renjana Cashew
+            </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            <!-- Testimonial 1 -->
-            <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
-                <div class="flex items-center mb-4">
-                    <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                        alt="Budi Santoso" class="w-12 h-12 rounded-full object-cover mr-4">
-                    <div>
-                        <h5 class="font-bold">Budi Santoso</h5>
-                        <p class="text-sm text-gray-300">Gold Reseller - Jakarta</p>
+        <!-- Testimonial Slider Container -->
+        <div class="relative">
+            <!-- Navigation Buttons -->
+            <button id="prevBtn" class="absolute left-4 top-1/2 transform -translate-y-1/2 bg-white shadow-lg rounded-full p-3 hover:bg-gray-100 transition-colors z-10">
+                <i class="ri-arrow-left-line text-2xl text-primary-gold"></i>
+            </button>
+            <button id="nextBtn" class="absolute right-4 top-1/2 transform -translate-y-1/2 bg-white shadow-lg rounded-full p-3 hover:bg-gray-100 transition-colors z-10">
+                <i class="ri-arrow-right-line text-2xl text-primary-gold"></i>
+            </button>
+
+            <!-- Testimonials Slider -->
+            <div class="overflow-hidden">
+                <div id="testimonialSlider" class="flex transition-transform duration-500 ease-in-out">
+                    @forelse ($testimonials as $testimonial)
+                    <!-- Testimonial Card -->
+                    <div class="min-w-full md:min-w-1/3 px-4 testimonial-slide">
+                        <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm mx-auto max-w-md">
+                            <!-- User Info -->
+                            <div class="flex items-center mb-4">
+                                @if($testimonial->picture)
+                                <img src="{{ asset('storage/' . $testimonial->picture) }}"
+                                    alt="{{ $testimonial->name }}"
+                                    class="w-12 h-12 rounded-full object-cover mr-4">
+                                @else
+                                <div class="w-12 h-12 rounded-full bg-primary-gold flex items-center justify-center mr-4">
+                                    <i class="ri-user-3-line text-white text-xl"></i>
+                                </div>
+                                @endif
+                                <div>
+                                    <h5 class="font-bold text-white">{{ $testimonial->name }}</h5>
+                                    <p class="text-sm text-gray-300">{{ $testimonial->job_title }} - {{ $testimonial->city }}</p>
+                                </div>
+                            </div>
+
+                            <!-- Testimonial Content -->
+                            <p class="text-gray-300 mb-4">
+                                "{{ $testimonial->comment }}"
+                            </p>
+
+                            <!-- Rating Stars -->
+                            <div class="flex text-primary-gold">
+                                @for($i = 1; $i <= 5; $i++)
+                                    @if($i <=$testimonial->rate)
+                                    <i class="ri-star-fill"></i>
+                                    @else
+                                    <i class="ri-star-line"></i>
+                                    @endif
+                                    @endfor
+                            </div>
+                        </div>
                     </div>
-                </div>
-                <p class="text-gray-300 mb-4">
-                    "Program reseller Renjana sangat menguntungkan. Support tim sangat baik dan produk mudah dijual karena kualitasnya premium."
-                </p>
-                <div class="flex text-primary-gold">
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
+                    @empty
+                    <!-- Default Testimonials when no data available -->
+                    <div class="min-w-full px-4 text-center py-8">
+                        <p class="text-gray-300 text-lg">Belum ada Testimoni Partner yang tersedia.</p>
+                    </div>
+                    @endforelse
                 </div>
             </div>
 
-            <!-- Testimonial 2 -->
-            <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
-                <div class="flex items-center mb-4">
-                    <img src="https://images.unsplash.com/photo-1494790108755-2616c2706db6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                        alt="Sarah Wijaya" class="w-12 h-12 rounded-full object-cover mr-4">
-                    <div>
-                        <h5 class="font-bold">Sarah Wijaya</h5>
-                        <p class="text-sm text-gray-300">Food Blogger - Affiliate</p>
-                    </div>
-                </div>
-                <p class="text-gray-300 mb-4">
-                    "Sebagai food blogger, saya bangga merekomendasi Renjana Cashew. Komisi affiliate-nya juga sangat kompetitif!"
-                </p>
-                <div class="flex text-primary-gold">
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                </div>
+            <!-- Dots Indicator -->
+            @if($testimonials->count() > 0)
+            <div class="flex justify-center mt-8 space-x-2">
+                <div id="dotsContainer" class="flex space-x-2"></div>
             </div>
-
-            <!-- Testimonial 3 -->
-            <div class="bg-white bg-opacity-10 rounded-xl p-6 backdrop-blur-sm">
-                <div class="flex items-center mb-4">
-                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80"
-                        alt="Ahmad Rahman" class="w-12 h-12 rounded-full object-cover mr-4">
-                    <div>
-                        <h5 class="font-bold">Ahmad Rahman</h5>
-                        <p class="text-sm text-gray-300">Hotel Manager - Corporate Partner</p>
-                    </div>
-                </div>
-                <p class="text-gray-300 mb-4">
-                    "Kemitraan dengan Renjana untuk supply kacang mede hotel sangat memuaskan. Kualitas konsisten dan pelayanan professional."
-                </p>
-                <div class="flex text-primary-gold">
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                    <i class="ri-star-fill"></i>
-                </div>
-            </div>
+            @endif
         </div>
     </div>
-</section> --}}
+</section>
+
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const slider = document.getElementById('testimonialSlider');
+        const prevBtn = document.getElementById('prevBtn');
+        const nextBtn = document.getElementById('nextBtn');
+        const dotsContainer = document.getElementById('dotsContainer');
+        const slides = document.querySelectorAll('.testimonial-slide');
+
+        if (slides.length === 0) return;
+
+        let currentSlide = 0;
+        const totalSlides = slides.length;
+        let slideInterval;
+
+        // Create dots
+        for (let i = 0; i < totalSlides; i++) {
+            const dot = document.createElement('button');
+            dot.className = 'w-3 h-3 rounded-full transition-colors duration-300';
+            dot.onclick = () => goToSlide(i);
+            dotsContainer.appendChild(dot);
+        }
+
+        const dots = dotsContainer.querySelectorAll('button');
+
+        function updateSlider() {
+            const translateX = -currentSlide * 100;
+            slider.style.transform = `translateX(${translateX}%)`;
+
+            // Update dots
+            dots.forEach((dot, index) => {
+                if (index === currentSlide) {
+                    dot.className = 'w-3 h-3 rounded-full bg-primary-gold transition-colors duration-300';
+                } else {
+                    dot.className = 'w-3 h-3 rounded-full bg-white bg-opacity-30 transition-colors duration-300';
+                }
+            });
+        }
+
+        function goToSlide(slideIndex) {
+            currentSlide = slideIndex;
+            updateSlider();
+            resetInterval();
+        }
+
+        function nextSlide() {
+            currentSlide = (currentSlide + 1) % totalSlides;
+            updateSlider();
+        }
+
+        function prevSlide() {
+            currentSlide = (currentSlide - 1 + totalSlides) % totalSlides;
+            updateSlider();
+        }
+
+        function startInterval() {
+            slideInterval = setInterval(nextSlide, 5000); // Auto-slide every 5 seconds
+        }
+
+        function resetInterval() {
+            clearInterval(slideInterval);
+            startInterval();
+        }
+
+        // Event listeners
+        nextBtn.addEventListener('click', () => {
+            nextSlide();
+            resetInterval();
+        });
+
+        prevBtn.addEventListener('click', () => {
+            prevSlide();
+            resetInterval();
+        });
+
+        // Pause auto-slide on hover
+        slider.addEventListener('mouseenter', () => clearInterval(slideInterval));
+        slider.addEventListener('mouseleave', startInterval);
+
+        // Initialize
+        updateSlider();
+        startInterval();
+    });
+</script>
 
 <!-- Contact CTA -->
 <section class="py-20 bg-light">

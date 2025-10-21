@@ -4,6 +4,7 @@ namespace App\Http\Controllers;
 
 use App\Models\Banner;
 use App\Models\Collaboration;
+use App\Models\TestimonialCollaborator;
 use Illuminate\Http\Request;
 
 class CollaborationController extends Controller
@@ -17,9 +18,14 @@ class CollaborationController extends Controller
         // Get collaborations
         $collaborations = Collaboration::latest()->get();
 
+        // Get testimonials from collaborators
+        $testimonials = TestimonialCollaborator::latest()
+            ->get();
+
         return view('collaboration', compact(
             'banners',
-            'collaborations'
+            'collaborations',
+            'testimonials'
         ));
     }
 
