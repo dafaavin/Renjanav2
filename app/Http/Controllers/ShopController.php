@@ -20,7 +20,7 @@ class ShopController extends Controller
             'name' => 'Renjana Cashew Store',
             'location' => 'Outlet Resmi Pakuwon Mall',
             'address' => 'Pakuwon Mall, Lantai 2 Unit 2A-15, Jl. Puncak Indah Lontar No. 2, Surabaya, Jawa Timur 60216',
-            'hours' => 'Senin - Jumat: 10:00 - 22:00 WIB, Sabtu - Minggu: 10:00 - 23:00 WIB',
+            'hours' => 'Setiap Hari: 10:00 - 22:00 WIB',
             'phone' => '+62 821-8978-8920',
             'whatsapp' => '+62 821-8978-8920',
             'gallery' => [

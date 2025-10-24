@@ -4,13 +4,14 @@
 
 @section('content')
 <!-- Hero Banner -->
-<section class="relative h-96 flex items-center justify-center bg-gradient-to-r from-renjana-brown to-renjana-gray-orange">
+<section class="relative h-[600px] flex items-center justify-center bg-gradient-to-r from-renjana-brown to-renjana-gray-orange">
+
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
     @if($banners && $banners->banner_file)
-    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover object-center md:object-[50%_30%]">
     @else
-    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover object-center md:object-[50%_30%]">
     @endif
     </div>
     <div class="relative z-10 text-center text-white px-4">
@@ -19,9 +20,9 @@
             Mengenal lebih dekat dengan filosofi, visi misi, dan nilai-nilai yang kami junjung tinggi
         </p>
     </div>
-    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
+    {{-- <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
         <i class="ri-arrow-down-line text-2xl"></i>
-    </div>
+    </div> --}}
 </section>
 
 <!-- Our Story -->

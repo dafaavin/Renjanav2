@@ -4,7 +4,7 @@
 
 @section('content')
 <!-- Banner Contact -->
-<section class="relative h-96 flex items-center justify-center overflow-hidden">
+<section class="relative h-[600px] flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
     @if($banners && $banners->banner_file)
@@ -284,8 +284,8 @@
                     <h4 class="text-xl font-bold mb-2">Instagram</h4>
                     <p class="text-sm mb-4 opacity-90">@renjanacashew</p>
                     <div class="text-xs opacity-75">
-                        <strong>25.8K</strong> Followers<br>
-                        Daily content & stories
+                        <strong>3.5K</strong> Followers<br>
+                        Daily content & product info
                     </div>
                 </div>
             </a>
@@ -295,10 +295,10 @@
                 <div class="bg-black rounded-2xl p-8 text-center text-white hover:scale-105 transition-transform">
                     <i class="ri-tiktok-line text-4xl mb-4"></i>
                     <h4 class="text-xl font-bold mb-2">TikTok</h4>
-                    <p class="text-sm mb-4 opacity-90">@renjanacashew</p>
+                    <p class="text-sm mb-4 opacity-90">@renjana.cashew</p>
                     <div class="text-xs opacity-75">
-                        <strong>18.2K</strong> Followers<br>
-                        Recipe videos & tips
+                        <strong>1.6K</strong> Followers<br>
+                        Content & tips
                     </div>
                 </div>
             </a>

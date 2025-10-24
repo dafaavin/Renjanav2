@@ -4,7 +4,7 @@
 
 @section('content')
 <!-- Banner career -->
-<section class="relative h-96 flex items-center justify-center overflow-hidden">
+<section class="relative h-[600px] flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
     @if($banners && $banners->banner_file)
@@ -16,7 +16,7 @@
 
     <div class="relative z-10 text-center text-white px-4">
         <h1 class="text-5xl md:text-6xl font-bold mb-6">Careers At Renjana</h1>
-        <h2 class="text-2xl md:text-3xl font-semibold mb-4 text-primary-gold">
+        <h2 class="text-2xl md:text-3xl font-semibold mb-4 text-primary-gold ">
             Tumbuh Bersama. Berkarya Bersama
         </h2>
         <p class="text-xl md:text-2xl max-w-2xl mx-auto">

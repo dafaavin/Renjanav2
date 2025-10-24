@@ -39,7 +39,7 @@ class ShopSeeder extends Seeder
                 'shop_logo' => '-',
                 'description' => 'Temukan produk viral dengan harga spesial',
                 'rating' => 4.7,
-                'shop_url' => 'https://shop.tiktok.com/search?q=renjana%20cashew',
+                'shop_url' => 'https://shop.tiktok.com/search?q=renjana.cashew',
             ],
         ];
 

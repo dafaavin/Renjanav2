@@ -4,7 +4,7 @@
 
 @section('content')
 <!-- Banner Produk -->
-<section class="relative h-96 flex items-center justify-center overflow-hidden">
+<section class="relative h-[600px] flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
     @if($banners && $banners->banner_file)
@@ -317,8 +317,8 @@ $bgColor = $loop->odd ? 'bg-white' : 'bg-light';
         const shopUrls = {
             'shopee': 'https://shopee.co.id/search?keyword=renjana+cashew',
             'tokopedia': 'https://www.tokopedia.com/search?st=product&q=renjana+cashew',
-            'tiktokshop': 'https://www.tiktok.com/@renjanacashew',
-            'blibli': 'https://www.blibli.com/search?s=renjana+cashew'
+            'tiktokshop': 'https://www.tiktok.com/@renjana.cashew',
+            'blibli': 'https://www.blibli.com/merchant/renjana-cashew/REC-70219?pickupPointCode=PP-3492370&fbbActivated=false'
         };
 
         if (shopUrls[platform]) {

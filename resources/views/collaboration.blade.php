@@ -2,7 +2,7 @@
 @section('title', 'Kolaborasi - Renjana Cashew')
 @section('content')
 <!-- Banner Kolaborasi -->
-<section class="relative h-96 flex items-center justify-center overflow-hidden">
+<section class="relative h-[600px] flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
     @if($banners && $banners->banner_file)

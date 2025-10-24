@@ -26,8 +26,8 @@
         <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
     </div>
 
-    <div class="relative z-20 text-center text-white px-4">
-        <h1 class="text-5xl md:text-7xl font-bold mb-6">Renjana Cashew</h1>
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 text-center text-white">
+        
         <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
             Kacang Mede Premium dengan Cita Rasa Menawan dan Berkualitas Tinggi
         </p>
@@ -42,9 +42,7 @@
     </div>
 
     <!-- Scroll Indicator -->
-    <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce z-20">
-        <i class="ri-arrow-down-line text-2xl"></i>
-    </div>
+    
 </section>
 
 <!-- Advertisement Modal will be at the bottom of the page -->
@@ -437,54 +435,63 @@
 </section>
 
 <!-- Sertifikasi -->
-<section class="py-20 bg-white">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Sertifikasi</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+<section class="py-24 bg-white">
+    <div class="w-full px-6">
+        <!-- Judul -->
+        <div class="text-center mb-20">
+            <h2 class="text-sm font-semibold text-primary-gold tracking-[0.2em] uppercase mb-3">
+                Sertifikasi
+            </h2>
+            <h3 class="text-4xl md:text-5xl font-extrabold text-secondary-dark-brown mb-6">
                 Sertifikasi & Penghargaan
             </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+            <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8 rounded-full"></div>
+            <p class="text-lg md:text-xl text-secondary-gray-orange max-w-2xl mx-auto leading-relaxed">
                 Produk kami telah tersertifikasi dan memenuhi standar kualitas nasional dan internasional.
             </p>
         </div>
 
-        <div class="grid grid-cols-2 md:grid-cols-4 gap-8">
-            <div class="text-center group">
-                <div class="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:shadow-xl transition-shadow p-2">
+        <!-- Bagian logo, otomatis di tengah -->
+        <div class="flex flex-wrap justify-center items-center gap-10 text-center">
+            <!-- HKI -->
+            <div class="flex flex-col items-center">
+                <div class="w-28 h-28 bg-white rounded-2xl flex items-center justify-center mb-4 shadow-md hover:shadow-xl transition-all p-3">
                     <img src="{{ asset('assets/img/HKI.png') }}" alt="HKI Logo" class="w-full h-full object-contain">
                 </div>
-                <h4 class="font-bold text-secondary-dark-brown mb-2">HKI</h4>
+                <h4 class="text-lg font-bold text-secondary-dark-brown">HKI</h4>
                 <p class="text-secondary-gray-orange text-sm">Memenuhi standar kualitas nasional</p>
             </div>
 
-            <div class="text-center group">
-                <div class="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:shadow-xl transition-shadow p-2">
+            <!-- Halal -->
+            <div class="flex flex-col items-center">
+                <div class="w-28 h-28 bg-white rounded-2xl flex items-center justify-center mb-4 shadow-md hover:shadow-xl transition-all p-3">
                     <img src="{{ asset('assets/img/Halal indonesia logo.jpg') }}" alt="Halal MUI Logo" class="w-full h-full object-contain">
                 </div>
-                <h4 class="font-bold text-secondary-dark-brown mb-2">Halal MUI</h4>
+                <h4 class="text-lg font-bold text-secondary-dark-brown">Halal MUI</h4>
                 <p class="text-secondary-gray-orange text-sm">Tersertifikasi halal dari MUI</p>
             </div>
 
-            <div class="text-center group">
-                <div class="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:shadow-xl transition-shadow p-2">
+            <!-- P-IRT -->
+            <div class="flex flex-col items-center">
+                <div class="w-28 h-28 bg-white rounded-2xl flex items-center justify-center mb-4 shadow-md hover:shadow-xl transition-all p-3">
                     <img src="{{ asset('assets/img/IRT.png') }}" alt="P-IRT Logo" class="w-full h-full object-contain">
                 </div>
-                <h4 class="font-bold text-secondary-dark-brown mb-2">P-IRT</h4>
+                <h4 class="text-lg font-bold text-secondary-dark-brown">P-IRT</h4>
                 <p class="text-secondary-gray-orange text-sm">Sistem manajemen keamanan pangan</p>
             </div>
 
-            <div class="text-center group">
-                <div class="w-24 h-24 bg-white rounded-2xl flex items-center justify-center mx-auto mb-4 shadow-lg group-hover:shadow-xl transition-shadow p-2">
+            {{-- <div class="text-center group">
+                <div class="w-28 h-28 bg-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md group-hover:shadow-xl transition-all duration-300 p-3">
                     <img src="{{ asset('assets/img/BPOM.png') }}" alt="BPOM Logo" class="w-full h-full object-contain">
                 </div>
-                <h4 class="font-bold text-secondary-dark-brown mb-2">BPOM RI</h4>
-                <p class="text-secondary-gray-orange text-sm">Terdaftar di Badan POM RI</p>
-            </div>
+                <h4 class="text-lg font-bold text-secondary-dark-brown mb-1">BPOM RI</h4>
+                <p class="text-secondary-gray-orange text-sm leading-snug">Terdaftar di Badan POM RI</p>
+            </div> --}}
         </div>
     </div>
 </section>
+
+
 
 <!-- FAQ Section -->
 <section id="faq" class="py-20 bg-white">

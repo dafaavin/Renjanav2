@@ -22,8 +22,7 @@ class ContactController extends Controller
                 'name' => 'Kantor Pusat',
                 'icon' => 'ri-building-line',
                 'address' => 'Eastwood EW, 7, RW.15, Citraland, Kec. Sambikerep, Surabaya, Jawa Timur 60217',
-                'hours' => 'Senin - Jumat: 08:00 - 17:00 WIB
-Sabtu, Minggu & Hari Libur: Tutup',
+                'hours' => 'Senin - Jumat: 09:00 - 18:00 WIB',
                 'phone' => '+62 821-8978-8920',
                 'map_url' => 'https://maps.app.goo.gl/Rrzfcwx9ZUHVyAAC8',
                 'whatsapp' => '+62 821-8978-8920',
@@ -35,8 +34,7 @@ Sabtu, Minggu & Hari Libur: Tutup',
                 'address' => 'Pakuwon Mall Surabaya
 Jl. Puncak Indah Lontar No. 2
 Surabaya, Jawa Timur',
-                'hours' => 'Senin - Jumat: 07:00 - 16:00 WIB
-Sabtu: 07:00 - 14:00 WIB',
+                'hours' => 'Setiap Hari: 10:00 - 22:00 WIB',
                 'phone' => '+62 821-8978-8920',
                 'email' => 'Renjanacashew@gmail.com',
                 'map_url' => 'https://maps.app.goo.gl/WQYwQYuv1VHybUUh8',
