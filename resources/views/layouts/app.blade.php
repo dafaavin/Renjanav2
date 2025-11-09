@@ -225,23 +225,10 @@
                         <img src="{{ asset('assets/img/Renjana_Logo.png') }}" alt="Renjana Cashew Logo" class="h-8 w-auto">
                         <span class="text-xl font-bold">Renjana Cashew</span>
                     </div>
-                    <p class="text-gray-300 text-sm mb-4">
-                        Menyajikan kacang mede premium berkualitas tinggi dengan cita rasa yang menawan dan bergizi.
-                    </p>
-                    <div class="flex space-x-4">
-                        <!-- <a href="https://www.facebook.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
-                            <i class="ri-facebook-fill text-xl"></i>
-                        </a> -->
-                        <a href="https://instagram.com/renjanacashew" target="_blank" class="text-gray-300 hover:text-primary-light-gold transition-colors">
-                            <i class="ri-instagram-line text-xl"></i>
-                        </a>
-                        <!-- <a href="https://twitter.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
-                            <i class="ri-twitter-x-line text-xl"></i>
-                        </a> -->
-                        <a href="https://tiktok.com/@renjana.cashew" target="_blank" class="text-gray-300 hover:text-primary-light-gold transition-colors">
-                            <i class="ri-tiktok-line text-xl"></i>
-                        </a>
-                    </div>
+                    <li class="flex items-start">
+                        <i class="ri-map-pin-line mr-2 mt-1"></i>
+                        <span>Pakuwon Mall Surabaya<br>Jl. Puncak Indah Lontar No. 2<br>Surabaya, Jawa Timur</span>
+                    </li>
                 </div>
 
                 <!-- Quick Links -->
@@ -268,10 +255,20 @@
                             <i class="ri-mail-line mr-2"></i>
                             <span>Renjanacashew@gmail.com</span>
                         </li>
-                        <li class="flex items-start">
-                            <i class="ri-map-pin-line mr-2 mt-1"></i>
-                            <span>Pakuwon Mall Surabaya<br>Jl. Puncak Indah Lontar No. 2<br>Surabaya, Jawa Timur</span>
-                        </li>
+                        <div class="flex space-x-4">
+                            <!-- <a href="https://www.facebook.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                                <i class="ri-facebook-fill text-xl"></i>
+                            </a> -->
+                            <a href="https://instagram.com/renjanacashew" target="_blank" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                                <i class="ri-instagram-line text-xl"></i>
+                            </a>
+                            <!-- <a href="https://twitter.com/" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                                <i class="ri-twitter-x-line text-xl"></i>
+                            </a> -->
+                            <a href="https://tiktok.com/@renjana.cashew" target="_blank" class="text-gray-300 hover:text-primary-light-gold transition-colors">
+                                <i class="ri-tiktok-line text-xl"></i>
+                            </a>
+                        </div>
                     </ul>
                 </div>
 

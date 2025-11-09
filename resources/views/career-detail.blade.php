@@ -1,6 +1,6 @@
 @extends('layouts.app')
 
-@section('title', 'Detail Karir - {{ $career->job_title }} - Renjana Cashew')
+@section('title', 'Detail Karir - ' . $career->job_title . ' - Renjana Cashew')
 
 @section('content')
 <!-- Hero Banner untuk Detail Karir -->
@@ -12,7 +12,7 @@
     @else
     <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="Event Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
     @endif
-    </div>
+    
 
     <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
         <div class="mb-8">
@@ -48,10 +48,6 @@
                 <i class="ri-send-plane-line mr-2"></i>
                 Lamar Sekarang
             </button> --}}
-            <button onclick="window.history.back()" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
-                <i class="ri-arrow-left-line mr-2"></i>
-                Kembali
-            </button>
         </div>
     </div>
 </section>
@@ -59,6 +55,10 @@
 <!-- Detail Informasi Posisi -->
 <section class="py-20 bg-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
+        <button onclick="window.history.back()" class="border-2 border-white text-primary-gold px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+            <i class="ri-arrow-left-line mr-2"></i>
+            Kembali ke karir
+        </button>
         <div class="grid grid-cols-1 lg:grid-cols-3 gap-12">
             <!-- Info Singkat -->
             <div class="lg:col-span-1">

@@ -76,7 +76,9 @@
                 </div>
 
                 <div class="space-y-3">
-                    <a href="{{ route('collaboration.detail', $collaboration->id) }}" class="block w-full border-2 border-primary-gold text-primary-gold py-2 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors text-center">
+                    <a href="{{ route('collaboration.detail', $collaboration->id) }}" class="block w-full border-2 border-primary-gold text-primary-gold py-2 rounded-full font-semibold 
+                        hover:bg-[#b5891f] hover:text-white hover:border-[#b5891f] 
+                        transition-all duration-300 ease-in-out text-center">
                         Learn More
                     </a>
                     <a href="{{ route('contact') }}" class="block w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity text-center">

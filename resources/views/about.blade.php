@@ -143,16 +143,16 @@
                                 alt="Founder" class="w-full h-80 object-cover">
                         </div>
                         <div class="text-center mt-6">
-                            <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Timothy Jason</h4>
+                            <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">Timothy Jason L., S.M., M.M.</h4>
                             <p class="text-primary-gold font-semibold">Founder & CEO</p>
                         </div>
                     </div>
                     <div class="md:col-span-2">
                         <div class="prose prose-lg text-secondary-gray-orange">
                             <p class="text-lg leading-relaxed mb-6">
-                                PT Renjana Adika Nusantara hadir dengan melahirkan camilan premium dengan kualitas terbaik dan nilai lokal yang membanggakan. Melalui Renjana, kami menghadirkan kacang mete premium dengan balutan rasa unik dari petani Indonesia. Kami percaya, kualitas bukan hanya soal rasa, tetapi juga tentang perjalanan dan nilai di balik prosesnya. Bagi kami, kualitas lahir dari nilai yang dijunjung, dedikasi, dan cerita di balik setiap langkah pembuatannya.
-                                Di masa mendatang, Renjana tidak berhenti pada cashew saja. Kami akan terus berinovasi menghadirkan beragam pilihan camilan premium lainnya, dengan satu tujuan besar menjadi merek snack premium nomor satu di Indonesia.
-                                #RenjanaUntukIndonesia
+                                <strong class="text-secondary-dark-brown">Timothy Jason L. merupakan CEO muda dari PT. Renjana Adika Nusantara,</strong> perusahaan yang bergerak di bidang Fast Moving Consumer Goods (FMCG) dengan fokus pada produk olahan kacang mete. Selain memimpin perusahaan, Timothy juga aktif sebagai lecturer, speaker, dan content creator.
+                                Dikenal sebagai sosok yang gemar berbagi wawasan seputar bisnis, pengembangan diri, dan networking, serta sering menjadi pembicara di berbagai forum kewirausahaan.
+                                Aktif di berbagai komunitas profesional seperti JCI (Junior Chamber International), APKRINDO, dan TDA (Tangan Di Atas), Timothy terus membangun relasi dan menginspirasi generasi muda untuk berani berwirausaha dan berkembang di dunia bisnis modern.
                                 <!-- Renjana was founded by a graduate student from <strong class="text-primary-gold">Ciputra University</strong> master's degree in management, IBM-IC. Renjana initially emerged as part of fulfilling a business assignment during his undergraduate studies in 2019-2021. -->
                             </p>
                         </div>

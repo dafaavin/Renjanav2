@@ -166,7 +166,7 @@
                                 Petunjuk Arah
                             </a>
                             <a href="https://wa.me/{{ preg_replace('/[^0-9]/', '', $offlineShop['whatsapp']) }}" target="_blank"
-                                class="flex-1 border-2 border-primary-gold text-primary-gold py-4 px-6 rounded-full font-semibold text-center hover:bg-primary-gold hover:text-white transition-colors">
+                                class="flex-1 border-2 border-primary-gold text-primary-gold py-4 px-6 rounded-full font-semibold text-center hover:opacity-70">
                                 <i class="ri-whatsapp-line mr-2"></i>
                                 Chat WhatsApp
                             </a>
@@ -281,7 +281,7 @@
 </section>
 
 <!-- Call to Action -->
-<section class="py-20 bg-secondary-dark-brown text-white">
+<section class="py-20 bg-black text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
         <h2 class="text-3xl md:text-4xl font-bold mb-6">
             Siap Mencoba Kelezatan Renjana Cashew?
@@ -294,7 +294,7 @@
             <a href="{{ route('product') }}" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 Lihat Semua Produk
             </a>
-            <a href="{{ route('contact') }}" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+            <a href="{{ route('contact') }}" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:opacity-70">
                 Hubungi Kami
             </a>
         </div>

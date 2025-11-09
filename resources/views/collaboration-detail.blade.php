@@ -104,7 +104,10 @@
                             <i class="ri-mail-line mr-2"></i>
                             Hubungi Tim Kami
                         </a>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan program {{ urlencode($collaboration->title) }}" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan program {{ urlencode($collaboration->title) }}" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold 
+                            hover:bg-gradient-to-r hover:from-[#d4af37] hover:to-[#f6e27a] 
+                            hover:text-white hover:border-transparent 
+                            transition-all duration-300 ease-in-out">
                             <i class="ri-whatsapp-line mr-2"></i>
                             Chat WhatsApp
                         </a>
