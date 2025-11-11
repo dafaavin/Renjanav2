@@ -70,7 +70,7 @@
 
             <div class="relative">
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/about_us/renjana_story.jpg') }}"
+                    <img src="{{ asset('assets/img/about_us/logo.png') }}"
                         alt="Renjana Factory" class="w-full h-96 object-cover">
                 </div>
                 <div class="absolute -bottom-6 -right-6 w-32 h-32 bg-light rounded-2xl flex items-center justify-center shadow-lg">
@@ -95,31 +95,93 @@
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
-            <div>
-                <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}"
-                        alt="Cashew Production" class="w-full h-96 object-cover">
+        <!-- Image Gallery Grid -->
+        <div class="space-y-6 mb-12">
+            <!-- Baris 1 - 2 Gambar Landscape -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-1.jpg') }}"
+                        alt="Renjana Gallery 1"
+                        class="w-full h-80 object-cover">
                 </div>
-
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-2.jpg') }}"
+                        alt="Renjana Gallery 2"
+                        class="w-full h-80 object-cover">
+                </div>
             </div>
-            <div>
-                <div class="prose prose-lg text-secondary-gray-orange">
-                    <p class="text-lg leading-relaxed mb-6">
-                        Our product is roasted cashew nuts coated with premium flour and flavored with various unique flavors. We use whole cashew nuts as the main ingredient of our product.
-                    </p>
-                    <p class="text-lg leading-relaxed mb-6">
-                        Our Flavored Roasted Coated Cashew Nuts are presented differently and uniquely compared to our competitors, bigger size of nuts from Indonesia, crunchy texture, and specially crafted flavors.
-                    </p>
-                    <p class="text-lg leading-relaxed mb-6">
-                        The cashew nuts are accumulated fairly and carefully by Indonesian farmers. We use <strong class="text-primary-gold">"Renjana"</strong> as our brand name, Renjana(/ren·ja·na/n) = rasa hati yang kuat (rindu, cinta kasih, berahi, dan sebagainya) = a strong affection (refers to longing, love, or lust); passion.
-                    </p>
-                    <p class="text-lg leading-relaxed">
-                        Renjana describes the passion of our local farmers to grow the cashew carefully to be loved and attract the international market's heart.
-                    </p>
+
+            <!-- Baris 2 - 3 Gambar Portrait -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-3.jpg') }}"
+                        alt="Renjana Gallery 3"
+                        class="w-full h-96 object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-4jpg.jpg') }}"
+                        alt="Renjana Gallery 4"
+                        class="w-full h-96 object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-5jpg.jpg') }}"
+                        alt="Renjana Gallery 5"
+                        class="w-full h-96 object-cover">
+                </div>
+            </div>
+
+            <!-- Baris 3 - 2 Gambar Landscape -->
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-6jpg.jpg') }}"
+                        alt="Renjana Gallery 6"
+                        class="w-full h-80 object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-7jpg.jpg') }}"
+                        alt="Renjana Gallery 7"
+                        class="w-full h-80 object-cover">
+                </div>
+            </div>
+
+            <!-- Baris 4 - 3 Gambar Portrait -->
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-8jpg.jpg') }}"
+                        alt="Renjana Gallery 8"
+                        class="w-full h-96 object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-9jpg.jpg') }}"
+                        alt="Renjana Gallery 9"
+                        class="w-full h-96 object-cover">
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-lg">
+                    <img src="{{ asset('assets/img/about_us/pb/pb-10.jpg') }}"
+                        alt="Renjana Gallery 10"
+                        class="w-full h-96 object-cover">
                 </div>
             </div>
         </div>
+
+        <!-- Text Content -->
+        <div class="max-w-4xl mx-auto">
+            <div class="prose prose-lg text-secondary-gray-orange">
+                <p class="text-lg leading-relaxed mb-6">
+                    Our product is roasted cashew nuts coated with premium flour and flavored with various unique flavors. We use whole cashew nuts as the main ingredient of our product.
+                </p>
+                <p class="text-lg leading-relaxed mb-6">
+                    Our Flavored Roasted Coated Cashew Nuts are presented differently and uniquely compared to our competitors, bigger size of nuts from Indonesia, crunchy texture, and specially crafted flavors.
+                </p>
+                <p class="text-lg leading-relaxed mb-6">
+                    The cashew nuts are accumulated fairly and carefully by Indonesian farmers. We use <strong class="text-primary-gold">"Renjana"</strong> as our brand name, Renjana(/ren·ja·na/n) = rasa hati yang kuat (rindu, cinta kasih, berahi, dan sebagainya) = a strong affection (refers to longing, love, or lust); passion.
+                </p>
+                <p class="text-lg leading-relaxed">
+                    Renjana describes the passion of our local farmers to grow the cashew carefully to be loved and attract the international market's heart.
+                </p>
+            </div>
+        </div>
+
     </div>
 </section>
 
@@ -416,85 +478,85 @@
 <!-- Our Values -->
 <section class="py-20 bg-white">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-16">
-        <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Values</h2>
-        <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-          Value External
-        </h3>
-        <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
-      </div>
-  
-      <!-- Values Grid -->
-      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
-        <!-- Value Item -->
-        <div class="text-center px-4">
-          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
-               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Best Services</h5>
-          <p class="text-secondary-gray-orange leading-relaxed">
-            Provide a satisfying service experience and always oriented to customer needs with high standards.
-          </p>
+        <div class="text-center mb-16">
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Our Values</h2>
+            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
+                Value External
+            </h3>
+            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-  
-        <div class="text-center px-4">
-          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
-               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Responsive</h5>
-          <p class="text-secondary-gray-orange leading-relaxed">
-            Quickly respond to every customer problem and need with a deft attitude and the right solution.
-          </p>
+
+        <!-- Values Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-12">
+            <!-- Value Item -->
+            <div class="text-center px-4">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+                    style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Best Services</h5>
+                <p class="text-secondary-gray-orange leading-relaxed">
+                    Provide a satisfying service experience and always oriented to customer needs with high standards.
+                </p>
+            </div>
+
+            <div class="text-center px-4">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+                    style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Responsive</h5>
+                <p class="text-secondary-gray-orange leading-relaxed">
+                    Quickly respond to every customer problem and need with a deft attitude and the right solution.
+                </p>
+            </div>
+
+            <div class="text-center px-4">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+                    style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Integrity and Trust</h5>
+                <p class="text-secondary-gray-orange leading-relaxed">
+                    Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.
+                </p>
+            </div>
+
+            <div class="text-center px-4">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+                    style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Empathy</h5>
+                <p class="text-secondary-gray-orange leading-relaxed">
+                    Prioritizing empathy and collaboration to build strong customer relationships.
+                </p>
+            </div>
+
+            <div class="text-center px-4 sm:col-span-2 lg:col-span-1 mx-auto">
+                <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
+                    style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
+                    <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
+                        <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                    </svg>
+                </div>
+                <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Impact</h5>
+                <p class="text-secondary-gray-orange leading-relaxed">
+                    Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.
+                </p>
+            </div>
         </div>
-  
-        <div class="text-center px-4">
-          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
-               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Integrity and Trust</h5>
-          <p class="text-secondary-gray-orange leading-relaxed">
-            Maintaining integrity by always conducting business in an honest, open, and trustworthy manner.
-          </p>
-        </div>
-  
-        <div class="text-center px-4">
-          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
-               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Empathy</h5>
-          <p class="text-secondary-gray-orange leading-relaxed">
-            Prioritizing empathy and collaboration to build strong customer relationships.
-          </p>
-        </div>
-  
-        <div class="text-center px-4 sm:col-span-2 lg:col-span-1 mx-auto">
-          <div class="w-12 h-12 mx-auto mb-4 rounded-full flex items-center justify-center"
-               style="background: linear-gradient(135deg, #BF902D 0%, #D4AF37 100%);">
-            <svg class="w-6 h-6 text-white" fill="currentColor" viewBox="0 0 24 24">
-              <path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h5 class="text-lg font-bold text-secondary-dark-brown mb-3">Impact</h5>
-          <p class="text-secondary-gray-orange leading-relaxed">
-            Creating solutions that benefit both parties and ensure sustainable cooperation for the long term.
-          </p>
-        </div>
-      </div>
     </div>
-  </section>
-  
+</section>
+
 
 <!-- Our Strength -->
 <section class="py-20 bg-white">

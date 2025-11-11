@@ -29,8 +29,8 @@ class CampaignsTable
                     ->openUrlInNewTab(),
                 TextColumn::make('type')
                     ->searchable(),
-                TextColumn::make('status')
-                    ->searchable(),
+                // TextColumn::make('status')
+                //     ->searchable(),
                 TextColumn::make('created_at')
                     ->dateTime()
                     ->sortable()

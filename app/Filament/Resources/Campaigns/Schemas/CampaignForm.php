@@ -34,13 +34,13 @@ class CampaignForm
                         'promo' => 'Promo',
                         'event' => 'Event',
                     ]),
-                \Filament\Forms\Components\Select::make('status')
-                    ->required()
-                    ->options([
-                        'active' => 'Active',
-                        'inactive' => 'Inactive',
-                        'upcoming' => 'Upcoming',
-                    ]),
+                // \Filament\Forms\Components\Select::make('status')
+                //     ->required()
+                //     ->options([
+                //         'active' => 'Active',
+                //         'inactive' => 'Inactive',
+                //         'upcoming' => 'Upcoming',
+                //     ]),
             ]);
     }
 }

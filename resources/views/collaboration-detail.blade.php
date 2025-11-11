@@ -46,10 +46,10 @@
 
             @if($collaboration->image)
             <!-- Hero Image -->
-            <div class="w-full h-64 md:h-96 overflow-hidden">
+            <div class="w-full flex justify-center py-8">
                 <img src="{{ asset('storage/' . $collaboration->image) }}"
                     alt="{{ $collaboration->title }}"
-                    class="w-full h-full object-cover">
+                    class="max-w-full h-auto rounded-lg">
             </div>
             @endif
 
@@ -142,10 +142,10 @@ $relatedCollaborations = App\Models\Collaboration::where('id', '!=', $collaborat
             <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
 
                 @if($related->image)
-                <div class="mb-4">
+                <div class="mb-4 flex justify-center">
                     <img src="{{ asset('storage/' . $related->image) }}"
                         alt="{{ $related->title }}"
-                        class="w-full h-48 object-cover rounded-lg">
+                        class="max-w-full h-auto rounded-lg">
                 </div>
                 @endif
 

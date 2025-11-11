@@ -13,43 +13,20 @@ class EventController extends Controller
         $banners = Banner::where('banner_key', 'campaign')
             ->first();
 
-        // Get active events
-        $activeEvents = Campaign::active()
-            ->event()
+        // Get all events
+        $events = Campaign::event()
             ->latest()
             ->get();
 
-        // Get upcoming events
-        $upcomingEvents = Campaign::upcoming()
-            ->event()
-            ->latest()
-            ->get();
-
-        // Get past/inactive events
-        $pastEvents = Campaign::inactive()
-            ->event()
-            ->latest()
-            ->get();
-
-        // Get active promos
-        $activePromos = Campaign::active()
-            ->promo()
-            ->latest()
-            ->get();
-
-        // Get upcoming promos
-        $upcomingPromos = Campaign::upcoming()
-            ->promo()
+        // Get all promos
+        $promos = Campaign::promo()
             ->latest()
             ->get();
 
         return view('event', compact(
             'banners',
-            'activeEvents',
-            'upcomingEvents',
-            'pastEvents',
-            'activePromos',
-            'upcomingPromos'
+            'events',
+            'promos'
         ));
     }
 }

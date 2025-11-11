@@ -41,27 +41,26 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        <!-- Event yang Sedang Berlangsung -->
+        <!-- Events -->
         <div class="mb-16">
-            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Event yang Sedang Berlangsung</h4>
+            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Events</h4>
 
             <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                @forelse($activeEvents as $event)
-                <!-- Event Berlangsung -->
+                @forelse($events as $event)
+                <!-- Event -->
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
                     <div class="relative">
                         <img src="{{ asset('storage/' . $event->placeholder) }}"
-                            alt="{{ $event->title }}" class="w-full h-48 object-cover">
+                            alt="{{ $event->title }}" class="w-full h-auto">
+                        @if($event->status == 'active')
                         <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-pulse">
                             LIVE NOW
                         </div>
-                        <!-- <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
-                            <i class="ri-time-line mr-1"></i>
-                            @php
-                            $daysLeft = max(0, now()->diffInDays($event->end_date));
-                            @endphp
-                            {{ $daysLeft }} hari tersisa
-                        </div> -->
+                        @elseif($event->status == 'upcoming')
+                        <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                            UPCOMING
+                        </div>
+                        @endif
                     </div>
                     <div class="p-6">
                         <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h5>
@@ -79,16 +78,11 @@
                                 <span>{{ Str::contains($event->description, 'lokasi:') ? Str::of($event->description)->after('lokasi:')->before('.')->trim() : 'Jakarta' }}</span>
                             </div>
                         </div>
-
-                        <!-- <button onclick="openEventModal('event{{ $event->id }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                            <i class="ri-file-pdf-line mr-2"></i>
-                            Lihat Detail
-                        </button> -->
                     </div>
                 </div>
                 @empty
                 <div class="col-span-3 text-center py-8">
-                    <p class="text-secondary-gray-orange text-lg">Tidak ada event yang sedang berlangsung saat ini.</p>
+                    <p class="text-secondary-gray-orange text-lg">Tidak ada event saat ini.</p>
                 </div>
                 @endforelse
             </div>
@@ -97,97 +91,35 @@
     </div>
 </section>
 
-<!-- Jadwal Event -->
-<section class="py-20 bg-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Jadwal Event</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Event Akan Mendatang
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
-        </div>
-        <div class="space-y-8">
-            @forelse($upcomingEvents as $event)
-            <!-- Upcoming Event -->
-            <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                <div class="md:flex">
-                    <div class="md:w-1/3">
-                        <img src="{{ asset('storage/' . $event->placeholder) }}"
-                            alt="{{ $event->title }}" class="w-full h-48 md:h-full object-cover">
-                    </div>
-                    <div class="md:w-2/3 p-8">
-                        <div class="flex items-center mb-4">
-                            <span class="bg-blue-100 text-blue-800 px-3 py-1 rounded-full text-sm font-medium mr-3">
-                                Upcoming Event
-                            </span>
-                            <span class="text-sm text-secondary-gray-orange">
-                                <i class="ri-map-pin-line mr-1"></i>
-                                {{ Str::contains($event->description, 'lokasi:') ? Str::of($event->description)->after('lokasi:')->before('.')->trim() : 'Jakarta' }}
-                            </span>
-                        </div>
 
-                        <h4 class="text-2xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h4>
-                        <p class="text-secondary-gray-orange mb-6">
-                            {{ Str::limit($event->description, 150) }}
-                        </p>
-
-                        <div class="grid grid-cols-1 md:grid-cols-3 gap-4 mb-6">
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-calendar-line text-primary-gold mr-2"></i>
-                                <span>{{ $event->start_date->format('d M') }} - {{ $event->end_date->format('d M Y') }}</span>
-                            </div>
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-time-line text-primary-gold mr-2"></i>
-                                <span>{{ Str::contains($event->description, 'waktu:') ? Str::of($event->description)->after('waktu:')->before(';')->trim() : '10:00 - 22:00 WIB' }}</span>
-                            </div>
-                            <div class="flex items-center text-secondary-gray-orange">
-                                <i class="ri-map-pin-line text-primary-gold mr-2"></i>
-                                <span>{{ Str::contains($event->description, 'tempat:') ? Str::of($event->description)->after('tempat:')->before(';')->trim() : 'Jakarta' }}</span>
-                            </div>
-                        </div>
-
-                        <!-- <div class="flex flex-col sm:flex-row gap-3">
-                            <button class="bg-gradient-gold text-white px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
-                                Daftar Sekarang
-                            </button>
-                            <button onclick="openEventModal('event{{ $event->id }}')" class="border-2 border-primary-gold text-primary-gold px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
-                                Detail Event
-                            </button>
-                        </div> -->
-                    </div>
-                </div>
-            </div>
-            @empty
-            <div class="text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Tidak ada event yang akan datang saat ini.</p>
-            </div>
-            @endforelse
-        </div>
-    </div>
-</section>
 
 <!-- Promo Bulan Ini -->
 <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Promo Aktif</h2>
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Promo</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Promo Bulan Ini
+                Promos
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
 
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            @forelse($activePromos as $promo)
+            @forelse($promos as $promo)
             <!-- Promo -->
             <div class="bg-light rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
                 <div class="relative">
                     <img src="{{ asset('storage/' . $promo->placeholder) }}"
-                        alt="{{ $promo->title }}" class="w-full h-48 object-cover">
+                        alt="{{ $promo->title }}" class="w-full h-auto">
+                    <!-- @if($promo->status == 'active')
                     <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         AKTIF
                     </div>
+                    @elseif($promo->status == 'upcoming')
+                    <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                        SEGERA HADIR
+                    </div>
+                    @endif -->
                     @if(Str::contains(strtolower($promo->title), 'off') || Str::contains(strtolower($promo->description), 'diskon'))
                     <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         {{ Str::contains(strtolower($promo->title), '%') ? Str::of($promo->title)->match('/\d+\%/')->first() : '10% OFF' }}
@@ -210,95 +142,18 @@
                         </span>
                         @endif
                     </div>
-                    <!-- <div class="border-t pt-4">
-                        <div class="flex justify-between items-center">
-                            <span class="text-sm text-secondary-gray-orange">Sisa waktu:</span>
-                            @php
-                            $daysLeft = max(0, now()->diffInDays($promo->end_date));
-                            @endphp
-                            <span class="text-lg font-bold text-red-600">{{ $daysLeft }} hari</span>
-                        </div>
-                    </div> -->
                 </div>
             </div>
             @empty
             <div class="col-span-3 text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Tidak ada promo aktif saat ini.</p>
+                <p class="text-secondary-gray-orange text-lg">Tidak ada promo saat ini.</p>
             </div>
             @endforelse
         </div>
     </div>
 </section>
 
-<!-- Promo Akan Datang -->
-<section class="py-20 bg-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Promo Mendatang</h2>
-            <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Promo yang Akan Datang
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
-        </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-            @forelse($upcomingPromos as $promo)
-            <!-- Promo -->
-            <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
-                <div class="relative">
-                    <img src="{{ asset('storage/' . $promo->placeholder) }}"
-                        alt="{{ $promo->title }}" class="w-full h-48 object-cover">
-                    <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        SEGERA HADIR
-                    </div>
-                    @if(Str::contains(strtolower($promo->title), 'off') || Str::contains(strtolower($promo->description), 'diskon'))
-                    <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
-                        {{ Str::contains(strtolower($promo->title), '%') ? Str::of($promo->title)->match('/\d+\%/')->first() : '10% OFF' }}
-                    </div>
-                    @endif
-                    <!-- <div class="absolute bottom-4 right-4 bg-black bg-opacity-75 text-white px-2 py-1 rounded text-xs">
-                        <i class="ri-time-line mr-1"></i>
-                        @php
-                        $daysToStart = max(0, now()->diffInDays($promo->start_date));
-                        @endphp
-                        {{ $daysToStart }} hari lagi
-                    </div> -->
-                </div>
-                <div class="p-6">
-                    <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $promo->title }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">
-                        {{ Str::limit($promo->description, 100) }}
-                    </p>
-                    <div class="flex justify-between items-center mb-4">
-                        <span class="text-sm text-secondary-gray-orange">
-                            <i class="ri-calendar-line mr-1"></i>Mulai: {{ $promo->start_date->format('d M Y') }}
-                        </span>
-                        @if(Str::contains(strtolower($promo->description), 'min') || Str::contains(strtolower($promo->description), 'minimum'))
-                        <span class="bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
-                            Min. {{ Str::of($promo->description)->match('/min[.\s]*[\w\s\d]+/i')->first() ?? 'Pembelian' }}
-                        </span>
-                        @endif
-                    </div>
-                    <div class="border-t pt-4">
-                        <div class="flex justify-between items-center">
-                            <span class="text-xs text-secondary-gray-orange">
-                                <i class="ri-alarm-line mr-1"></i>Berlaku: {{ $promo->start_date->format('d M') }} - {{ $promo->end_date->format('d M Y') }}
-                            </span>
-                            <span class="text-xs text-secondary-gray-orange">
-                                <i class="ri-store-2-line mr-1"></i>{{ Str::contains($promo->description, 'lokasi:') ? Str::of($promo->description)->after('lokasi:')->before('.')->trim() : 'Semua Outlet' }}
-                            </span>
-                        </div>
-                    </div>
-                </div>
-            </div>
-            @empty
-            <div class="col-span-3 text-center py-8">
-                <p class="text-secondary-gray-orange text-lg">Tidak ada promo mendatang saat ini.</p>
-            </div>
-            @endforelse
-        </div>
-    </div>
-</section>
 
 <!-- Partner & Kolaborasi Logo Section dengan Animasi -->
 <section class="py-20 bg-light">

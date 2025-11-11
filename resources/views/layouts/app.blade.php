@@ -107,9 +107,37 @@
             transform: scale(1.1);
         }
 
+        /* Shop Floating Button Animation */
+        @keyframes shop-pulse {
+
+            0%,
+            100% {
+                transform: scale(1);
+            }
+
+            50% {
+                transform: scale(1.05);
+            }
+        }
+
+        .shop-btn {
+            animation: shop-pulse 2s infinite;
+        }
+
+        .shop-btn:hover {
+            animation: none;
+            transform: scale(1.1);
+        }
+
         /* Responsive positioning for mobile */
         @media (max-width: 768px) {
             .whatsapp-btn {
+                bottom: 8rem;
+                right: 1rem;
+                padding: 0.75rem;
+            }
+
+            .shop-btn {
                 bottom: 5rem;
                 right: 1rem;
                 padding: 0.75rem;
@@ -305,9 +333,16 @@
     <!-- WhatsApp Floating Button -->
     <a href="https://wa.me/6282189788920?text=Halo%20Renjana%20Cashew!%20Saya%20tertarik%20dengan%20produk%20kacang%20mede%20Anda."
         target="_blank"
-        class="whatsapp-btn fixed bottom-20 right-6 bg-green-500 hover:bg-green-600 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 z-50"
+        class="whatsapp-btn fixed bottom-36 right-6 bg-green-500 hover:bg-green-600 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 z-50"
         title="Chat WhatsApp">
         <i class="ri-whatsapp-line text-2xl"></i>
+    </a>
+
+    <!-- Shop Floating Button -->
+    <a href="{{ route('shop') }}"
+        class="shop-btn fixed bottom-20 right-6 bg-gradient-gold hover:opacity-90 text-white p-3 rounded-full shadow-lg hover:shadow-xl transition-all duration-300 z-50"
+        title="Belanja Sekarang">
+        <i class="ri-shopping-bag-3-line text-2xl"></i>
     </a>
 
     <!-- Back to Top Button -->

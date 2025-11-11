@@ -30,11 +30,11 @@ class HomeController extends Controller
         // Get FAQs of all types
         $faqs = Faq::all();
 
-        // Get active promos (limit to 1)
-        $activePromo = Campaign::active()->promo()->latest()->first();
+        // Get latest events (limit to 3)
+        $events = Campaign::event()->latest()->take(3)->get();
 
-        // Get upcoming event (limit to 1)
-        $upcomingEvent = Campaign::upcoming()->event()->latest()->first();
+        // Get latest promos (limit to 3)
+        $promos = Campaign::promo()->latest()->take(3)->get();
 
         // Get the latest ad
         $latestAd = Ad::inRandomOrder()->first();
@@ -44,8 +44,8 @@ class HomeController extends Controller
             'featuredProducts',
             'testimonials',
             'faqs',
-            'activePromo',
-            'upcomingEvent',
+            'events',
+            'promos',
             'latestAd'
         ));
     }

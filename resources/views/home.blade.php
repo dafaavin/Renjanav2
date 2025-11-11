@@ -27,7 +27,7 @@
     </div>
 
     <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 text-center text-white">
-        
+
         <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
             Kacang Mede Premium dengan Cita Rasa Menawan dan Berkualitas Tinggi
         </p>
@@ -42,7 +42,7 @@
     </div>
 
     <!-- Scroll Indicator -->
-    
+
 </section>
 
 <!-- Advertisement Modal will be at the bottom of the page -->
@@ -105,55 +105,107 @@
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-5 gap-8">
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mb-6">
-                    <i class="ri-map-pin-line text-2xl text-white"></i>
+        <!-- Grid Layout dengan Gambar -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center mb-16">
+            <!-- Gambar Kiri -->
+            <div class="relative flex justify-center">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl max-w-md w-full">
+                    <img src="{{ asset('assets/img/home/wcu-1.jpg') }}"
+                        alt="Renjana Quality" class="w-full h-auto">
                 </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Sourced from the finest</h4>
-                <p class="text-secondary-gray-orange">
-                    whole cashew nuts in Kendari, Sulawesi dengan kualitas terbaik dan seleksi ketat
-                </p>
+                <div class="absolute -bottom-6 -right-2 w-24 h-24 bg-primary-gold rounded-full flex items-center justify-center">
+                    <i class="ri-star-fill text-3xl text-white"></i>
+                </div>
             </div>
 
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mb-6">
-                    <i class="ri-fire-line text-2xl text-white"></i>
+            <!-- Cards Kanan (3 poin pertama) -->
+            <div class="grid grid-cols-1 gap-6">
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-start">
+                        <div class="w-14 h-14 bg-gradient-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="ri-map-pin-line text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-secondary-dark-brown mb-2">Sourced from the finest</h4>
+                            <p class="text-secondary-gray-orange text-sm">
+                                whole cashew nuts in Kendari, Sulawesi dengan kualitas terbaik dan seleksi ketat
+                            </p>
+                        </div>
+                    </div>
                 </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">We Bake, Not Fried</h4>
-                <p class="text-secondary-gray-orange">
-                    Proses pemanggangan untuk hasil yang lebih sehat dan renyah tanpa minyak berlebih
-                </p>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-start">
+                        <div class="w-14 h-14 bg-gradient-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="ri-fire-line text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-secondary-dark-brown mb-2">We Bake, Not Fried</h4>
+                            <p class="text-secondary-gray-orange text-sm">
+                                Proses pemanggangan untuk hasil yang lebih sehat dan renyah tanpa minyak berlebih
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-start">
+                        <div class="w-14 h-14 bg-gradient-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="ri-palette-line text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-secondary-dark-brown mb-2">Various Unique Flavors</h4>
+                            <p class="text-secondary-gray-orange text-sm">
+                                Berbagai varian rasa unik dan inovatif yang tidak akan Anda temukan di tempat lain
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Grid Layout Terbalik dengan Gambar Kedua -->
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 items-center">
+            <!-- Cards Kiri (2 poin terakhir) -->
+            <div class="grid grid-cols-1 gap-6 lg:order-1 order-2">
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-start">
+                        <div class="w-14 h-14 bg-gradient-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="ri-heart-3-line text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-secondary-dark-brown mb-2">Made with Love</h4>
+                            <p class="text-secondary-gray-orange text-sm">
+                                All homemade with love and care, diproduksi dengan penuh perhatian dan kasih sayang
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white rounded-xl p-6 shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="flex items-start">
+                        <div class="w-14 h-14 bg-gradient-gold rounded-full flex items-center justify-center mr-4 flex-shrink-0">
+                            <i class="ri-time-line text-2xl text-white"></i>
+                        </div>
+                        <div>
+                            <h4 class="text-lg font-bold text-secondary-dark-brown mb-2">Long Shelf Life</h4>
+                            <p class="text-secondary-gray-orange text-sm">
+                                Daya tahan yang lama dengan kemasan berkualitas untuk menjaga kesegaran produk
+                            </p>
+                        </div>
+                    </div>
+                </div>
             </div>
 
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mb-6">
-                    <i class="ri-palette-line text-2xl text-white"></i>
+            <!-- Gambar Kanan -->
+            <div class="relative lg:order-2 order-1 flex justify-center">
+                <div class="relative rounded-2xl overflow-hidden shadow-2xl max-w-md w-full">
+                    <img src="{{ asset('assets/img/home/wcu-2.jpg') }}"
+                        alt="Renjana Production" class="w-full h-auto">
                 </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Various Unique Flavors</h4>
-                <p class="text-secondary-gray-orange">
-                    Berbagai varian rasa unik dan inovatif yang tidak akan Anda temukan di tempat lain
-                </p>
-            </div>
-
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mb-6">
-                    <i class="ri-heart-3-line text-2xl text-white"></i>
+                <div class="absolute -bottom-6 -left-2 w-24 h-24 bg-primary-gold rounded-full flex items-center justify-center">
+                    <i class="ri-award-fill text-3xl text-white"></i>
                 </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Made with Love</h4>
-                <p class="text-secondary-gray-orange">
-                    All homemade with love and care, diproduksi dengan penuh perhatian dan kasih sayang
-                </p>
-            </div>
-
-            <div class="bg-white rounded-xl p-8 shadow-lg hover:shadow-xl transition-shadow">
-                <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mb-6">
-                    <i class="ri-time-line text-2xl text-white"></i>
-                </div>
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-4">Long Shelf Life</h4>
-                <p class="text-secondary-gray-orange">
-                    Daya tahan yang lama dengan kemasan berkualitas untuk menjaga kesegaran produk
-                </p>
             </div>
         </div>
     </div>
@@ -177,7 +229,7 @@
             <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow group">
                 <div class="relative overflow-hidden">
                     <img src="{{ asset('storage/' . $product->image) }}"
-                        alt="{{ $product->product_name }}" class="w-full h-64 object-cover group-hover:scale-105 transition-transform duration-300">
+                        alt="{{ $product->product_name }}" class="w-full h-auto transition-transform duration-300">
                     @if($product->category)
                     <div class="absolute top-4 left-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
                         {{ ucfirst(str_replace('-', ' ', $product->category->category_name)) }}
@@ -215,76 +267,112 @@
     </div>
 </section>
 
-<!-- Promo & Event Bulan Ini -->
+<!-- Events & Promos -->
 <section class="py-20 bg-light">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-16">
-            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Promo & Event</h2>
+            <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Events & Promos</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Promo & Event Bulan Ini
+                Events & Promos Terbaru
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
-            <!-- Promo Card -->
-            @if($activePromo)
-            <div class="bg-white rounded-xl p-8 shadow-lg">
-                <div class="flex items-center mb-6">
-                    <div class="w-12 h-12 bg-green-100 rounded-full flex items-center justify-center mr-4">
-                        <i class="ri-percent-line text-xl text-green-600"></i>
+        <!-- Events -->
+        @if($events->count() > 0)
+        <div class="mb-16">
+            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Events</h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                @foreach($events as $event)
+                <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
+                    <div class="relative">
+                        <img src="{{ asset('storage/' . $event->placeholder) }}"
+                            alt="{{ $event->title }}" class="w-full h-auto">
+                        @if($event->status == 'active')
+                        <div class="absolute top-4 left-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold animate-pulse">
+                            LIVE NOW
+                        </div>
+                        @elseif($event->status == 'upcoming')
+                        <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                            UPCOMING
+                        </div>
+                        @endif
                     </div>
-                    <div>
-                        <h4 class="text-xl font-bold text-secondary-dark-brown">{{ $activePromo->title }}</h4>
-                        <span class="bg-green-100 text-green-800 px-2 py-1 rounded-full text-sm font-medium">Aktif</span>
+                    <div class="p-6">
+                        <h5 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $event->title }}</h5>
+                        <p class="text-secondary-gray-orange text-sm mb-4">
+                            {{ Str::limit($event->description, 100) }}
+                        </p>
+                        <div class="space-y-2 text-sm text-secondary-gray-orange mb-4">
+                            <div class="flex items-center">
+                                <i class="ri-calendar-line text-primary-gold mr-2"></i>
+                                <span>{{ $event->start_date->format('d M') }} - {{ $event->end_date->format('d M Y') }}</span>
+                            </div>
+                            <div class="flex items-center">
+                                <i class="ri-map-pin-line text-primary-gold mr-2"></i>
+                                <span>{{ Str::contains($event->description, 'lokasi:') ? Str::of($event->description)->after('lokasi:')->before('.')->trim() : 'Jakarta' }}</span>
+                            </div>
+                        </div>
                     </div>
                 </div>
-                <p class="text-secondary-gray-orange mb-4">
-                    {{ Str::limit($activePromo->description, 100) }}
-                </p>
-                <div class="flex justify-between items-center">
-                    <span class="text-sm text-secondary-gray-orange">
-                        Valid: {{ $activePromo->start_date->format('d M') }}-{{ $activePromo->end_date->format('d M Y') }}
-                    </span>
-                    <a href="{{ route('event') }}" class="text-primary-gold font-semibold hover:text-primary-light-gold">
-                        Selengkapnya →
-                    </a>
-                </div>
+                @endforeach
             </div>
-            @endif
-
-            <!-- Event Card -->
-            @if($upcomingEvent)
-            <div class="bg-white rounded-xl p-8 shadow-lg">
-                <div class="flex items-center mb-6">
-                    <div class="w-12 h-12 bg-blue-100 rounded-full flex items-center justify-center mr-4">
-                        <i class="ri-calendar-event-line text-xl text-blue-600"></i>
-                    </div>
-                    <div>
-                        <h4 class="text-xl font-bold text-secondary-dark-brown">{{ $upcomingEvent->title }}</h4>
-                        <span class="bg-blue-100 text-blue-800 px-2 py-1 rounded-full text-sm font-medium">Akan Datang</span>
-                    </div>
-                </div>
-                <p class="text-secondary-gray-orange mb-4">
-                    {{ Str::limit($upcomingEvent->description, 100) }}
-                </p>
-                <div class="flex justify-between items-center">
-                    <span class="text-sm text-secondary-gray-orange">
-                        {{ $upcomingEvent->start_date->format('d') }}-{{ $upcomingEvent->end_date->format('d M Y') }}
-                    </span>
-                    <a href="{{ route('event') }}" class="text-primary-gold font-semibold hover:text-primary-light-gold">
-                        Selengkapnya →
-                    </a>
-                </div>
-            </div>
-            @endif
-
-            @if(!$activePromo && !$upcomingEvent)
-            <div class="col-span-2 text-center py-8 flex items-center justify-center">
-                <p class="text-secondary-gray-orange text-lg">Belum ada Promo & Event yang tersedia.</p>
-            </div>
-            @endif
         </div>
+        @endif
+
+        <!-- Promos -->
+        @if($promos->count() > 0)
+        <div class="mb-16">
+            <h4 class="text-2xl font-bold text-secondary-dark-brown mb-8 text-center">Promos</h4>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                @foreach($promos as $promo)
+                <div class="bg-white rounded-xl overflow-hidden shadow-lg hover:shadow-xl transition-shadow">
+                    <div class="relative">
+                        <img src="{{ asset('storage/' . $promo->placeholder) }}"
+                            alt="{{ $promo->title }}" class="w-full h-auto">
+                        @if($promo->status == 'active')
+                        <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                            AKTIF
+                        </div>
+                        @elseif($promo->status == 'upcoming')
+                        <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                            SEGERA HADIR
+                        </div>
+                        @endif
+                        @if(Str::contains(strtolower($promo->title), 'off') || Str::contains(strtolower($promo->description), 'diskon'))
+                        <div class="absolute top-4 right-4 bg-red-500 text-white px-3 py-1 rounded-full text-sm font-bold">
+                            {{ Str::contains(strtolower($promo->title), '%') ? Str::of($promo->title)->match('/\d+\%/')->first() : '10% OFF' }}
+                        </div>
+                        @endif
+                    </div>
+                    <div class="p-6">
+                        <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">{{ $promo->title }}</h4>
+                        <p class="text-secondary-gray-orange mb-4">
+                            {{ Str::limit($promo->description, 100) }}
+                        </p>
+                        <div class="flex justify-between items-center mb-4">
+                            <span class="text-sm text-secondary-gray-orange">
+                                <i class="ri-calendar-line mr-1"></i>
+                                {{ $promo->start_date->format('d M') }} - {{ $promo->end_date->format('d M Y') }}
+                            </span>
+                            @if(Str::contains(strtolower($promo->description), 'min') || Str::contains(strtolower($promo->description), 'minimum'))
+                            <span class="bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
+                                {{ Str::of($promo->description)->match('/Min\.?\s?Rp\.?\s?\d+[KMkm]/')->first() ?: 'Min. Pembelian' }}
+                            </span>
+                            @endif
+                        </div>
+                    </div>
+                </div>
+                @endforeach
+            </div>
+        </div>
+        @endif
+
+        @if($events->count() == 0 && $promos->count() == 0)
+        <div class="text-center py-8">
+            <p class="text-secondary-gray-orange text-lg">Belum ada Events & Promos yang tersedia.</p>
+        </div>
+        @endif
 
         <div class="text-center mt-12">
             <a href="{{ route('event') }}" class="inline-flex items-center px-8 py-4 bg-gradient-gold text-white font-semibold rounded-full hover:opacity-90 transition-opacity">
@@ -483,11 +571,11 @@
             {{-- <div class="text-center group">
                 <div class="w-28 h-28 bg-white rounded-2xl flex items-center justify-center mx-auto mb-5 shadow-md group-hover:shadow-xl transition-all duration-300 p-3">
                     <img src="{{ asset('assets/img/BPOM.png') }}" alt="BPOM Logo" class="w-full h-full object-contain">
-                </div>
-                <h4 class="text-lg font-bold text-secondary-dark-brown mb-1">BPOM RI</h4>
-                <p class="text-secondary-gray-orange text-sm leading-snug">Terdaftar di Badan POM RI</p>
-            </div> --}}
         </div>
+        <h4 class="text-lg font-bold text-secondary-dark-brown mb-1">BPOM RI</h4>
+        <p class="text-secondary-gray-orange text-sm leading-snug">Terdaftar di Badan POM RI</p>
+    </div> --}}
+    </div>
     </div>
 </section>
 

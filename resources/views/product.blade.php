@@ -8,9 +8,9 @@
     <div class="absolute inset-0 bg-black bg-opacity-70"></div>
     <!-- Background Image -->
     @if($banners && $banners->banner_file)
-    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    <img src="{{ asset('storage/' . $banners->banner_file) }}" alt="Product Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
     @else
-    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="About Us Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
+    <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="Product Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
     @endif
     </div>
 
