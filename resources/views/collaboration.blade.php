@@ -107,7 +107,7 @@
                 <a href="mailto:partnership@renjanacashew.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                     Hubungi Tim Kolaborasi
                 </a>
-                <a href="https://wa.me/6281234567890" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+                <a href="https://wa.me/6282189788920" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
                     <i class="ri-whatsapp-line mr-2"></i>
                     Chat WhatsApp
                 </a>
@@ -200,7 +200,7 @@
             <a href="{{ route('contact') }}" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
 Hubungi Tim Kolaborasi
 </a>
-<a href="https://wa.me/6281234567890" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+<a href="https://wa.me/6282189788920" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
     <i class="ri-whatsapp-line mr-2"></i>
     Chat WhatsApp
 </a>
@@ -791,11 +791,11 @@ Hubungi Tim Kolaborasi
         </p>
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="mailto:partnership@renjanacashew.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
+            <a href="mailto:renjanacashew@gmail.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-mail-line mr-2"></i>
                 Email Partnership
             </a>
-            <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan program kerjasama Renjana Cashew" target="_blank" class="inline-block border-2 border-primary-gold text-primary-gold px-8 py-4 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
+            <a href="https://wa.me/6282189788920?text=Halo, saya tertarik dengan program kerjasama Renjana Cashew" target="_blank" class="inline-block border-2 border-primary-gold text-primary-gold px-8 py-4 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
                 <i class="ri-whatsapp-line mr-2"></i>
                 WhatsApp Kami
             </a>

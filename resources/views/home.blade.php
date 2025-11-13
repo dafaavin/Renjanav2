@@ -230,18 +230,18 @@
                 <div class="relative overflow-hidden">
                     <img src="{{ asset('storage/' . $product->image) }}"
                         alt="{{ $product->product_name }}" class="w-full h-auto transition-transform duration-300">
-                    @if($product->category)
+                    <!-- @if($product->category)
                     <div class="absolute top-4 left-4 bg-primary-gold text-white px-3 py-1 rounded-full text-sm font-medium">
                         {{ ucfirst(str_replace('-', ' ', $product->category->category_name)) }}
                     </div>
                     @endif
                     <div class="absolute top-4 right-4 bg-white text-secondary-dark-brown px-3 py-1 rounded-full text-sm font-medium">
                         {{ ucfirst($product->type) }}
-                    </div>
+                    </div> -->
                 </div>
                 <div class="p-6">
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
-                    <p class="text-secondary-gray-orange mb-4 line-clamp-2">
+                    <p class="text-secondary-gray-orange mb-4">
                         {{ $product->description }}
                     </p>
                     <div class="flex justify-end items-center">

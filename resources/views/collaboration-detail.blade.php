@@ -49,7 +49,7 @@
             <div class="w-full flex justify-center py-8">
                 <img src="{{ asset('storage/' . $collaboration->image) }}"
                     alt="{{ $collaboration->title }}"
-                    class="max-w-full h-auto rounded-lg">
+                    class="max-w-xl h-auto rounded-lg">
             </div>
             @endif
 
@@ -104,7 +104,7 @@
                             <i class="ri-mail-line mr-2"></i>
                             Hubungi Tim Kami
                         </a>
-                        <a href="https://wa.me/6281234567890?text=Halo, saya tertarik dengan program {{ urlencode($collaboration->title) }}" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold 
+                        <a href="https://wa.me/6282189788920?text=Halo, saya tertarik dengan program {{ urlencode($collaboration->title) }}" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold 
                             hover:bg-gradient-to-r hover:from-[#d4af37] hover:to-[#f6e27a] 
                             hover:text-white hover:border-transparent 
                             transition-all duration-300 ease-in-out">
@@ -118,64 +118,5 @@
         </div>
     </div>
 </section>
-
-<!-- Related Collaborations -->
-@php
-$relatedCollaborations = App\Models\Collaboration::where('id', '!=', $collaboration->id)
-->latest()
-->limit(3)
-->get();
-@endphp
-
-@if($relatedCollaborations->count() > 0)
-<section class="py-20 bg-light">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div class="text-center mb-12">
-            <h3 class="text-3xl md:text-4xl font-bold text-secondary-dark-brown mb-4">
-                Program Kolaborasi Lainnya
-            </h3>
-            <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-{{ min(3, $relatedCollaborations->count()) }} gap-8">
-            @foreach($relatedCollaborations as $related)
-            <div class="bg-white rounded-2xl p-6 shadow-lg hover:shadow-xl transition-shadow">
-
-                @if($related->image)
-                <div class="mb-4 flex justify-center">
-                    <img src="{{ asset('storage/' . $related->image) }}"
-                        alt="{{ $related->title }}"
-                        class="max-w-full h-auto rounded-lg">
-                </div>
-                @endif
-
-                <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">
-                    {{ $related->title }}
-                </h4>
-
-                <p class="text-secondary-gray-orange mb-4">
-                    {{ Str::limit($related->description, 120) }}
-                </p>
-
-                <div class="flex gap-3">
-                    <a href="{{ route('collaboration.detail', $related->id) }}" class="flex-1 bg-gradient-gold text-white py-2 rounded-full font-semibold hover:opacity-90 transition-opacity text-center text-sm">
-                        Lihat Detail
-                    </a>
-                    <a href="{{ route('contact') }}" class="flex-1 border-2 border-primary-gold text-primary-gold py-2 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors text-center text-sm">
-                        Hubungi Kami
-                    </a>
-                </div>
-            </div>
-            @endforeach
-        </div>
-
-        <div class="text-center mt-12">
-            <a href="{{ route('collaboration') }}" class="inline-block border-2 border-primary-gold text-primary-gold px-8 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
-                Lihat Semua Program Kolaborasi
-            </a>
-        </div>
-    </div>
-</section>
-@endif
 
 @endsection

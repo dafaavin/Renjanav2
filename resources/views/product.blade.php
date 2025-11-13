@@ -53,20 +53,20 @@ $bgColor = $loop->odd ? 'bg-white' : 'bg-light';
                 <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
                         alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
-                    @if($product->is_featured)
+                    <!-- @if($product->is_featured)
                     <div class="absolute top-4 left-4 bg-green-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         BEST SELLER
                     </div>
-                    @endif
+                    @endif -->
 
                     <!-- Category Badge -->
-                    <div class="absolute top-4 right-4 bg-primary-gold text-white px-2 py-1 rounded-full text-xs font-bold">
+                    <!-- <div class="absolute top-4 right-4 bg-primary-gold text-white px-2 py-1 rounded-full text-xs font-bold">
                         {{ strtoupper($category->category_name) }}
-                    </div>
+                    </div> -->
                 </div>
                 <div class="p-6">
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">{{ Str::limit($product->description, 100) }}</p>
+                    <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
 
                     <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                         <i class="ri-shopping-cart-line mr-2"></i>
@@ -105,16 +105,16 @@ $bgColor = $loop->odd ? 'bg-white' : 'bg-light';
                 <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
                         alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
-                    @if($product->is_featured)
+                    <!-- @if($product->is_featured)
                     <div class="absolute top-4 left-4 bg-purple-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         BEST GIFT
                     </div>
-                    @endif
+                    @endif -->
 
                     <!-- Type Badge -->
-                    <div class="absolute top-4 right-4 bg-purple-600 text-white px-2 py-1 rounded-full text-xs font-bold">
+                    <!-- <div class="absolute top-4 right-4 bg-purple-600 text-white px-2 py-1 rounded-full text-xs font-bold">
                         HAMPERS
-                    </div>
+                    </div> -->
 
                     <!-- Category Badge if exists -->
                     @if($product->category)
@@ -125,7 +125,7 @@ $bgColor = $loop->odd ? 'bg-white' : 'bg-light';
                 </div>
                 <div class="p-6">
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">{{ Str::limit($product->description, 100) }}</p>
+                    <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
 
                     @if(strpos($product->description, 'Isi Paket'))
                     <div class="mb-4">
@@ -173,16 +173,16 @@ $bgColor = $loop->odd ? 'bg-white' : 'bg-light';
                 <div class="relative aspect-square">
                     <img src="{{ asset('storage/' . $product->image) }}"
                         alt="{{ $product->product_name }}" class="w-full h-full object-cover group-hover:scale-105 transition-transform">
-                    @if($product->is_featured)
+                    <!-- @if($product->is_featured)
                     <div class="absolute top-4 left-4 bg-blue-500 text-white px-3 py-1 rounded-full text-sm font-bold">
                         BEST VALUE
                     </div>
-                    @endif
+                    @endif -->
 
                     <!-- Type Badge -->
-                    <div class="absolute top-4 right-4 bg-blue-600 text-white px-2 py-1 rounded-full text-xs font-bold">
+                    <!-- <div class="absolute top-4 right-4 bg-blue-600 text-white px-2 py-1 rounded-full text-xs font-bold">
                         BUNDLING
-                    </div>
+                    </div> -->
 
                     <!-- Category Badge if exists -->
                     @if($product->category)
@@ -193,7 +193,7 @@ $bgColor = $loop->odd ? 'bg-white' : 'bg-light';
                 </div>
                 <div class="p-6">
                     <h4 class="text-xl font-bold text-secondary-dark-brown mb-2">{{ $product->product_name }}</h4>
-                    <p class="text-secondary-gray-orange mb-4">{{ Str::limit($product->description, 100) }}</p>
+                    <p class="text-secondary-gray-orange mb-4">{{ $product->description }}</p>
 
                     <button onclick="openOrderModal('{{ $product->product_name }}')" class="w-full bg-gradient-gold text-white py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                         <i class="ri-package-line mr-2"></i>

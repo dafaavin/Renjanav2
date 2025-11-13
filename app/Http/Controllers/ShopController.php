@@ -25,19 +25,19 @@ class ShopController extends Controller
             'whatsapp' => '+62 821-8978-8920',
             'gallery' => [
                 [
-                    'image' => 'assets/img/outlet-1.jpeg',
-                    'title' => 'Tampak Luar Toko',
-                    'description' => 'Lokasi strategis di Pakuwon Mall dengan akses mudah'
+                    'image' => 'assets/img/shop/1.jpeg',
+                    'title' => 'Renjana Outlet',
+                    // 'description' => 'Lokasi strategis di Pakuwon Mall dengan akses mudah'
                 ],
                 [
-                    'image' => 'assets/img/outlet-2.jpeg',
-                    'title' => 'Interior Toko',
-                    'description' => 'Suasana nyaman dengan display produk yang menarik'
+                    'image' => 'assets/img/shop/2.jpeg',
+                    'title' => 'Renjana Outlet',
+                    // 'description' => 'Suasana nyaman dengan display produk yang menarik'
                 ],
                 [
-                    'image' => 'assets/img/outlet-3.jpeg',
-                    'title' => 'Display Produk',
-                    'description' => 'Berbagai varian kacang mede tersedia lengkap'
+                    'image' => 'assets/img/shop/3.jpeg',
+                    'title' => 'Renjana Outlet',
+                    // 'description' => 'Berbagai varian kacang mede tersedia lengkap'
                 ]
             ],
             'video' => 'assets/img/outlet-arah-1.mov'

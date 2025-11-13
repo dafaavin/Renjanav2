@@ -23,7 +23,7 @@
         <div class="flex flex-col sm:flex-row justify-center gap-4">
             <button onclick="openEventBrochureModal()" class="bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-file-pdf-line mr-2"></i>
-                Download Brosur Event
+                Company Profile Event Renjana
             </button>
             <!-- <a href="#jadwal-event" class="border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
                 Lihat Jadwal Event

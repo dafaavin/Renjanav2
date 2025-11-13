@@ -189,12 +189,13 @@
             <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
                 @foreach ($offlineShop['gallery'] as $item)
                 <div class="bg-white rounded-xl shadow-lg overflow-hidden hover:shadow-xl transition-shadow">
-                    <img src="{{ asset($item['image']) }}"
-                        alt="{{ $item['title'] }}"
-                        class="w-full h-64 object-cover">
+                    <div class="flex justify-center p-4">
+                        <img src="{{ asset($item['image']) }}"
+                            alt="{{ $item['title'] }}"
+                            class="max-w-full h-auto rounded-lg">
+                    </div>
                     <div class="p-4">
                         <h5 class="font-bold text-secondary-dark-brown mb-2">{{ $item['title'] }}</h5>
-                        <p class="text-sm text-secondary-gray-orange">{{ $item['description'] }}</p>
                     </div>
                 </div>
                 @endforeach

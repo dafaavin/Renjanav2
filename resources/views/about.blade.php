@@ -428,52 +428,303 @@
             </p>
         </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-            <!-- Top Row - 2 Images -->
-            <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Gallery Image 1 -->
-                <div class="overflow-hidden rounded-2xl shadow-lg">
-                    <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}"
-                        alt="Renjana Gallery 1"
-                        class="w-full h-64 md:h-80 object-cover">
-                </div>
+        <!-- Carousel Container -->
+        <div class="relative">
+            <!-- Slide 1 -->
+            <div class="gallery-slide active">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Top Row - 2 Images -->
+                    <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Gallery Image 1 -->
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/20240908_145736.jpg') }}"
+                                alt="Renjana Gallery 1"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
 
-                <!-- Gallery Image 2 -->
-                <div class="overflow-hidden rounded-2xl shadow-lg">
-                    <img src="{{ asset('assets/img/about_us/DSC00594.jpg') }}"
-                        alt="Renjana Gallery 2"
-                        class="w-full h-64 md:h-80 object-cover">
+                        <!-- Gallery Image 2 -->
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/DSC00594.jpg') }}"
+                                alt="Renjana Gallery 2"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Right Column - Large Image -->
+                    <div class="overflow-hidden rounded-2xl shadow-lg">
+                        <div class="overflow-hidden rounded-2xl shadow-lg h-full">
+                            <img src="{{ asset('assets/img/about_us/DSC00604.jpg') }}"
+                                alt="Renjana Gallery 3"
+                                class="w-full h-64 md:h-80 lg:h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row - 2 Images -->
+                    <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <!-- Gallery Image 4 -->
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/DSC00607.jpg') }}"
+                                alt="Renjana Gallery 4"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+
+                        <!-- Gallery Image 5 -->
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/DSC00804.jpg') }}"
+                                alt="Renjana Gallery 5"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Right Column - Large Image -->
-            <div class="overflow-hidden rounded-2xl shadow-lg">
-                <div class="overflow-hidden rounded-2xl shadow-lg h-full">
-                    <img src="{{ asset('assets/img/about_us/DSC00604.jpg') }}"
-                        alt="Renjana Gallery 3"
-                        class="w-full h-64 md:h-80 lg:h-full object-cover">
+            <!-- Slide 2 -->
+            <div class="gallery-slide">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Top Row - 2 Images -->
+                    <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 2 1.jpg') }}"
+                                alt="Renjana Gallery Slide 2-1"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 2 2 .jpg') }}"
+                                alt="Renjana Gallery Slide 2-2"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Right Column - Large Image -->
+                    <div class="overflow-hidden rounded-2xl shadow-lg">
+                        <div class="overflow-hidden rounded-2xl shadow-lg h-full">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 2 3.jpg') }}"
+                                alt="Renjana Gallery Slide 2-3"
+                                class="w-full h-64 md:h-80 lg:h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row - 1 Image (centered) -->
+                    <div class="lg:col-span-3 flex justify-center">
+                        <div class="overflow-hidden rounded-2xl shadow-lg w-full md:w-1/2">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 2 4.jpg') }}"
+                                alt="Renjana Gallery Slide 2-4"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
                 </div>
             </div>
 
-            <!-- Bottom Row - 2 Images -->
-            <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
-                <!-- Gallery Image 4 -->
-                <div class="overflow-hidden rounded-2xl shadow-lg">
-                    <img src="{{ asset('assets/img/about_us/DSC00607.jpg') }}"
-                        alt="Renjana Gallery 4"
-                        class="w-full h-64 md:h-80 object-cover">
-                </div>
+            <!-- Slide 3 -->
+            <div class="gallery-slide">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Top Row - 2 Images -->
+                    <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 3 1.jpg') }}"
+                                alt="Renjana Gallery Slide 3-1"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 3 2.jpg') }}"
+                                alt="Renjana Gallery Slide 3-2"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
 
-                <!-- Gallery Image 5 -->
-                <div class="overflow-hidden rounded-2xl shadow-lg">
-                    <img src="{{ asset('assets/img/about_us/DSC00804.jpg') }}"
-                        alt="Renjana Gallery 5"
-                        class="w-full h-64 md:h-80 object-cover">
+                    <!-- Right Column - Large Image -->
+                    <div class="overflow-hidden rounded-2xl shadow-lg">
+                        <div class="overflow-hidden rounded-2xl shadow-lg h-full">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 3 3.jpg') }}"
+                                alt="Renjana Gallery Slide 3-3"
+                                class="w-full h-64 md:h-80 lg:h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row - 2 Images -->
+                    <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 3 4.jpg') }}"
+                                alt="Renjana Gallery Slide 3-4"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 3 5.jpg') }}"
+                                alt="Renjana Gallery Slide 3-5"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
                 </div>
+            </div>
+
+            <!-- Slide 4 -->
+            <div class="gallery-slide">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Top Row - 2 Landscape Images -->
+                    <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 4 1.jpg') }}"
+                                alt="Renjana Gallery Slide 4-1"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 4 2.jpg') }}"
+                                alt="Renjana Gallery Slide 4-2"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row - 3 Portrait Images -->
+                    <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-3 gap-6">
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 4 3.jpg') }}"
+                                alt="Renjana Gallery Slide 4-3"
+                                class="w-full h-64 md:h-96 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 4 4.jpg') }}"
+                                alt="Renjana Gallery Slide 4-4"
+                                class="w-full h-64 md:h-96 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 4 5.jpg') }}"
+                                alt="Renjana Gallery Slide 4-5"
+                                class="w-full h-64 md:h-96 object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Slide 5 -->
+            <div class="gallery-slide">
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+                    <!-- Top Row - 2 Images -->
+                    <div class="lg:col-span-2 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 5 1.jpg') }}"
+                                alt="Renjana Gallery Slide 5-1"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 5 2.jpg') }}"
+                                alt="Renjana Gallery Slide 5-2"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Right Column - Large Image -->
+                    <div class="overflow-hidden rounded-2xl shadow-lg">
+                        <div class="overflow-hidden rounded-2xl shadow-lg h-full">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 5 3.jpg') }}"
+                                alt="Renjana Gallery Slide 5-3"
+                                class="w-full h-64 md:h-80 lg:h-full object-cover">
+                        </div>
+                    </div>
+
+                    <!-- Bottom Row - 2 Images -->
+                    <div class="lg:col-span-3 grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 5 4.jpg') }}"
+                                alt="Renjana Gallery Slide 5-4"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                        <div class="overflow-hidden rounded-2xl shadow-lg">
+                            <img src="{{ asset('assets/img/about_us/pb/new/slide 5 5.jpg') }}"
+                                alt="Renjana Gallery Slide 5-5"
+                                class="w-full h-64 md:h-80 object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Navigation Buttons -->
+            <button onclick="changeGallerySlide(-1)" class="absolute left-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-secondary-dark-brown rounded-full p-4 shadow-lg transition-all z-10">
+                <i class="ri-arrow-left-s-line text-2xl"></i>
+            </button>
+            <button onclick="changeGallerySlide(1)" class="absolute right-4 top-1/2 -translate-y-1/2 bg-white/90 hover:bg-white text-secondary-dark-brown rounded-full p-4 shadow-lg transition-all z-10">
+                <i class="ri-arrow-right-s-line text-2xl"></i>
+            </button>
+
+            <!-- Slide Indicators -->
+            <div class="flex justify-center gap-3 mt-8">
+                <button onclick="goToGallerySlide(0)" class="gallery-indicator active w-3 h-3 rounded-full bg-primary-gold transition-all"></button>
+                <button onclick="goToGallerySlide(1)" class="gallery-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-all"></button>
+                <button onclick="goToGallerySlide(2)" class="gallery-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-all"></button>
+                <button onclick="goToGallerySlide(3)" class="gallery-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-all"></button>
+                <button onclick="goToGallerySlide(4)" class="gallery-indicator w-3 h-3 rounded-full bg-gray-300 hover:bg-gray-400 transition-all"></button>
             </div>
         </div>
     </div>
 </section>
+
+<!-- Gallery Carousel Script -->
+<script>
+    let currentGallerySlide = 0;
+    const gallerySlides = document.querySelectorAll('.gallery-slide');
+    const galleryIndicators = document.querySelectorAll('.gallery-indicator');
+
+    function showGallerySlide(n) {
+        if (n >= gallerySlides.length) currentGallerySlide = 0;
+        if (n < 0) currentGallerySlide = gallerySlides.length - 1;
+
+        gallerySlides.forEach((slide, index) => {
+            if (index === currentGallerySlide) {
+                slide.classList.add('active');
+                slide.style.display = 'block';
+            } else {
+                slide.classList.remove('active');
+                slide.style.display = 'none';
+            }
+        });
+
+        galleryIndicators.forEach((indicator, index) => {
+            if (index === currentGallerySlide) {
+                indicator.classList.add('active');
+                indicator.classList.remove('bg-gray-300', 'hover:bg-gray-400');
+                indicator.classList.add('bg-primary-gold');
+            } else {
+                indicator.classList.remove('active', 'bg-primary-gold');
+                indicator.classList.add('bg-gray-300', 'hover:bg-gray-400');
+            }
+        });
+    }
+
+    function changeGallerySlide(direction) {
+        currentGallerySlide += direction;
+        showGallerySlide(currentGallerySlide);
+    }
+
+    function goToGallerySlide(n) {
+        currentGallerySlide = n;
+        showGallerySlide(currentGallerySlide);
+    }
+
+    // Initialize
+    showGallerySlide(currentGallerySlide);
+</script>
+
+<style>
+    .gallery-slide {
+        display: none;
+        animation: fadeIn 0.5s ease-in-out;
+    }
+
+    .gallery-slide.active {
+        display: block;
+    }
+
+    @keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateX(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateX(0);
+        }
+    }
+</style>
 
 <!-- Our Values -->
 <section class="py-20 bg-white">

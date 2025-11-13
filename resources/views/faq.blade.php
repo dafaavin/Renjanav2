@@ -7,11 +7,11 @@
 <section class="relative h-96 flex items-center justify-center overflow-hidden">
     <div class="absolute inset-0 bg-gradient-gold opacity-90"></div>
     <div class="absolute inset-0 bg-black opacity-20"></div>
-    
+
     <!-- Background Image -->
     <div class="absolute inset-0 bg-cover bg-center" style="background-image: url('https://images.unsplash.com/photo-1434494878577-86c23bcb06b9?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2070&q=80');">
     </div>
-    
+
     <div class="relative z-10 text-center text-white px-4">
         <h1 class="text-5xl md:text-6xl font-bold mb-6">FAQ</h1>
         <p class="text-xl md:text-2xl max-w-2xl mx-auto">
@@ -31,12 +31,12 @@
                 Gunakan kotak pencarian untuk menemukan informasi dengan cepat
             </p>
         </div>
-        
+
         <div class="relative max-w-2xl mx-auto">
-            <input type="text" 
-                   id="faqSearch"
-                   placeholder="Cari pertanyaan atau topik..." 
-                   class="w-full px-6 py-4 pl-12 pr-6 border border-gray-300 rounded-full text-lg focus:ring-2 focus:ring-primary-gold focus:border-transparent">
+            <input type="text"
+                id="faqSearch"
+                placeholder="Cari pertanyaan atau topik..."
+                class="w-full px-6 py-4 pl-12 pr-6 border border-gray-300 rounded-full text-lg focus:ring-2 focus:ring-primary-gold focus:border-transparent">
             <i class="ri-search-line absolute left-4 top-1/2 transform -translate-y-1/2 text-2xl text-primary-gold"></i>
         </div>
     </div>
@@ -55,11 +55,11 @@
                 Temukan jawaban berdasarkan kategori yang sesuai dengan kebutuhan Anda
             </p>
         </div>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
             <!-- Product & Quality -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('product-quality')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('product-quality')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-product-hunt-line text-2xl text-white"></i>
                 </div>
@@ -71,8 +71,8 @@
             </div>
 
             <!-- Order & Shipping -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('order-shipping')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('order-shipping')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-truck-line text-2xl text-white"></i>
                 </div>
@@ -84,8 +84,8 @@
             </div>
 
             <!-- Partnership & Business -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('partnership-business')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('partnership-business')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-handshake-line text-2xl text-white"></i>
                 </div>
@@ -97,8 +97,8 @@
             </div>
 
             <!-- Company Info -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('company-info')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('company-info')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-building-line text-2xl text-white"></i>
                 </div>
@@ -110,8 +110,8 @@
             </div>
 
             <!-- Health & Nutrition -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('health-nutrition')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('health-nutrition')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-heart-pulse-line text-2xl text-white"></i>
                 </div>
@@ -123,8 +123,8 @@
             </div>
 
             <!-- Technical Support -->
-            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer" 
-                 onclick="scrollToSection('technical-support')">
+            <div class="bg-light rounded-2xl p-8 text-center hover:shadow-xl transition-shadow cursor-pointer"
+                onclick="scrollToSection('technical-support')">
                 <div class="w-16 h-16 bg-gradient-gold rounded-full flex items-center justify-center mx-auto mb-6">
                     <i class="ri-customer-service-line text-2xl text-white"></i>
                 </div>
@@ -148,12 +148,12 @@
             <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Produk & Kualitas</h2>
             <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="space-y-4">
             <!-- FAQ Item 1 -->
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Apa yang membedakan kacang mede Renjana dengan produk lain di pasaran?
@@ -171,7 +171,7 @@
             <!-- FAQ Item 2 -->
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Berapa lama masa simpan produk kacang mede Renjana?
@@ -189,7 +189,7 @@
             <!-- FAQ Item 3 -->
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Apakah kacang mede Renjana aman untuk penderita diabetes?
@@ -207,7 +207,7 @@
             <!-- FAQ Item 4 -->
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Bagaimana cara menyimpan kacang mede agar tetap renyah?
@@ -225,7 +225,7 @@
             <!-- Add 4 more FAQ items for this category -->
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Apakah semua produk Renjana sudah bersertifikat halal?
@@ -242,7 +242,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Dari mana asal kacang mede yang digunakan Renjana?
@@ -259,7 +259,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Bagaimana proses quality control di Renjana?
@@ -276,7 +276,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Apakah ada kemasan ukuran kecil untuk coba-coba?
@@ -304,11 +304,11 @@
             <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Pemesanan & Pengiriman</h2>
             <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="space-y-4">
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Bagaimana cara memesan produk Renjana Cashew?
@@ -325,7 +325,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Metode pembayaran apa saja yang tersedia?
@@ -342,7 +342,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Berapa ongkos kirim ke seluruh Indonesia?
@@ -359,7 +359,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Berapa lama waktu pengiriman?
@@ -376,7 +376,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Bagaimana cara tracking pengiriman?
@@ -404,11 +404,11 @@
             <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Kemitraan & Bisnis</h2>
             <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="space-y-4">
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Bagaimana cara bergabung menjadi reseller Renjana?
@@ -425,7 +425,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Berapa minimal order untuk reseller?
@@ -442,7 +442,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Apakah ada program affiliate marketing?
@@ -470,11 +470,11 @@
             <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Informasi Perusahaan</h2>
             <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="space-y-4">
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Kapan Renjana Cashew didirikan?
@@ -491,7 +491,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Dimana lokasi kantor pusat dan pabrik Renjana?
@@ -508,7 +508,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Sertifikasi apa saja yang dimiliki Renjana?
@@ -536,11 +536,11 @@
             <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Kesehatan & Nutrisi</h2>
             <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="space-y-4">
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Apa manfaat kesehatan dari mengonsumsi kacang mede?
@@ -557,7 +557,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Berapa porsi ideal konsumsi kacang mede per hari?
@@ -574,7 +574,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Apakah kacang mede aman untuk ibu hamil dan menyusui?
@@ -602,11 +602,11 @@
             <h2 class="text-3xl font-bold text-secondary-dark-brown mb-4">Dukungan Teknis</h2>
             <div class="w-16 h-1 bg-gradient-gold mx-auto"></div>
         </div>
-        
+
         <div class="space-y-4">
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Bagaimana cara reset password akun saya?
@@ -623,7 +623,7 @@
 
             <div class="bg-white rounded-xl border border-gray-200 overflow-hidden">
                 <button class="w-full px-6 py-4 text-left hover:bg-gray-50 focus:outline-none focus:bg-gray-50"
-                        onclick="toggleFaq(this)">
+                    onclick="toggleFaq(this)">
                     <div class="flex justify-between items-center">
                         <h4 class="text-lg font-semibold text-secondary-dark-brown pr-4">
                             Website tidak bisa diakses, kenapa?
@@ -650,27 +650,27 @@
         <p class="text-xl text-gray-300 mb-8">
             Tim customer service kami siap membantu Anda 24/7 melalui berbagai channel komunikasi
         </p>
-        
+
         <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-12">
-            <a href="https://wa.me/628123456789" target="_blank" class="bg-white bg-opacity-10 rounded-xl p-6 hover:bg-opacity-20 transition-all">
+            <a href="https://wa.me/6282189788920" target="_blank" class="bg-white bg-opacity-10 rounded-xl p-6 hover:bg-opacity-20 transition-all">
                 <i class="ri-whatsapp-line text-3xl text-green-400 mb-3"></i>
                 <h4 class="font-bold mb-2">WhatsApp</h4>
                 <p class="text-sm text-gray-300">Response time: < 5 menit</p>
             </a>
-            
+
             <a href="mailto:cs@renjanacashew.com" class="bg-white bg-opacity-10 rounded-xl p-6 hover:bg-opacity-20 transition-all">
                 <i class="ri-mail-line text-3xl text-blue-400 mb-3"></i>
                 <h4 class="font-bold mb-2">Email</h4>
                 <p class="text-sm text-gray-300">Response time: < 24 jam</p>
             </a>
-            
-            <a href="tel:+628123456789" class="bg-white bg-opacity-10 rounded-xl p-6 hover:bg-opacity-20 transition-all">
+
+            <a href="tel:+6282189788920" class="bg-white bg-opacity-10 rounded-xl p-6 hover:bg-opacity-20 transition-all">
                 <i class="ri-phone-line text-3xl text-primary-gold mb-3"></i>
                 <h4 class="font-bold mb-2">Phone Call</h4>
                 <p class="text-sm text-gray-300">Senin-Sabtu: 08:00-17:00</p>
             </a>
         </div>
-        
+
         <div class="bg-white bg-opacity-10 rounded-2xl p-8">
             <h3 class="text-xl font-bold mb-4">Suggesstion Box</h3>
             <p class="text-gray-300 mb-6">
@@ -684,40 +684,40 @@
 </section>
 
 <script>
-function toggleFaq(button) {
-    const content = button.nextElementSibling;
-    const icon = button.querySelector('i');
-    
-    if (content.classList.contains('hidden')) {
-        content.classList.remove('hidden');
-        icon.style.transform = 'rotate(180deg)';
-    } else {
-        content.classList.add('hidden');
-        icon.style.transform = 'rotate(0deg)';
-    }
-}
+    function toggleFaq(button) {
+        const content = button.nextElementSibling;
+        const icon = button.querySelector('i');
 
-function scrollToSection(sectionId) {
-    document.getElementById(sectionId).scrollIntoView({
-        behavior: 'smooth'
-    });
-}
-
-// FAQ Search functionality
-document.getElementById('faqSearch').addEventListener('input', function(e) {
-    const searchTerm = e.target.value.toLowerCase();
-    const faqItems = document.querySelectorAll('.bg-white.rounded-xl.border');
-    
-    faqItems.forEach(item => {
-        const question = item.querySelector('h4').textContent.toLowerCase();
-        const answer = item.querySelector('.px-6.pb-4 p').textContent.toLowerCase();
-        
-        if (question.includes(searchTerm) || answer.includes(searchTerm)) {
-            item.style.display = 'block';
+        if (content.classList.contains('hidden')) {
+            content.classList.remove('hidden');
+            icon.style.transform = 'rotate(180deg)';
         } else {
-            item.style.display = searchTerm === '' ? 'block' : 'none';
+            content.classList.add('hidden');
+            icon.style.transform = 'rotate(0deg)';
         }
+    }
+
+    function scrollToSection(sectionId) {
+        document.getElementById(sectionId).scrollIntoView({
+            behavior: 'smooth'
+        });
+    }
+
+    // FAQ Search functionality
+    document.getElementById('faqSearch').addEventListener('input', function(e) {
+        const searchTerm = e.target.value.toLowerCase();
+        const faqItems = document.querySelectorAll('.bg-white.rounded-xl.border');
+
+        faqItems.forEach(item => {
+            const question = item.querySelector('h4').textContent.toLowerCase();
+            const answer = item.querySelector('.px-6.pb-4 p').textContent.toLowerCase();
+
+            if (question.includes(searchTerm) || answer.includes(searchTerm)) {
+                item.style.display = 'block';
+            } else {
+                item.style.display = searchTerm === '' ? 'block' : 'none';
+            }
+        });
     });
-});
 </script>
 @endsection

@@ -68,8 +68,8 @@
             <!-- Image Section -->
             <div class="relative">
                 <div class="relative rounded-2xl overflow-hidden shadow-2xl">
-                    <img src="{{ asset('assets/img/benefit.jpeg') }}"
-                        alt="Renjana Factory" class="w-full h-full object-cover">
+                    <img src="{{ asset('assets/img/about_us/logo.png') }}"
+                        alt="Renjana Factory" class="w-full h-96 object-cover">
                 </div>
             </div>
         </div>
@@ -348,10 +348,10 @@
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
                 Get A Glimpse Of Life At Renjana
             </h3>
+            <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
+                Take a peek at our fun moments at @gwent.jana
+            </p>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
-            <!-- <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Program magang yang dirancang khusus untuk Gen Z dengan berbagai fasilitas dan benefit menarik
-            </p> -->
         </div>
 
         <!-- Animated Logo Slider -->
@@ -780,7 +780,7 @@
             <p class="text-secondary-gray-orange mb-6">
                 Tidak menemukan posisi yang sesuai? Kirimkan CV dan surat lamaran untuk posisi lainnya.
             </p>
-            <a href="mailto:Renjanacashew@gmail.com" class="inline-block bg-gradient-gold text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+            <a href="https://wa.me/6282189788920" class="inline-block bg-gradient-gold text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 Kirim Lamaran Umum
             </a>
         </div>
@@ -798,11 +798,11 @@
         </p>
 
         <div class="flex flex-col sm:flex-row justify-center gap-4">
-            <a href="mailto:Renjanacashew@gmail.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
+            <a href="mailto:renjanacashew@gmail.com" class="inline-block bg-gradient-gold text-white px-8 py-4 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 <i class="ri-mail-line mr-2"></i>
                 Email HR Team
             </a>
-            <a href="https://wa.me/6281234567890?text=Halo, saya ingin mengetahui informasi lowongan kerja di Renjana Cashew" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+            <a href="https://wa.me/6282189788920?text=Halo, saya ingin mengetahui informasi lowongan kerja di Renjana Cashew" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
                 <i class="ri-whatsapp-line mr-2"></i>
                 WhatsApp HR
             </a>
