@@ -30,6 +30,7 @@
             </a> -->
         </div>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 <!-- Jadwal Event -->
 <section id="jadwal-event" class="py-20 bg-white">

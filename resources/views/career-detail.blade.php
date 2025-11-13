@@ -12,7 +12,7 @@
     @else
     <img src="{{ asset('assets/img/about_us/banner.jpg') }}" alt="Event Banner" class="absolute inset-0 w-full h-full object-cover bg-opacity-50">
     @endif
-    
+
 
     <div class="relative z-10 max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center text-white">
         <div class="mb-8">
@@ -49,6 +49,7 @@
                 Lamar Sekarang
             </button> --}}
         </div>
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
 </section>
 

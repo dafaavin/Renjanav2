@@ -18,6 +18,7 @@
             Frequently Asked Questions - Temukan jawaban atas pertanyaan yang sering diajukan
         </p>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- FAQ Search -->

@@ -19,6 +19,7 @@
             Mari bersama membangun kemitraan yang saling menguntungkan dan berkelanjutan
         </p>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- Collaboration Section -->
@@ -795,7 +796,7 @@ Hubungi Tim Kolaborasi
                 <i class="ri-mail-line mr-2"></i>
                 Email Partnership
             </a>
-            <a href="https://wa.me/6282189788920?text=Halo, saya tertarik dengan program kerjasama Renjana Cashew" target="_blank" class="inline-block border-2 border-primary-gold text-primary-gold px-8 py-4 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-colors">
+            <a href="https://wa.me/6282189788920?text=Halo, saya tertarik dengan program kerjasama Renjana Cashew" target="_blank" class="inline-block border-2 border-primary-gold text-primary-gold px-8 py-4 rounded-full font-semibold hover:bg-primary-gold transition-colors">
                 <i class="ri-whatsapp-line mr-2"></i>
                 WhatsApp Kami
             </a>

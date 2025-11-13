@@ -20,6 +20,7 @@
             Belanja produk premium kami dalam berbagai kategori pilihan
         </p>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- Toko Online -->

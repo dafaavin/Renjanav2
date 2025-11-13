@@ -23,6 +23,7 @@
     {{-- <div class="absolute bottom-8 left-1/2 transform -translate-x-1/2 text-white animate-bounce">
         <i class="ri-arrow-down-line text-2xl"></i>
     </div> --}}
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- Our Story -->

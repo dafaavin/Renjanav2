@@ -23,6 +23,7 @@
             Jadi Bagian dari Renjana
         </p>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- Hero Message -->
@@ -707,16 +708,16 @@
                 <a href="{{ route('career') }}" class="filter-btn {{ !request('type') ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:opacity-90 transition-all">
                     Semua Posisi
                 </a>
-                <a href="{{ route('career', ['type' => 'full-time']) }}" class="filter-btn {{ request('type') == 'full-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'full-time']) }}" class="filter-btn {{ request('type') == 'full-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold transition-all">
                     Full-time
                 </a>
-                <a href="{{ route('career', ['type' => 'part-time']) }}" class="filter-btn {{ request('type') == 'part-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'part-time']) }}" class="filter-btn {{ request('type') == 'part-time' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold transition-all">
                     Part-time
                 </a>
-                <a href="{{ route('career', ['type' => 'internship']) }}" class="filter-btn {{ request('type') == 'internship' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'internship']) }}" class="filter-btn {{ request('type') == 'internship' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold transition-all">
                     Internship
                 </a>
-                <a href="{{ route('career', ['type' => 'freelance']) }}" class="filter-btn {{ request('type') == 'freelance' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold hover:text-white transition-all">
+                <a href="{{ route('career', ['type' => 'freelance']) }}" class="filter-btn {{ request('type') == 'freelance' ? 'active bg-gradient-gold text-white' : 'bg-white border-2 border-primary-gold text-primary-gold' }} px-6 py-3 rounded-full font-semibold hover:bg-primary-gold transition-all">
                     Freelance
                 </a>
             </div>
@@ -802,7 +803,7 @@
                 <i class="ri-mail-line mr-2"></i>
                 Email HR Team
             </a>
-            <a href="https://wa.me/6282189788920?text=Halo, saya ingin mengetahui informasi lowongan kerja di Renjana Cashew" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:bg-white hover:text-secondary-dark-brown transition-colors">
+            <a href="https://wa.me/6282189788920?text=Halo, saya ingin mengetahui informasi lowongan kerja di Renjana Cashew" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:text-secondary-dark-brown transition-colors">
                 <i class="ri-whatsapp-line mr-2"></i>
                 WhatsApp HR
             </a>

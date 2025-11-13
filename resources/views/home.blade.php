@@ -23,10 +23,10 @@
         <img src="{{ asset('assets/img/home/default-banner.jpg') }}" alt="Default Banner" class="w-full h-full object-cover">
         @endif
         <!-- Dark overlay for better text readability -->
-        <div class="absolute inset-0 bg-black bg-opacity-40 z-10"></div>
+        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
 
-    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-20 text-center text-white">
+    <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 z-10 text-center text-white">
 
         <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto">
             Kacang Mede Premium dengan Cita Rasa Menawan dan Berkualitas Tinggi

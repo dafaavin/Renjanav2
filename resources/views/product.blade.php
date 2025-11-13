@@ -20,6 +20,7 @@
             Koleksi lengkap kacang mede premium dengan berbagai varian rasa yang menggugah selera
         </p>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- PRODUK INDIVIDUAL PER KATEGORI -->

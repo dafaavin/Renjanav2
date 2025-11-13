@@ -20,6 +20,7 @@
             Kami siap membantu Anda dengan segala kebutuhan dan pertanyaan seputar Renjana Cashew
         </p>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- Contact Categories -->
@@ -106,7 +107,7 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Kunjungi langsung kantor pusat dan outlet kami untuk menikmati kacang mede premium kami 
+                Kunjungi langsung kantor pusat dan outlet kami untuk menikmati kacang mede premium kami
             </p>
         </div>
 
@@ -331,7 +332,7 @@
 </section>
 
 <!-- Quick Contact Form -->
-<!-- <section class="py-20 bg-light">
+        <!-- <section class="py-20 bg-light">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Quick Contact</h2>
@@ -424,8 +425,8 @@
     </div>
 </section> -->
 
-<!-- Map & Address -->
-{{-- <section class="py-20 bg-white">
+        <!-- Map & Address -->
+        {{-- <section class="py-20 bg-white">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div class="text-center mb-12">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Lokasi</h2>
@@ -451,4 +452,4 @@
         </div>
     </div>
 </section> --}}
-@endsection
+        @endsection
