@@ -572,7 +572,7 @@
         <div class="text-center mb-16">
             <!-- <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Partner Event</h2> -->
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Universitas yang Sudah Berkolaborasi
+                Universitas yang Telah Berkolaborasi
             </h3>
             <!-- <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
@@ -781,7 +781,7 @@
             <p class="text-secondary-gray-orange mb-6">
                 Tidak menemukan posisi yang sesuai? Kirimkan CV dan surat lamaran untuk posisi lainnya.
             </p>
-            <a href="https://wa.me/6282189788920" class="inline-block bg-gradient-gold text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
+            <a href="https://wa.me/6281036081050" class="inline-block bg-gradient-gold text-white px-8 py-3 rounded-full font-semibold hover:opacity-90 transition-opacity">
                 Kirim Lamaran Umum
             </a>
         </div>
@@ -803,7 +803,7 @@
                 <i class="ri-mail-line mr-2"></i>
                 Email HR Team
             </a>
-            <a href="https://wa.me/6282189788920?text=Halo, saya ingin mengetahui informasi lowongan kerja di Renjana Cashew" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:text-secondary-dark-brown transition-colors">
+            <a href="https://wa.me/6281036081050?text=Halo, saya ingin mengetahui informasi lowongan kerja di Renjana Cashew" target="_blank" class="inline-block border-2 border-white text-white px-8 py-4 rounded-full font-semibold hover:text-secondary-dark-brown transition-colors">
                 <i class="ri-whatsapp-line mr-2"></i>
                 WhatsApp HR
             </a>

@@ -38,7 +38,7 @@
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Jadwal Event</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Event Berlangsung
+                Event Renjana
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
@@ -100,7 +100,7 @@
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Promo</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Promos
+                Promo Renjana
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto"></div>
         </div>
@@ -162,7 +162,7 @@
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Partner Event</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Brand yang Sudah Berkolaborasi
+                Event Collaboration
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">

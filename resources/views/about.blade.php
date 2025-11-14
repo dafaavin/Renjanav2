@@ -425,7 +425,7 @@
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Lihat momen-momen berharga dan proses pembuatan produk berkualitas Renjana Cashew
+                Lihat momen-momen berharga Renjana Cashew
             </p>
         </div>
 

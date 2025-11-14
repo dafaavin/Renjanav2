@@ -93,11 +93,11 @@
         <div class="text-center mb-16">
             <h2 class="text-sm font-semibold text-primary-gold tracking-wide uppercase mb-4">Toko Offline</h2>
             <h3 class="text-4xl md:text-5xl font-bold text-secondary-dark-brown mb-6">
-                Kunjungi Outlet Fisik Kami
+                Kunjungi Outlet Renjana Cashew
             </h3>
             <div class="w-24 h-1 bg-gradient-gold mx-auto mb-8"></div>
             <p class="text-xl text-secondary-gray-orange max-w-3xl mx-auto">
-                Rasakan pengalaman berbelanja langsung di outlet fisik kami di Pakuwon Mall Surabaya
+                Rasakan pengalaman berbelanja langsung di outlet kami di Pakuwon Mall Surabaya
             </p>
         </div>
 
@@ -123,7 +123,7 @@
                 <div class="lg:w-1/2 p-8 lg:p-12">
                     <div class="h-full flex flex-col justify-center">
                         <h4 class="text-3xl font-bold text-secondary-dark-brown mb-6">
-                            Outlet Pakuwon Mall Surabaya
+                            Outlet Renjana Cashew
                         </h4>
 
                         <div class="space-y-6 mb-8">
@@ -181,7 +181,7 @@
         <div class="mt-16">
             <div class="text-center mb-8">
                 <h4 class="text-2xl font-bold text-secondary-dark-brown mb-4">
-                    Galeri Outlet
+                    Outlet Renjana Cashew
                 </h4>
                 <p class="text-secondary-gray-orange">
                     Lihat Foto untuk menemukan outlet kami di Pakuwon Mall dengan mudah
@@ -252,7 +252,7 @@
                     <i class="ri-truck-line text-2xl text-white"></i>
                 </div>
                 <h4 class="text-xl font-bold text-secondary-dark-brown mb-3">Pengiriman Cepat</h4>
-                <p class="text-secondary-gray-orange">Free ongkir untuk pembelian di atas Rp 150.000 ke seluruh Indonesia</p>
+                <p class="text-secondary-gray-orange">Kami melayani pengiriman ke seluruh Indonesia dan juga luar negeri</p>
             </div>
 
             <div class="text-center">
