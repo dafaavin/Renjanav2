@@ -49,8 +49,8 @@
                 Lamar Sekarang
             </button> --}}
         </div>
-        <div class="absolute inset-0 bg-black bg-opacity-50"></div>
     </div>
+    <div class="absolute inset-0 bg-black bg-opacity-50"></div>
 </section>
 
 <!-- Detail Informasi Posisi -->
