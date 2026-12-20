@@ -25,6 +25,7 @@ class DatabaseSeeder extends Seeder
             ShopSeeder::class,
             BannerSeeder::class,
             ProductCategorySeeder::class,
+            CareerSeeder::class,
         ]);
     }
 }
